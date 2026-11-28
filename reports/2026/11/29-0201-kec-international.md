@@ -1,0 +1,81 @@
+# KEC International — 20261129-0201
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-28T20:31:26.891841+00:00
+- **Trend:** "KEC International bags new orders worth Rs 1,407 cr" via feed
+- **Angle:** Order book valued at 1,407 crore
+
+## Every candidate fact and its checks
+- **In January 2026, the company secured orders worth ₹1,050 crore.**
+  - source: https://en.wikipedia.org/w/index.php?title=KEC%20International&oldid=1386399877
+  - FAIL `g_on_topic` — fact does not name the topic 'KEC International'
+
+## Sources fetched
+- Wikipedia (819 words): https://en.wikipedia.org/w/index.php?title=KEC%20International&oldid=1386399877
+- The Economic Times (200 words): https://economictimes.indiatimes.com/industry/transportation/railways/kec-international-bags-new-orders-worth-rs-1407-cr/articleshow/136248236.cms
+- The Economic Times (152 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/kec-international-bags-orders-worth-rs-1520-crore/articleshow/72915678.cms
+- Mint (453 words): https://www.livemint.com/market/stock-market-news/kec-international-declares-150-dividend-revenue-rise-29-yoy-in-q4-11683190091557.html
+- The Economic Times (266 words): https://energy.economictimes.indiatimes.com/news/renewable/kec-international-secures-1050-crore-in-orders-expanding-into-wind-energy-market/126285378
+
+## Topic decisions
+- drop — Joe Milton — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ramayana: Part 1 — angle score 3 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, explicitly prohibited topic.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual involved in ongoing legal issues.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Aaron Rodgers — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — The Hunger Games: Sunrise on the Reaping — angle score 4 < 6
+- drop — You Can See Everything — angle score 1 < 6
+- drop — Marc Márquez — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — Mike McCarthy — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Alice Walker — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Skeleton — safety: UNSURE (Ambiguous title, could be sport or other context.)
+- drop — John Madden — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Blade Runner 2099 — angle score 5 < 6
+- drop — Drishyam: The Conclusion — angle score 3 < 6
+- drop — Andy Taylor (guitarist) — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Mosquito Bowl — safety: UNSURE (Unclear if it is a specific event or product.)
+- drop — Focker-in-Law — safety: UNSURE (Unclear if it is a specific film or generic term.)
+- drop — Riemann hypothesis — safety: UNSAFE (Academic topic, not a business or money fact.)
+- drop — tn state vs south carolina — angle score 2 < 6
+- drop — smu vs stanford — angle score 2 < 6
+- drop — tulane vs south florida — angle score 2 < 6
+- drop — ligue 1 — angle score 5 < 6
+- drop — toni martínez — safety: UNSAFE (Topic is a person on their own.)
+- drop — brahim díaz — safety: UNSAFE (Topic is a person on their own.)
+- drop — uab vs north texas — angle score 1 < 6
+- drop — heisman trophy — angle score 4 < 6
+- drop — mauricio dubon — safety: UNSAFE (Topic is a person on their own.)
+- drop — super el nino 2026 — safety: UNSAFE (Natural disaster and climate event.)
+- drop — nice vs troyes — angle score 5 < 6
+- drop — thibaut courtois — safety: UNSAFE (Topic is a person on their own.)
+- drop — pramila srinivasan — safety: UNSAFE (Private individual and ongoing legal/personal controversy.)
+- drop — nani — safety: UNSAFE (Topic is a person (actor) on their own.)
+- drop — imtiaz ali — safety: UNSAFE (Topic is a person (director) on their own.)
+- drop — From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale — safety: UNSAFE (Involves crime and scams.)
+- drop — UK to pay 'participation' fee to deliver EU deals — safety: UNSAFE (Involves politicians and political parties.)
+- drop — My self-care ritual is a meal at a fancy restaurant - on my own — angle score 0 < 6
+- drop — Why is there a shortage of 'wizard' elevator mechanics? — angle score 0 < 6
+- drop — Who Am I? November 29, 2026 — safety: UNSURE (Ambiguous title; unclear if person or event.)
+- drop — Taking the adviser route to managing personal finance — angle score 0 < 6
+- drop — Infosys records 2,088 US H-1B approvals as Texas governor-elect Gina Hinojosa plans policy shift, says report — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Who is Anand Kumar Polamada? CA professional who worked at Bangalore Airport now heads Delhi Airport's finance — safety: UNSAFE (Topic is a private individual.)
+- drop — Bisleri contradicts coliform bacteria findings in West Bengal water sample, seeks FSSAI review: What did company say? — safety: UNSAFE (Involves health and medical claims.)
+- drop — FanCode wins FICCI’s Sports Broadcaster of the Year 2026, named India's Best App for Sports fans by Google Play — angle score 2 < 6
+- drop — Between closed doors and collapsing worlds: The curious parallels in Digger and Baththa — angle score 0 < 6
+- drop — CAG audit reports jump 60% to 249 in FY26; recoveries top Rs 4,251 crore — safety: UNSAFE (Involves government officials and political oversight.)
+- KEEP — KEC International bags new orders worth Rs 1,407 cr — PICKED: score 9, Order book valued at 1,407 crore
+- KEEP — Tata Steel-APL Apollo: Reading between the deal lines — runner-up: score 8, Merger valuation and cash consideration
+- KEEP — real madrid vs — runner-up: score 7, broadcast rights and ticket sales
+- KEEP — real madrid match — runner-up: score 7, global broadcast rights and merchandising
+- KEEP — Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return — runner-up: score 7, Corporate bond issuance volumes
+- KEEP — psg — runner-up: score 6, player wages and commercial partnerships
+- KEEP — dune 2 — runner-up: score 6, production budget and opening weekend gross
+- KEEP — What should investors do about Lumax Auto Technologies after the recent rally? — runner-up: score 6, Post‑rally share price surge
+- KEEP — IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here’s why — runner-up: score 6, Cost savings from route cuts
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, box office totals and market share
+- KEEP — Grand Theft Auto VI — runner-up: score 8, development cost and launch sales
+- KEEP — Google — runner-up: score 7, advertising revenue and cloud services
+- KEEP — Avengers: Doomsday — runner-up: score 6, production cost vs global opening weekend
