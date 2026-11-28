@@ -1,0 +1,79 @@
+# Real Madrid — 20261129-0344
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-28T22:14:02.853065+00:00
+- **Trend:** "real madrid" via google_trends (IN)
+- **Angle:** annual revenue and wage bill
+
+## Sources fetched
+- Wikipedia (13259 words): https://en.wikipedia.org/w/index.php?title=Real%20Madrid%20CF&oldid=1388166534
+- BBC (683 words): https://www.bbc.com/sport/football/articles/c893r9kdwl91o
+- BBC (307 words): https://www.bbc.com/sport/football/live/cwdd12qdyrpmt
+- BBC (archived) (684 words): https://web.archive.org/web/20060223101330/http://news.bbc.co.uk/sport1/hi/football/europe/3016096.stm
+- BBC (archived) (655 words): https://web.archive.org/web/20181017124130/http://news.bbc.co.uk/sport2/hi/football/europe/848836.stm
+- BBC (archived) (548 words): https://web.archive.org/web/20220801131839/http://news.bbc.co.uk/sport1/hi/football/europe/3012442.stm
+- BBC (archived) (434 words): https://web.archive.org/web/20030902012402/http://news.bbc.co.uk/sport1/hi/football/teams/c/chelsea/3196017.stm
+- BBC (archived) (329 words): https://web.archive.org/web/20070829221420/http://news.bbc.co.uk/sport1/hi/football/europe/4441406.stm
+
+## Topic decisions
+- drop — Joe Milton — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, explicitly prohibited topic.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual involved in ongoing legal issues.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Aaron Rodgers — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — The Hunger Games: Sunrise on the Reaping — angle score 5 < 6
+- drop — You Can See Everything — angle score 2 < 6
+- drop — Marc Márquez — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — Mike McCarthy — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Alice Walker — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Skeleton — safety: UNSURE (Ambiguous title, could be sport or other context.)
+- drop — John Madden — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Blade Runner 2099 — angle score 5 < 6
+- drop — Andy Taylor (guitarist) — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Mosquito Bowl — safety: UNSURE (Unclear if event or specific person.)
+- drop — Focker-in-Law — safety: UNSURE (Unclear if film title or person.)
+- drop — Riemann hypothesis — angle score 0 < 6
+- drop — adrian morejon — safety: UNSAFE (Topic is a person on their own.)
+- drop — jude bellingham — safety: UNSAFE (Topic is a person on their own.)
+- drop — kylian mbappé — safety: UNSAFE (Topic is a person on their own.)
+- drop — pramila srinivasan — safety: UNSAFE (Topic is a person on their own.)
+- drop — john mateer — safety: UNSAFE (Topic is a person on their own.)
+- drop — manny diaz — safety: UNSAFE (Topic is a person on their own.)
+- drop — bergen reilly — safety: UNSAFE (Topic is a person on their own.)
+- drop — nate sheppard — safety: UNSAFE (Topic is a person on their own.)
+- drop — moneycontrol — angle score 4 < 6
+- drop — thibaut courtois — safety: UNSAFE (Topic is a person on their own.)
+- drop — dhurandhar — angle score 5 < 6
+- drop — mika godts — safety: UNSAFE (Topic is a person on their own.)
+- drop — From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale — safety: UNSAFE (Involves crime and scams.)
+- drop — UK to pay 'participation' fee to deliver EU deals — safety: UNSAFE (Involves politicians and political deals.)
+- drop — My self-care ritual is a meal at a fancy restaurant - on my own — angle score 0 < 6
+- drop — Why is there a shortage of 'wizard' elevator mechanics? — angle score 1 < 6
+- drop — What should investors do about Lumax Auto Technologies after the recent rally? — angle score 2 < 6
+- drop — Who Am I? November 29, 2026 — safety: UNSURE (Ambiguous title, unclear context.)
+- drop — Taking the adviser route to managing personal finance — angle score 1 < 6
+- drop — Infosys records 2,088 US H-1B approvals as Texas governor-elect Gina Hinojosa plans policy shift, says report — safety: UNSAFE (Involves politicians and political policy.)
+- drop — Who is Anand Kumar Polamada? CA professional who worked at Bangalore Airport now heads Delhi Airport's finance — safety: UNSAFE (Topic is a person on their own.)
+- drop — Bisleri contradicts coliform bacteria findings in West Bengal water sample, seeks FSSAI review: What did company say? — safety: UNSAFE (Involves health and medical claims.)
+- drop — FanCode wins FICCI’s Sports Broadcaster of the Year 2026, named India's Best App for Sports fans by Google Play — angle score 3 < 6
+- drop — Between closed doors and collapsing worlds: The curious parallels in Digger and Baththa — angle score 0 < 6
+- drop — KEC International bags new orders worth Rs 1,407 cr — no verifiable fact in the last 24 h; resting
+- drop — CAG audit reports jump 60% to 249 in FY26; recoveries top Rs 4,251 crore — safety: UNSAFE (Involves government audit and politics.)
+- drop — Govt imposes stock limits on raw jute to curb hoarding, directs sale of excess stocks by December 10 — safety: UNSAFE (Involves government policy and regulation.)
+- KEEP — real madrid — PICKED: score 8, annual revenue and wage bill
+- KEEP — dune 3 — runner-up: score 8, production cost vs box office clash
+- KEEP — Tata Steel-APL Apollo: Reading between the deal lines — runner-up: score 8, merger valuation and synergies
+- KEEP — real madrid vs deportivo alavés lineups — runner-up: score 7, broadcast rights and ticket sales
+- KEEP — big ten football standings — runner-up: score 7, media rights valuation
+- KEEP — liga española — runner-up: score 7, broadcast revenue distribution
+- KEEP — real madrid match — runner-up: score 7, ticket and TV revenue impact
+- KEEP — Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return — runner-up: score 7, cloud contracts and bond yields
+- KEEP — IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here’s why — runner-up: score 6, cost savings from route cuts
+- KEEP — Grand Theft Auto VI — runner-up: score 9, record-breaking game sales
+- KEEP — Google — runner-up: score 9, advertising revenue empire
+- KEEP — Avengers: Doomsday — runner-up: score 9, massive production budget and global box office
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, box office rankings and revenues
+- KEEP — Ramayana: Part 1 — runner-up: score 6, budget and expected box office
+- KEEP — Drishyam: The Conclusion — runner-up: score 6, sequel budget and box office
