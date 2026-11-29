@@ -1,0 +1,91 @@
+# Tata Steel — 20261130-0345
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-29T22:15:46.156975+00:00
+- **Trend:** "Tata Steel board to review stakeholder feedback on APL Apollo deal on Dec 1" via feed
+- **Angle:** multi‑billion acquisition under scrutiny
+
+## Every candidate fact and its checks
+- **In May 2025, the company opened a new facility in Odisha, expanding Kalinganagar's annual capacity from 3 million to 8 million tonnes following a ₹27,000 crore investment.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Steel&oldid=1387760916
+  - FAIL `g_on_topic` — fact does not name the topic 'Tata Steel'
+- **On 25 February 2025, Tata Steel Limited invested $1,238 million (₹10,727 crore) to acquire 788.5 crore additional shares of its subsidiary, T Steel Holdings Pte. Ltd., maintaining its 100% ownership.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Steel&oldid=1387760916
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Steel&oldid=1387760916
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - FAIL `style` — claim longer than 25 words
+
+## Sources fetched
+- Wikipedia (2923 words): https://en.wikipedia.org/w/index.php?title=Tata%20Steel&oldid=1387760916
+- BusinessLine (241 words): https://www.thehindubusinessline.com/companies/tata-steel-board-to-review-stakeholder-feedback-on-apl-apollo-deal-on-dec-1/article71758384.ece
+- Mint (859 words): https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html
+- The Economic Times (206 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-board-to-meet-on-december-1-to-discuss-shareholders-feedback-on-apl-apollo-deal/articleshow/136271638.cms
+- BBC (archived) (954 words): https://web.archive.org/web/20130726032200/http://news.bbc.co.uk/2/hi/business/6944461.stm
+- BBC (archived) (721 words): https://web.archive.org/web/20131214083630/http://news.bbc.co.uk/2/hi/business/6068244.stm
+- The Guardian (542 words): https://www.theguardian.com/business/2020/jun/24/uk-government-and-tata-steel-close-to-rescue-deal-saving-8000-jobs
+- The Economic Times (565 words): https://economictimes.indiatimes.com/tatas-bail-out-tayo-rolls-rights-issue-too/articleshow/3825513.cms
+
+## Topic decisions
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or book.)
+- drop — Ramayana: Part 1 — angle score 3 < 6
+- drop — P. J. Gallagher (comedian) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in legal issues.)
+- drop — Survivor Series: WarGames (2026) — angle score 4 < 6
+- drop — Jess Wilson — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — The Hunger Games: Sunrise on the Reaping — angle score 5 < 6
+- drop — You Can See Everything — safety: UNSURE (Unclear context, likely film or book.)
+- drop — The Feeling of Power — safety: UNSURE (Unclear context, likely film or book.)
+- drop — Delta Goodrem — safety: UNSAFE (Individual person, not a business entity.)
+- drop — XHamster — safety: UNSAFE (Adult content platform.)
+- drop — Mckenna Grace — safety: UNSAFE (Individual person, likely a minor.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — The Mosquito Bowl — safety: UNSURE (Unclear context, likely film or book.)
+- drop — Drishyam: The Conclusion — angle score 4 < 6
+- drop — The Hunting Wives — angle score 2 < 6
+- drop — Hunter Schafer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — luis arraez — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — josh johnson — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — suns vs jazz — angle score 2 < 6
+- drop — viral videos — safety: UNSAFE (Headlines involve dangerous stunts and police action.)
+- drop — como 1907 vs juventus fc standings — angle score 2 < 6
+- drop — rhamondre stevenson — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — arraez — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — spurs vs celtics — angle score 2 < 6
+- drop — on — safety: UNSAFE (Headlines involve politicians, elections, and political parties.)
+- drop — grizzlies vs lakers — angle score 2 < 6
+- drop — borussia dortmund vs leverkusen standings — angle score 3 < 6
+- drop — hawks vs knicks — angle score 2 < 6
+- drop — kevin burkhardt — safety: UNSAFE (Individual person (broadcaster), not a company.)
+- drop — treylon burks — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — atlético-mg x vasco da gama — angle score 3 < 6
+- drop — cavaliers vs heat — angle score 2 < 6
+- drop — porto vs sporting — angle score 3 < 6
+- drop — sugar ray leonard — safety: UNSAFE (Topic is a person on their own.)
+- drop — mouni roy — safety: UNSAFE (Topic is a person on their own.)
+- drop — Harsh winter in Europe could drive energy prices 'even higher', agency boss warns — no verifiable fact in the last 24 h; resting
+- drop — 'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland — angle score 5 < 6
+- drop — Why solo dining is a rising self-care trend — angle score 1 < 6
+- drop — Independent shops pin hopes on Christmas events — angle score 3 < 6
+- drop — Something has changed in India-US relations: Former Foreign Secretary Shyam Saran — safety: UNSAFE (Involves politicians and international relations.)
+- drop — Centrica Issues Jobs Warning as UK Rejects Gas-Storage Deal — angle score 4 < 6
+- drop — Who is Sam Liang? The man behind AI startup Otter.ai that generates $100 million in revenue — safety: UNSAFE (Topic is a person on their own.)
+- drop — This woman wanted 50 chicks but got 500; what she did next? Unusual story behind a  ₹8.56 lakh crore poultry industry — safety: UNSAFE (Topic is a private individual.)
+- drop — Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata &amp; every shareholder - Top discussion points — no business angle returned
+- drop — India's energy transition model offers developing economies a path to growth beyond fossil fuels — angle score 2 < 6
+- drop — Airbus says India's sustainable aviation fuel ecosystem is maturing as sector gathers pace: Report — angle score 5 < 6
+- drop — Stainless player Ratnaveer Precision looks 32% revenue growth in FY27 — no verifiable fact in the last 24 h; resting
+- drop — Netflix's gaming strategy is maturing. Will it pay off? — angle score 5 < 6
+- KEEP — Tata Steel board to review stakeholder feedback on APL Apollo deal on Dec 1 — PICKED: score 8, multi‑billion acquisition under scrutiny
+- KEEP — Tata Steel board to weigh changes to APL Apollo deal; open offer extended — runner-up: score 8, re‑opened offer alters deal value
+- KEEP — Tata Steel board to meet on December 1 to discuss shareholders' feedback on APL Apollo deal — runner-up: score 8, shareholder feedback shapes mega‑deal
+- KEEP — BAT to sell remaining 6.28% stake in ITC Hotels through block deal — runner-up: score 7, block sale valuation disclosed
+- KEEP — SP Group backs share buyback for liquidity, opposes capital reduction plan — runner-up: score 7, buyback size drives market reaction
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, Box‑office totals and overseas share
+- KEEP — Grand Theft Auto VI — runner-up: score 8, Pre‑order revenue and in‑game microtransactions
+- KEEP — Blade Runner 2099 — runner-up: score 6, Series budget and global streaming rights
