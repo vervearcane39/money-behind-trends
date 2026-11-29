@@ -1,0 +1,120 @@
+# Lodha Developers — 20261129-1800
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-29T12:30:05.175258+00:00
+- **Trend:** "Lodha Developers to invest over ₹6,000 crore in FY27 on construction works" via feed
+- **Angle:** ₹6,000 cr construction spend
+
+## Every candidate fact and its checks
+- **The number was around ₹4,800 crore in the 2025-26 fiscal.**
+  - source: https://www.thehindubusinessline.com/news/real-estate/lodha-developers-to-invest-over-6000-crore-in-fy27-on-construction-works/article71757371.ece
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **It sold properties worth ₹20,530 crore in the preceding 2025-26 financial year.**
+  - source: https://www.thehindubusinessline.com/news/real-estate/lodha-developers-to-invest-over-6000-crore-in-fy27-on-construction-works/article71757371.ece
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **The target is ₹24,000 crore in the 2026-27 fiscal year.**
+  - source: https://www.thehindubusinessline.com/news/real-estate/lodha-developers-to-invest-over-6000-crore-in-fy27-on-construction-works/article71757371.ece
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **The company’s total construction spend will cross Rs 6,000 crore this fiscal year, up from around Rs 4,800 crore in the 2025-26 fiscal.**
+  - source: https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lodha-developers-to-invest-over-rs-6000-crore-in-fy27-to-boost-construction-and-strengthen-execution-capabilities/articleshow/136264427.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **Lodha Developers aims to meet a sales bookings target of Rs 24,000 crore in the 2026-27 fiscal year.**
+  - source: https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lodha-developers-to-invest-over-rs-6000-crore-in-fy27-to-boost-construction-and-strengthen-execution-capabilities/articleshow/136264427.cms
+  - PASS `a_quote_verbatim` — https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lodha-developers-to-invest-over-rs-6000-crore-in-fy27-to-boost-construction-and-strengthen-execution-capabilities/articleshow/136264427.cms
+  - FAIL `b_claim_in_quote` — names not in quote: ['lodha', 'developers']
+- **It sold properties worth Rs 20,530 crore in the preceding 2025-26 financial year.**
+  - source: https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lodha-developers-to-invest-over-rs-6000-crore-in-fy27-to-boost-construction-and-strengthen-execution-capabilities/articleshow/136264427.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **As of 2025, Lodha Group had a market capitalisation of approximately ₹119,000 crore.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In December 2025, the company entered the Delhi–National Capital Region market with a reported revenue potential of ₹3,600 crore.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **In January 2026, the company signed an MoU to invest ₹1.3 trillion to develop a 2.5 GW data centre park at Palava.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **The company recorded consolidated revenue from operations of ₹16,676.2 crore in FY2025–26.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+- **Its EBITDA stood at ₹4,920 crore and profit after tax increased to ₹3,430 crore in FY2025–26.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+  - FAIL `g_on_topic` — fact does not name the topic 'Lodha Developers'
+
+## Sources fetched
+- Wikipedia (965 words): https://en.wikipedia.org/w/index.php?title=Lodha%20Group&oldid=1388096212
+- BusinessLine (468 words): https://www.thehindubusinessline.com/news/real-estate/lodha-developers-to-invest-over-6000-crore-in-fy27-on-construction-works/article71757371.ece
+- The Economic Times (433 words): https://economictimes.indiatimes.com/industry/services/property-/-cstruction/lodha-developers-to-invest-over-rs-6000-crore-in-fy27-to-boost-construction-and-strengthen-execution-capabilities/articleshow/136264427.cms
+- The Times of India (447 words): https://timesofindia.indiatimes.com/city/mumbai/bjp-mla-mangal-prabhat-lodha-in-mumbai-is-richest-builder-in-india/articleshow/66744505.cms
+- The Times of India (413 words): https://timesofindia.indiatimes.com/city/mumbai/Prime-Altamont-Road-property-of-US-consulate-sells-for-Rs-342-crore/articleshow/17577670.cms
+- The Times of India (297 words): https://timesofindia.indiatimes.com/city/mumbai/international-investor-tatas-buy-wadala-building-for-rs-1350-crore/articleshow/71212329.cms
+- The Economic Times (222 words): https://economictimes.indiatimes.com/industry/services/advertising/aishwarya-rai-to-endorse-lodhas-worli-project/articleshow/21925698.cms
+- The Economic Times (405 words): https://brandequity.economictimes.indiatimes.com/news/research/advertising/power-couple-akshay-kumar-and-twinkle-khanna-to-endorse-lodha-group/51583990
+
+## Topic decisions
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or book.)
+- drop — Ramayana: Part 1 — angle score 5 < 6
+- drop — P. J. Gallagher (comedian) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in legal issues.)
+- drop — Jess Wilson — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — You Can See Everything — safety: UNSURE (Unclear context, likely film or book.)
+- drop — The Feeling of Power — safety: UNSURE (Unclear context, likely film or book.)
+- drop — Delta Goodrem — safety: UNSAFE (Individual person, not a business entity.)
+- drop — XHamster — safety: UNSAFE (Adult content platform.)
+- drop — Mckenna Grace — safety: UNSAFE (Individual person, likely a minor.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — The Mosquito Bowl — safety: UNSURE (Unclear context, likely film or book.)
+- drop — Drishyam: The Conclusion — angle score 5 < 6
+- drop — The Hunting Wives — angle score 2 < 6
+- drop — Blade Runner 2099 — angle score 5 < 6
+- drop — Hunter Schafer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — jordon hudson bill belichick — safety: UNSAFE (Involves private individuals and personal relationships.)
+- drop — brandon mcmullen — safety: UNSAFE (Individual person, not a company or product.)
+- drop — rohit pawar — safety: UNSAFE (Politician involved in political controversy.)
+- drop — aibe 22 answer key — angle score 0 < 6
+- drop — sikandar raza — safety: UNSAFE (Individual person, not a company or product.)
+- drop — sara arjun — safety: UNSAFE (Individual person, not a company or product.)
+- drop — premanand ji maharaj — safety: UNSAFE (Religious figure and place of worship.)
+- drop — rory mcilroy — safety: UNSAFE (Individual person, not a company or product.)
+- drop — udinese - fiorentina — angle score 5 < 6
+- drop — warren buffett bear market advice — safety: UNSAFE (Individual person, not a company or product.)
+- drop — american bitcoin reserve — safety: UNSAFE (Involves government policy and political legislation.)
+- drop — ryan day departure rumors ohio state — safety: UNSAFE (Individual person, not a company or product.)
+- drop — eli lilly $34 billion spending — tried: only 0 usable news source(s)
+- drop — gisele bündchen — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Harsh winter in Europe could drive energy prices 'even higher', agency boss warns — angle score 3 < 6
+- drop — Table for one: Why my self-care treat is a fancy meal on my own — angle score 0 < 6
+- drop — Independent shops pin hopes on Christmas events — angle score 3 < 6
+- drop — How to cut the cost of Christmas, from dinners to days out — angle score 0 < 6
+- drop — Indian telecom gear maker Lekha Wireless expects to deploy 6G by 2032 — angle score 4 < 6
+- drop — FanCode explores acquisitions, JVs to expand in overseas markets — angle score 5 < 6
+- drop — Who is Andrej Karpathy? Meet AI researcher at Anthropic who made a civilisation-style US map, coined 'vibe coding' — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Inflation has shoppers hunting for value. That bodes well for Black Friday — angle score 5 < 6
+- drop — Teachers’ pensions stopped as transfer to new administrator unleashes chaos — safety: UNSAFE (Involves government administration and public service disruption.)
+- drop — As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart — angle score 4 < 6
+- drop — Are Britain’s railways becoming less safe? — safety: UNSAFE (Involves safety concerns and potential accidents.)
+- drop — Help Neets into work or education to limit impact of shrinking population, experts say — angle score 3 < 6
+- KEEP — Lodha Developers to invest over ₹6,000 crore in FY27 on construction works — PICKED: score 9, ₹6,000 cr construction spend
+- KEEP — Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal — runner-up: score 9, $246 m stake sale
+- KEEP — Lodha Developers to invest over Rs 6,000 cr in FY27 on construction works — runner-up: score 9, ₹6,000 cr construction spend duplicate
+- KEEP — NTPC plans 4.8 GW of fresh thermal capacity; to float tenders by H1 FY28 — runner-up: score 8, New thermal capacity investment cost
+- KEEP — isl — runner-up: score 7, broadcast rights and matchday revenue
+- KEEP — Hindustan Copper aims to triple production in 3 years: CMD — runner-up: score 7, production increase investment
+- KEEP — Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns — runner-up: score 7, potential IPO valuation
+- KEEP — Amazon now tops Fortune 500, but Jeff Bezos once predicted its downfall — This former No. 1 giant actually went bankrupt — runner-up: score 7, Fortune 500 ranking revenue
+- KEEP — motogp — runner-up: score 6, sponsorship and prize money
+- KEEP — Greaves Electric eyes fresh manufacturing capacity as Ampere sales surge — runner-up: score 6, Ampere sales growth driving capacity
+- KEEP — AI data centre boom pushes up prices of phones, laptops in India — runner-up: score 6, Data‑centre demand inflates device prices
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses
+- KEEP — Grand Theft Auto VI — runner-up: score 8, expected launch revenue and development cost
+- KEEP — Survivor Series: WarGames (2026) — runner-up: score 6, pay-per-view revenue expectations
+- KEEP — The Hunger Games: Sunrise on the Reaping — runner-up: score 6, production budget and franchise earnings
