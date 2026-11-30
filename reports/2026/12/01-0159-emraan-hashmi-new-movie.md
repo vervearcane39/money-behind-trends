@@ -1,0 +1,84 @@
+# Emraan Hashmi New Movie — 20261201-0159
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-30T20:29:03.499577+00:00
+- **Trend:** "emraan hashmi new movie" via google_trends (IN)
+- **Angle:** opening weekend box office
+
+## Every candidate fact and its checks
+- **'Ramayana: Rise Of A Legend' was released on November 5, 2026.**
+  - source: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-day-25-vs-gunmaaster-g9-and-yeh-prem-mol-liya-day-4-box-office-collection-live-ranbir-kapoors-film-dominates-over-new-releases-monday-test-will-be-crucial/articleshow/136288719.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Emraan Hashmi New Movie'
+
+## Sources fetched
+- Wikipedia (3919 words): https://en.wikipedia.org/w/index.php?title=Emraan%20Hashmi&oldid=1387683564
+- The Times of India (369 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-day-25-vs-gunmaaster-g9-and-yeh-prem-mol-liya-day-4-box-office-collection-live-ranbir-kapoors-film-dominates-over-new-releases-monday-test-will-be-crucial/articleshow/136288719.cms
+- Hindustan Times (archived) (292 words): https://web.archive.org/web/20130513101520/http://www.hindustantimes.com/Entertainment/Reviews/Review-Awarapan/Article1-233875.aspx
+- Hindustan Times (archived) (1449 words): https://web.archive.org/web/20131110081811/http://www.hindustantimes.com/Entertainment/reviews/Critics-review-Ek-Thi-Daayan-is-a-blend-of-horror-psycho-thriller/Article1-1046959.aspx
+- Hindustan Times (archived) (403 words): https://web.archive.org/web/20130210141956/http://www.hindustantimes.com/Entertainment/Hollywood/Emraan-Hashmi-signs-Danis-Tanovic-s-next-Anurag-Kashyap-to-co-produce/Article1-953148.aspx
+- Hindustan Times (archived) (321 words): https://web.archive.org/web/20130513065733/http://www.hindustantimes.com/entertainment/bollywood/Crook-about-racial-attacks-on-Indians-in-Australia/Article1-608183.aspx
+- Hindustan Times (archived) (1315 words): https://web.archive.org/web/20130513080244/http://www.hindustantimes.com/Entertainment/Bollywood/Critics-go-gaga-over-The-Dirty-Picture/Article1-776922.aspx
+- Hindustan Times (archived) (1484 words): https://web.archive.org/web/20121108165241/http://www.hindustantimes.com/Entertainment/Bollywood/Critics-verdict-Shanghai-is-a-must-watch/Article1-867830.aspx
+
+## Topic decisions
+- drop — Mike Love — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Beach Boys — safety: UNSAFE (Music group, not a company or product.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or medical term.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, involved in legal controversies.)
+- drop — Al Jardine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, strictly prohibited topic.)
+- drop — Brian Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dennis Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Unclear context, could be film or book.)
+- drop — The Hunger Games: Sunrise on the Reaping — angle score 5 < 6
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Carl Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Rideau Street McDonald's — safety: UNSAFE (Specific location, likely associated with crime or incident.)
+- drop — Neem Karoli Baba — safety: UNSAFE (Religious figure, involves religion and spiritual practice.)
+- drop — Santa Muerte — safety: UNSAFE (Religious figure and spiritual practice.)
+- drop — The Mosquito Bowl — safety: UNSAFE (Health and medical claims regarding disease.)
+- drop — massachusetts drivers license — safety: UNSAFE (Involves politician Governor Healey in headlines.)
+- drop — cagliari vs milan — angle score 5 < 6
+- drop — walker lyons — safety: UNSAFE (Individual person, not a company.)
+- drop — aeropuerto internacional de miami — angle score 4 < 6
+- drop — benfica vs famalicão — angle score 4 < 6
+- drop — piyush mishra sunil grover — safety: UNSAFE (Individual persons, not companies.)
+- drop — espanyol vs getafe — angle score 3 < 6
+- drop — ftc — safety: UNSAFE (Government regulatory body and legal settlement.)
+- drop — lausd — safety: UNSAFE (Government school district entity.)
+- drop — dameon pierce — safety: UNSAFE (Individual athlete.)
+- drop — carolyn bessette kennedy — safety: UNSAFE (Deceased private individual.)
+- drop — walmart — angle score 5 < 6
+- drop — nme — angle score 2 < 6
+- drop — chi — safety: UNSAFE (Health and medical claims.)
+- drop — kiran rijiju — safety: UNSAFE (Individual politician.)
+- drop — spotify wrapped 2026 — angle score 5 < 6
+- drop — Should I fix my energy bill? Four things to consider as prices soar — angle score 2 < 6
+- drop — Chancellor to advise households to consider fixing energy prices ahead of January increase — safety: UNSAFE (Involves a specific politician (Chancellor).)
+- drop — East Midlands Railway to enter public ownership in May — angle score 5 < 6
+- drop — Are you paying too much tax? Here's how to check — no business angle returned
+- drop — Tata Sons board clears IPO plan, rejects Noel Tata’s merger proposal — tried: no clean topic name for a news headline
+- drop — Industrial production jumps over 13% in October, driven by manufacturing, electricity — angle score 5 < 6
+- drop — Rabi sowing falls 9%, wheat acreage down 12%; mustard 3% up — angle score 4 < 6
+- drop — From scripts to screen with AI: Bengaluru company EloElo Group wants to change the economics of content creation — angle score 3 < 6
+- drop — Netflix Hires Former Warner Bros. Film Chiefs for New Label — angle score 4 < 6
+- drop — Anant Ambani completes Govardhan Parikrama; Reliance announces  ₹18 cr Braj initiative, ‘Anant bhoj’ for devotees — safety: UNSAFE (Involves religious practice and private individual.)
+- drop — Jensen Huang-Alice Huang affair: What Gigabyte says about claims it introduced Nvidia CEO to Chinese businesswoman — safety: UNSAFE (Involves private individuals and personal controversy.)
+- drop — Indigo CEO Willie Walsh faces probe over alleged workplace affair: Report — safety: UNSAFE (Involves private individual and personal controversy.)
+- drop — Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors — no verifiable fact in the last 24 h; resting
+- drop — Why B2B marketing must help buyers make the decision: Not just discover the brand — angle score 2 < 6
+- drop — Netflix taps seasoned WBD execs for new film label — angle score 4 < 6
+- KEEP — emraan hashmi new movie — PICKED: score 7, opening weekend box office
+- KEEP — Private airports' revenue to grow 10-12% to Rs 27,000 crore this fiscal: Crisil — runner-up: score 7, Private airport revenue forecast
+- KEEP — rockstar gta 6 dlc expansion — runner-up: score 6, DLC microtransaction forecast
+- KEEP — hero world challenge — runner-up: score 6, prize purse and sponsorship
+- KEEP — Q2 GDP growth surprises on the upside at 7.9%; full year expansion seen at 7% plus — runner-up: score 6, quarterly GDP growth rate
+- KEEP — US, China lead exits from gold ETFs as outflows topped inflows last week — runner-up: score 6, ETF outflows vs inflows
+- KEEP — Mastercard Picks India's CCAvenue to bring click to pay to UAE Merchants — runner-up: score 6, Click to pay UAE launch
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office
+- KEEP — Grand Theft Auto VI — runner-up: score 9, launch sales and microtransactions
+- KEEP — Ramayana: Part 1 — runner-up: score 7, box office collection
+- KEEP — Survivor Series: WarGames (2026) — runner-up: score 6, PPV and ticket revenue
