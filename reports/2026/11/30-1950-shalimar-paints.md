@@ -1,0 +1,81 @@
+# Shalimar Paints — 20261130-1950
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-11-30T14:20:25.508568+00:00
+- **Trend:** "Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors" via feed
+- **Angle:** QIP fundraise of 400 crore
+
+## Every candidate fact and its checks
+- **The broader fundraising programme of up to Rs 1,000 crore was approved by the board on August 12 and shareholders on September 11, 2026.**
+  - source: https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/shalimar-paints-raises-rs-400-cr-through-qip-brings-global-institutional-investors/articleshow/136296839.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Shalimar Paints'
+- **On a pro forma basis, the combined entity reported revenue of Rs 19,839 crore and EBITDA of Rs 1,709 crore in FY26.**
+  - source: https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/shalimar-paints-raises-rs-400-cr-through-qip-brings-global-institutional-investors/articleshow/136296839.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Shalimar Paints'
+
+## Sources fetched
+- Wikipedia (275 words): https://en.wikipedia.org/w/index.php?title=Shalimar%20Paints&oldid=1370140306
+- The Economic Times (743 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/shalimar-paints-raises-rs-400-cr-through-qip-brings-global-institutional-investors/articleshow/136296839.cms
+
+## Topic decisions
+- drop — Mike Love — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Beach Boys — safety: UNSAFE (Music group, not a company or product.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or medical term.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, involved in legal controversies.)
+- drop — Al Jardine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, strictly prohibited topic.)
+- drop — Brian Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dennis Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Unclear context, could be film or book.)
+- drop — The Hunger Games: Sunrise on the Reaping — angle score 5 < 6
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Carl Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Rideau Street McDonald's — safety: UNSAFE (Likely involves crime or disaster at specific location.)
+- drop — Neem Karoli Baba — safety: UNSAFE (Religious figure, involves religion and spirituality.)
+- drop — Santa Muerte — safety: UNSAFE (Religious figure and practice.)
+- drop — The Mosquito Bowl — safety: UNSAFE (Health and medical claims.)
+- drop — northeast united vs punjab — angle score 4 < 6
+- drop — sreenidi deccan fc vs gokulam kerala fc standings — angle score 3 < 6
+- drop — rsa — safety: UNSAFE (Headlines discuss global chaos and fears.)
+- drop — ncp sharad pawar — safety: UNSAFE (Politician and political party.)
+- drop — maura healey — safety: UNSAFE (Politician.)
+- drop — abu dhabi knight riders vs mi emirates — angle score 5 < 6
+- drop — hunting wives netflix — safety: UNSAFE (Headlines involve political controversy.)
+- drop — andrew boutros broadview six testimony — safety: UNSAFE (Ongoing court case and crime.)
+- drop — lindblad expeditions — tried: only 0 usable news source(s)
+- drop — aids day — safety: UNSAFE (Health and medical claims.)
+- drop — cristiano ronaldo jr — safety: UNSAFE (Private individual and minor.)
+- drop — the hunting wives netflix — safety: UNSAFE (Adult content references.)
+- drop — mibom mosu — safety: UNSAFE (Person on their own.)
+- drop — justin hartley tracker cast changes — safety: UNSAFE (Person on their own.)
+- drop — today show steals and deals — angle score 2 < 6
+- drop — Chancellor to advise households to consider fixing energy prices ahead of January increase — safety: UNSAFE (Politician and political advice.)
+- drop — Should I fix my energy bill? Four things to consider as prices soar — angle score 1 < 6
+- drop — Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says — angle score 4 < 6
+- drop — Are you paying too much tax? Here's how to check — angle score 1 < 6
+- drop — Sparks fly in Lok Sabha over Delimitation Bills as Shah, Opposition trade barbs — safety: UNSAFE (Involves politicians and political party debates.)
+- drop — Indian cotton prices lag global gains as demand remains subdued — angle score 5 < 6
+- drop — Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec — angle score 4 < 6
+- drop — Sula enters high-strength carbonated wine segment with Game On — angle score 3 < 6
+- drop — Adani Airport can't pick winners and losers in Mumbai skies, says IATA in letter to Civil Aviation Min — angle score 2 < 6
+- drop — Why B2B marketing must help buyers make the decision: Not just discover the brand — angle score 2 < 6
+- drop — Beyond the boardroom: Why senior leaders need room to rethink how they decide — angle score 2 < 6
+- drop — Netflix's gaming strategy is maturing. Will it pay off? — angle score 5 < 6
+- drop — Stock markets head for worst month since March; Iraq ‘considers suspending Opec membership’ – business live — angle score 4 < 6
+- drop — Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her — safety: UNSAFE (Involves private individual and personal scandal.)
+- drop — Chancellor to write to households advising them to fix energy bill tariffs — safety: UNSAFE (Involves a specific politician (Chancellor).)
+- drop — GST registration cancellation to go automatic from December 1, refund streamlined — angle score 3 < 6
+- KEEP — Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors — PICKED: score 8, QIP fundraise of 400 crore
+- KEEP — Private airports' revenue to grow 10-12% to Rs 27,000 crore this fiscal: Crisil — runner-up: score 8, Private airport revenue 27k crore
+- KEEP — Vistry shares plunge as housebuilder seeks £500m cash injection — runner-up: score 8, £500m cash injection plan
+- KEEP — Tata Sons board clears IPO roadmap despite Noel Tata's dissent ahead of Dec 11 RBI deadline — runner-up: score 7, upcoming Tata IPO valuation
+- KEEP — bowl projections 2026 — runner-up: score 6, bowl game payout amounts
+- KEEP — British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal — runner-up: score 6, sale of 6.3% stake
+- KEEP — Mastercard Picks India's CCAvenue to bring click to pay to UAE Merchants — runner-up: score 6, Cardless payment rollout in UAE
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office
+- KEEP — Grand Theft Auto VI — runner-up: score 8, expected launch revenue
+- KEEP — Survivor Series: WarGames (2026) — runner-up: score 7, PPV buyrate and ticket sales
+- KEEP — Ramayana: Part 1 — runner-up: score 6, budget vs box office
