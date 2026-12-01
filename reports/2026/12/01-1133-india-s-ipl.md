@@ -1,0 +1,72 @@
+# India’s IPL — 20261201-1133
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-01T06:03:27.683321+00:00
+- **Trend:** "India’s IPL is getting too rich for cricket" via feed
+- **Angle:** exploding media rights revenue
+
+## Sources fetched
+- The Economic Times (783 words): https://economictimes.indiatimes.com/industry/media/entertainment/media/indias-ipl-is-getting-too-rich-for-cricket-bcci-indian-premier-league-media-rights-reliance-ambani-ipl-more-teams-to-join/articleshow/136313597.cms
+
+## Topic decisions
+- drop — Mike Love — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ramayana: Part 1 — angle score 5 < 6
+- drop — The Beach Boys — safety: UNSAFE (Music group, not a company or product.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or medical term.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, involved in legal controversies.)
+- drop — Al Jardine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, strictly prohibited topic.)
+- drop — Brian Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dennis Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Unclear context, could be film or book.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Carl Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Rideau Street McDonald's — safety: UNSAFE (Likely involves crime or disaster at specific location.)
+- drop — Neem Karoli Baba — safety: UNSAFE (Religious figure, involves religion and spirituality.)
+- drop — Santa Muerte — safety: UNSAFE (Religious figure and spiritual practice.)
+- drop — The Mosquito Bowl — safety: UNSAFE (Sports venue associated with political controversy.)
+- drop — nme — safety: UNSAFE (Headlines report death of a private individual.)
+- drop — taiwan index — angle score 5 < 6
+- drop — toyota fortuner facelift — angle score 4 < 6
+- drop — advent calendar — safety: UNSAFE (Religious tradition and festive practice.)
+- drop — gautam gambhir — safety: UNSAFE (Individual person, not a company or product.)
+- drop — phony hulu — angle score 3 < 6
+- drop — floyd mayweather — safety: UNSAFE (Individual person involved in legal disputes.)
+- drop — salli newman — safety: UNSAFE (Individual person, headline mentions tribute/death.)
+- drop — dylan cardwell — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — How gaming chip maker Nvidia became an AI giant worth trillions – in charts — tried: no clean topic name for a news headline
+- drop — Should I fix my energy bill? Four things to consider as prices soar — angle score 4 < 6
+- drop — US issues rare warning over risks of doing business in China — safety: UNSAFE (Involves government political and trade relations.)
+- drop — SBI research sees 7.7% FY27 growth, calls for 50 bps RBI rate hike in December — angle score 5 < 6
+- drop — Sensex today | Stock Market Live: Sensex falls 650 points, Nifty hovers below 25,950 as profit-booking weighs — angle score 5 < 6
+- drop — IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps — angle score 5 < 6
+- drop — Stablecoin probe: ED raids 4 Bengaluru premises; Aspora’s alleged  ₹4,000-cr remittances, Dodo Payments under scanner - — safety: UNSAFE (Involves criminal investigation and raids by enforcement agency.)
+- drop — Surprise inspection at Swiggy Instamart store in Visakhapatnam, 69 tonnes of rice seized: Report reveals what went wrong — safety: UNSAFE (Involves seizure of goods and regulatory violation.)
+- drop — IndiGo CEO Willie Walsh and his workplace affairs: What happened at IAG and IATA? — safety: UNSAFE (Focuses on a private individual's personal conduct.)
+- drop — Accor and Adani Realty enter into strategic management agreement encompassing four hotels — angle score 5 < 6
+- drop — Govt weighs easing airport access as delays hurt aircraft repair firms — angle score 3 < 6
+- drop — Indigo CEO Willie Walsh faces probe over alleged workplace affair: Report — safety: UNSAFE (Involves a private individual and personal controversy.)
+- drop — Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors — no verifiable fact in the last 24 h; resting
+- drop — Netflix taps seasoned WBD execs for new film label — angle score 4 < 6
+- drop — 'Hunger Games' feasts at lackluster Thanksgiving box office — no verifiable fact in the last 24 h; resting
+- drop — Netflix's gaming strategy is maturing. Will it pay off? — angle score 5 < 6
+- drop — Anthropic says it has cracked form of advanced data protection encryption — angle score 2 < 6
+- drop — Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation — safety: UNSAFE (Involves legislation, fines, and political action.)
+- drop — Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects — safety: UNSAFE (Involves criminal inquiry and identified suspects.)
+- drop — Burnham calls for global action on AI to avoid ‘significant harm’ — safety: UNSAFE (Involves a politician and political advocacy.)
+- KEEP — India’s IPL is getting too rich for cricket — PICKED: score 9, exploding media rights revenue
+- KEEP — encube ethicals ipo — runner-up: score 8, IPO valuation and subscription demand
+- KEEP — Latest Accor deal takes up to 4,200 rooms in 17 hotels under Adani hospitality belt — runner-up: score 8, Hotel room inventory and revenue potential
+- KEEP — disneyland — runner-up: score 7, Ticket sales and seasonal promotions
+- KEEP — Foxconn files for EV design registration in India as auto ambitions broaden — runner-up: score 7, EV design patents and projected sales
+- KEEP — india gold price drop — runner-up: score 6, Spot price fluctuations and market volume
+- KEEP — dc studios executive leadership change — runner-up: score 6, Leadership shift and upcoming slate budgets
+- KEEP — gold price today december 1 — runner-up: score 6, Daily spot price and trading volume
+- KEEP — Commercial LPG cylinder prices hiked by  ₹20 in Delhi from December 1; domestic rates unchanged — runner-up: score 6, ₹20 LPG price hike
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, Domestic and overseas grosses
+- KEEP — Grand Theft Auto VI — runner-up: score 9, Pre‑order sales and in‑game monetisation
+- KEEP — The Hunger Games: Sunrise on the Reaping — runner-up: score 8, Franchise box office and merchandising
+- KEEP — Survivor Series: WarGames (2026) — runner-up: score 7, PPV buys and ticket revenue
