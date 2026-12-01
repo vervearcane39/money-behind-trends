@@ -1,0 +1,87 @@
+# Hunger Games — 20261201-0832
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-01T03:02:48.878744+00:00
+- **Trend:** "'Hunger Games' feasts at lackluster Thanksgiving box office" via feed
+- **Angle:** Thanksgiving box office earnings
+
+## Every candidate fact and its checks
+- **Zootopia 2 debuted in 2025 with nearly $159 million in ticket sales during the same period.**
+  - source: https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html
+  - FAIL `g_on_topic` — fact does not name the topic 'Hunger Games'
+- **In 2026, "Hoppers" generated more than $255 million globally with its $389 million haul.**
+  - source: https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html
+  - FAIL `g_on_topic` — fact does not name the topic 'Hunger Games'
+
+## Sources fetched
+- Wikipedia (3930 words): https://en.wikipedia.org/w/index.php?title=The%20Hunger%20Games&oldid=1388409188
+- CNBC (720 words): https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html
+- NPR (5424 words): https://www.npr.org/2012/08/07/157795366/your-favorites-100-best-ever-teen-novels
+- BBC (312 words): https://www.bbc.com/news/entertainment-arts-50302788
+- BBC (418 words): https://www.bbc.com/news/world-asia-30110280
+- NPR (619 words): https://www.npr.org/2013/11/27/247379498/more-girls-target-archery-inspired-by-the-hunger-games
+- NPR (810 words): https://www.npr.org/2020/05/19/858059553/the-ballad-of-songbirds-and-snakes-is-a-lackluster-prequel-to-the-hunger-games
+- BBC (2124 words): https://www.bbc.com/news/articles/c74ne108e4vo
+
+## Topic decisions
+- drop — Mike Love — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Beach Boys — safety: UNSAFE (Music group, not a company or product.)
+- drop — Archaic smile — safety: UNSURE (Unclear context, likely art or medical term.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, involved in legal controversies.)
+- drop — Al Jardine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Bronson Reed — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, strictly prohibited topic.)
+- drop — Brian Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dennis Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Unclear context, could be film or book.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Carl Wilson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Billy Evans (businessman) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Rideau Street McDonald's — safety: UNSAFE (Specific location, likely associated with crime or incident.)
+- drop — Neem Karoli Baba — safety: UNSAFE (Religious figure, involves religion and spiritual practice.)
+- drop — Santa Muerte — safety: UNSAFE (Religious figure and cult, falls under religion category.)
+- drop — The Mosquito Bowl — safety: UNSAFE (Health and medical claims regarding mosquito-borne diseases.)
+- drop — mitchell evans — safety: UNSAFE (Individual person, not a company or product.)
+- drop — laura rutledge — safety: UNSAFE (Individual person, not a company or product.)
+- drop — sol ruca — safety: UNSAFE (Individual person, not a company or product.)
+- drop — apple pay down — angle score 2 < 6
+- drop — lisa salters — safety: UNSAFE (Individual person, not a company or product.)
+- drop — baylor scheierman — safety: UNSAFE (Individual person, not a company or product.)
+- drop — m. night shyamalan — safety: UNSAFE (Individual person, not a company or product.)
+- drop — nicole eggert — safety: UNSAFE (Individual person with health/medical claims in headlines.)
+- drop — insurer — safety: UNSAFE (Headlines involve federal investigation and crime.)
+- drop — reed sheppard — safety: UNSAFE (Individual person, not a company or product.)
+- drop — nathan lyon — safety: UNSAFE (Individual person, not a company or product.)
+- drop — pistons vs nuggets — angle score 3 < 6
+- drop — mavericks vs celtics — angle score 3 < 6
+- drop — nets vs thunder — angle score 3 < 6
+- drop — How gaming chip maker Nvidia became an AI giant worth trillions – in charts — tried: no clean topic name for a news headline
+- drop — Should I fix my energy bill? Four things to consider as prices soar — angle score 1 < 6
+- drop — US issues rare warning over risks of doing business in China — safety: UNSAFE (Involves politicians and government political actions.)
+- drop — Chancellor to advise households to consider fixing energy prices ahead of January increase — safety: UNSAFE (Involves politicians and government policy advice.)
+- drop — Sensex today | Stock Market Live: Stock to buy today: Cyient — angle score 2 < 6
+- drop — Sensex, Nifty may open lower as profit-booking continues; RBI policy in focus — angle score 2 < 6
+- drop — Nvidia announces expanded national security, export control compliance programs: What did AI chipmaker say — angle score 3 < 6
+- drop — Jensen Huang faces US lawmakers: Nvidia CEO to answer questions on China spy links and chip exports — safety: UNSAFE (Involves politicians and political inquiry.)
+- drop — Who is Damien Bertrand? All about LVMH executive taking charge of Louis Vuitton amid prolonged luxury slowdown — safety: UNSAFE (Topic is a specific individual.)
+- drop — Anthropic delays the training of its latest AI model over safety concerns — angle score 2 < 6
+- drop — Govt weighs easing airport access as delays hurt aircraft repair firms — safety: UNSAFE (Involves government policy and regulation.)
+- drop — Indigo CEO Willie Walsh faces probe over alleged workplace affair: Report — safety: UNSAFE (Involves a private individual and controversy.)
+- drop — Shalimar Paints raises Rs 400 cr through QIP, brings global institutional investors — no verifiable fact in the last 24 h; resting
+- drop — Mastercard Picks India's CCAvenue to bring click to pay to UAE Merchants — angle score 4 < 6
+- drop — Why B2B marketing must help buyers make the decision: Not just discover the brand — angle score 1 < 6
+- drop — Netflix taps seasoned WBD execs for new film label — angle score 3 < 6
+- drop — Netflix's gaming strategy is maturing. Will it pay off? — angle score 4 < 6
+- drop — Anthropic says it has cracked form of advanced data protection encryption — angle score 2 < 6
+- drop — Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation — safety: UNSAFE (Involves legislation and government action.)
+- drop — Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects — safety: UNSAFE (Involves criminal inquiry and suspects.)
+- KEEP — 'Hunger Games' feasts at lackluster Thanksgiving box office — PICKED: score 8, Thanksgiving box office earnings
+- KEEP — Buzzing stocks: Tata Sons IPO plan, PC Jeweller QIP, Zydus acquisition; 11 other stocks in focus — runner-up: score 7, upcoming IPO valuations
+- KEEP — Tata Sons board clears IPO plan, rejects Noel Tata’s merger proposal — runner-up: score 7, proposed IPO size
+- KEEP — How Turkey’s basmati blow became India’s quiet win | Trending commodity picks | EP 125 — runner-up: score 6, export volume and price
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses
+- KEEP — Grand Theft Auto VI — runner-up: score 9, expected launch revenue
+- KEEP — Ramayana: Part 1 — runner-up: score 8, budget vs box office
+- KEEP — Survivor Series: WarGames (2026) — runner-up: score 7, PPV buyrate and ticket sales
+- KEEP — The Hunger Games: Sunrise on the Reaping — runner-up: score 6, production budget and franchise earnings
