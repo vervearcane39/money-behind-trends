@@ -1,0 +1,72 @@
+# Black Friday — 20261202-1845
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-02T13:15:23.303081+00:00
+- **Trend:** "Black Friday and Cyber Monday spending stays strong despite inflation" via feed
+- **Angle:** record consumer spend despite inflation
+
+## Sources fetched
+- CNBC (748 words): https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html
+
+## Topic decisions
+- drop — Michael Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Michael Caine filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Haloti Ngata — safety: UNSAFE (Topic is a person on their own.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Baksh — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Patricia Haines — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Ramayana: Part 1 — angle score 2 < 6
+- drop — Nayirah testimony — safety: UNSAFE (Involves war and political controversy.)
+- drop — Star Wars: Starfighter — angle score 3 < 6
+- drop — Stanley Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Great Escaper — safety: UNSURE (Ambiguous title, could be person or film.)
+- drop — Jason Wilcox — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — Hunter Schafer — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title, could be person or film.)
+- drop — Chuck Schumer — safety: UNSAFE (Politician)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own)
+- drop — Voltron (film) — angle score 4 < 6
+- drop — harshit rana — safety: UNSAFE (Person on their own)
+- drop — angkrish raghuvanshi — safety: UNSAFE (Person on their own)
+- drop — atharva taide — safety: UNSAFE (Person on their own)
+- drop — tim teter — safety: UNSAFE (Person on their own)
+- drop — national signing day 2026 — angle score 5 < 6
+- drop — wordle — the new york times — angle score 1 < 6
+- drop — weather houston — safety: UNSAFE (Disaster/accident risk)
+- drop — premanand maharaj — safety: UNSAFE (Religion and health)
+- drop — syed mushtaq ali trophy schedule — angle score 3 < 6
+- drop — pantone — angle score 2 < 6
+- drop — working families tax cuts charitable deduction — safety: UNSAFE (Political policy)
+- drop — ua22 flight diversion dublin airport — safety: UNSAFE (Accident/incident)
+- drop — christmas music — angle score 1 < 6
+- drop — miniseries — angle score 2 < 6
+- drop — bobby petrino arkansas state interview — safety: UNSAFE (Person on their own)
+- drop — Where will Warren Buffett's billions go? — safety: UNSAFE (Person on their own)
+- drop — Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away — safety: UNSAFE (Person on their own)
+- drop — From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich — safety: UNSAFE (Topic is a private individual.)
+- drop — Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail &amp; energy — no business angle returned
+- drop — Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why — safety: UNSAFE (Involves ongoing court case.)
+- drop — 'I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning — safety: UNSAFE (Private individual and legal questioning.)
+- drop — Nvidia Blackwell’s $3.6 billion deals: How Megaspeed linked China’s Alibaba unit to AI chips amid US curbs — no verifiable fact in the last 24 h; resting
+- drop — Why this 57-year-old said yes to Microsoft’s buyout: He wanted a break, and the vacation policy didn’t help — safety: UNSAFE (Focuses on a private individual.)
+- drop — Planning a Goa holiday? What to know about December flight and stay offers — angle score 3 < 6
+- drop — How to Choose the Right Business Loan for Your Funding Needs — angle score 2 < 6
+- drop — Dhruv Sharma on Bengal’s Solar Future | ET Bengal Ascends 2026 — safety: UNSAFE (Topic is a private individual.)
+- drop — WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat — safety: UNSAFE (Involves government regulation and legal conflict.)
+- drop — Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet — angle score 5 < 6
+- drop — Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner — safety: UNSAFE (Involves politicians and government officials.)
+- drop — Netflix taps seasoned WBD execs for new film label — angle score 3 < 6
+- drop — Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’ — angle score 5 < 6
+- KEEP — Black Friday and Cyber Monday spending stays strong despite inflation — PICKED: score 9, record consumer spend despite inflation
+- KEEP — Ford to end vehicle production in Germany, take up to $2.2 billion in charges — runner-up: score 8, $2.2 billion hit from plant closure
+- KEEP — Emcure Pharma shares down 5.21 %, as promoters to divest stake to meet MPS requirement — runner-up: score 7, Share price move and stake divestiture value
+- KEEP — Cognizant acquires insurance-tech firm illumifin — runner-up: score 7, Acquisition price and synergies estimate
+- KEEP — APL Apollo deal not scrapped, only restructured; acquisition objective stands: Tata Steel CEO — runner-up: score 7, Deal size and steel asset valuation
+- KEEP — Honda Cars India aims to rekindle its market share with multi-powertrain options: CEO — runner-up: score 6, Market‑share recovery and sales forecast
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, Box‑office totals and market share
+- KEEP — Grand Theft Auto VI — runner-up: score 8, Pre‑order revenue and projected sales
