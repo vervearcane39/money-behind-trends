@@ -1,0 +1,75 @@
+# Nvidia Blackwell’s — 20261202-1645
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-02T11:15:29.531545+00:00
+- **Trend:** "Nvidia Blackwell’s $3.6 billion deals: How Megaspeed linked China’s Alibaba unit to AI chips amid US curbs" via feed
+- **Angle:** mega‑deal valuation with Alibaba
+
+## Sources fetched
+- Wikipedia (1151 words): https://en.wikipedia.org/w/index.php?title=Blackwell%20%28microarchitecture%29&oldid=1389050221
+- Mint (844 words): https://www.livemint.com/companies/news/nvidia-blackwell-s-3-6-billion-deals-how-megaspeed-linked-china-s-alibaba-unit-to-ai-chips-amid-us-curbs-11796206539892.html
+- CNBC (877 words): https://www.cnbc.com/2024/03/18/nvidia-announces-gb200-blackwell-ai-chip-launching-later-this-year.html
+- Ars Technica (327 words): https://arstechnica.com/information-technology/2024/03/nvidia-unveils-blackwell-b200-the-worlds-most-powerful-chip-designed-for-ai/
+
+## Topic decisions
+- drop — Michael Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Michael Caine filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Haloti Ngata — safety: UNSAFE (Topic is a person on their own.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Baksh — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Patricia Haines — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Nayirah testimony — safety: UNSAFE (Involves war and political controversy.)
+- drop — Star Wars: Starfighter — angle score 5 < 6
+- drop — Stanley Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Great Escaper — safety: UNSURE (Unclear if person or entertainment product.)
+- drop — Jason Wilcox — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — Hunter Schafer — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if person or entertainment product.)
+- drop — Chuck Schumer — safety: UNSAFE (Politician)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own)
+- drop — rajya sabha delimitation bill — safety: UNSAFE (Political legislation)
+- drop — nirmala sitharaman — safety: UNSAFE (Politician)
+- drop — misa bharti — safety: UNSAFE (Politician)
+- drop — pun vs mum — angle score 2 < 6
+- drop — megyn kelly — safety: UNSAFE (Person on their own)
+- drop — flu symptoms 2026 — safety: UNSAFE (Health or medical claims)
+- drop — sydney sweeney — safety: UNSAFE (Person on their own)
+- drop — rockstar games gta vi — tried: only 0 usable news source(s)
+- drop — fundraiser — safety: UNSURE (Ambiguous context)
+- drop — pick 3 — safety: UNSAFE (Gambling)
+- drop — Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away — safety: UNSAFE (Person on their own)
+- drop — From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich — safety: UNSAFE (Person on their own)
+- drop — Rupee drops 55 paise to settle at 92.97 against US dollar — angle score 3 < 6
+- drop — Market sell-off continues: Sensex falls 852 points, IT stocks lead losses — angle score 4 < 6
+- drop — Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why — angle score 5 < 6
+- drop — 'I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning — safety: UNSAFE (Topic is a person on their own.)
+- drop — Why this 57-year-old said yes to Microsoft’s buyout: He wanted a break, and the vacation policy didn’t help — safety: UNSAFE (Involves a private individual.)
+- drop — How to Choose the Right Business Loan for Your Funding Needs — angle score 2 < 6
+- drop — Dhruv Sharma on Bengal’s Solar Future | ET Bengal Ascends 2026 — safety: UNSAFE (Topic is a person on their own.)
+- drop — WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat — angle score 3 < 6
+- drop — Pernod Ricard challenges India's hefty guarantees on bulk Scotch imports despite UK trade pact — angle score 5 < 6
+- drop — Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet — angle score 4 < 6
+- drop — Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner — safety: UNSAFE (Involves politicians and political appointments.)
+- drop — Netflix taps seasoned WBD execs for new film label — angle score 4 < 6
+- drop — Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’ — angle score 3 < 6
+- drop — Chinese copycats? Cars that look like European brands, from Range Rover to BMW — angle score 2 < 6
+- drop — ‘Need to strengthen ecosystem’: FICCI’s Vijay Sankar on women’s quota, jobs and growth — safety: UNSAFE (Topic is a person on their own.)
+- drop — Even as trading and markets moved faster, Warren Buffett made patience profitable and cool — safety: UNSAFE (Topic is a person on their own.)
+- KEEP — Nvidia Blackwell’s $3.6 billion deals: How Megaspeed linked China’s Alibaba unit to AI chips amid US curbs — PICKED: score 8, mega‑deal valuation with Alibaba
+- KEEP — EVs outsell petrol cars in EU over a full year for the first time — runner-up: score 8, EU EV sales surpass gasoline cars
+- KEEP — BPCL’s Andhra Pradesh refinery project to raise debt and weaken credit metrics: Moody’s Ratings — runner-up: score 7, debt increase and credit rating
+- KEEP — Tata Steel's reworked APL Apollo deal wins proxy adviser, analysts’ approval — runner-up: score 7, deal valuation and shareholder approval
+- KEEP — Black Friday and Cyber Monday spending stays strong despite inflation — runner-up: score 7, sales volume despite inflation
+- KEEP — Ford to end vehicle production in Germany, take up to $2.2 billion in charges — runner-up: score 7, Ford's $2.2B shutdown cost
+- KEEP — Honda Cars India aims to rekindle its market share with multi-powertrain options: CEO — runner-up: score 6, multi‑powertrain strategy sales
+- KEEP — Honda Cars India to start exporting Alpha EV to Europe, Asia by March-end — runner-up: score 6, export volume and revenue forecast
+- KEEP — Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes — runner-up: score 6, Berkeley warns UK housing affordability
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
+- KEEP — Grand Theft Auto VI — runner-up: score 9, record-breaking launch revenue
+- KEEP — Ramayana: Part 1 — runner-up: score 7, budget vs expected box office
+- KEEP — Voltron (film) — runner-up: score 6, production cost vs earnings
