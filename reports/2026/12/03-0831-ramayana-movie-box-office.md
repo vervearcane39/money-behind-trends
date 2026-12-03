@@ -1,0 +1,84 @@
+# Ramayana Movie Box Office — 20261203-0831
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-03T03:01:42.493870+00:00
+- **Trend:** "ramayana movie box office" via google_trends (IN)
+- **Angle:** Rs 1,850 cr global gross reported
+
+## Every candidate fact and its checks
+- **In July 2026, T-Series acquired music rights to both parts of the film in a deal worth around ₹75 crore.**
+  - source: https://en.wikipedia.org/w/index.php?title=Ramayana%20%282026%20film%29&oldid=1389327823
+  - FAIL `g_on_topic` — fact does not name the topic 'Ramayana Movie Box Office'
+
+## Sources fetched
+- Wikipedia (4838 words): https://en.wikipedia.org/w/index.php?title=Ramayana%20%282026%20film%29&oldid=1389327823
+- Hindustan Times (384 words): https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-ramayana-hans-zimmer-india-debut-ar-rahman-report-sai-pallavi-yash-101712296514599.html
+- The Times of India (159 words): https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/ramayana-to-be-made-into-a-movie-of-rs-500-crore-budget/articleshow/58611990.cms
+- The Times of India (182 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amid-the-lockdown-nitesh-tiwari-works-on-ramayanas-script-over-group-calls/articleshow/74919720.cms
+- The Times of India (284 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhu-mantena-reveals-ramayana-shooting-will-start-from-september-2023/articleshow/95975114.cms
+- The Times of India (168 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/producer-madhu-mantena-rubbishes-reports-of-ramayans-indefinite-postponement/articleshow/100823158.cms
+- The Times of India (298 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/has-madhu-mantena-exited-the-ramayana-franchise-for-good-heres-the-full-story-exclusive/articleshow/109001133.cms
+- The Times of India (275 words): https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-panchayat-star-faisal-malik-bags-the-role-of-kumbhakarna-in-ranbir-kapoor-starrer-magnum-opus-reports/articleshow/129602656.cms
+
+## Topic decisions
+- drop — Michael Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Michael Caine filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Haloti Ngata — safety: UNSAFE (Topic is a person on their own.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Baksh — safety: UNSAFE (Topic is a person on their own.)
+- drop — Shakira Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Patricia Haines — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ramayana: Part 1 — angle score 2 < 6
+- drop — Nayirah testimony — safety: UNSAFE (Involves war and political controversy.)
+- drop — Star Wars: Starfighter — angle score 3 < 6
+- drop — Stanley Caine — safety: UNSAFE (Topic is a person on their own.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Great Escaper — safety: UNSURE (Unclear if person or entertainment product.)
+- drop — Jason Wilcox — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — Hunter Schafer — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if person or entertainment product.)
+- drop — Chuck Schumer — safety: UNSAFE (Politician)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own)
+- drop — Voltron (film) — angle score 4 < 6
+- drop — timberwolves vs clippers — angle score 5 < 6
+- drop — alabama basketball — angle score 5 < 6
+- drop — encube ethicals ipo — tried: only 0 usable news source(s)
+- drop — houston dynamo vs san jose — angle score 5 < 6
+- drop — louisville vs texas — angle score 4 < 6
+- drop — neymar — safety: UNSAFE (Person on their own)
+- drop — detención — safety: UNSAFE (Crime/Immigration controversy)
+- drop — daniss jenkins — safety: UNSAFE (Person on their own)
+- drop — ncaa basketball rankings — angle score 3 < 6
+- drop — inundación — safety: UNSAFE (Disaster)
+- drop — weather warning — safety: UNSAFE (Disaster/Health risk)
+- drop — Petrol prices fall 16p in November in biggest monthly drop on record — angle score 2 < 6
+- drop — Made in Chelsea's Jamie Laing: It took me a long time to gain credibility — safety: UNSAFE (Person on their own)
+- drop — What we've learned and what we still don't know as Jensen Huang appears for public hearing — safety: UNSAFE (Person on their own)
+- drop — Decision on Rosebank oil field likely to be pushed into next year — angle score 4 < 6
+- drop — Sensex today | Stock Market Live: Stock to buy today: ABB India — angle score 5 < 6
+- drop — Makaibari takes Darjeeling tea heritage to a global fashion platform — angle score 3 < 6
+- drop — India’s tea production to take a hit on lower rainfall this year — angle score 4 < 6
+- drop — SEBI cautions investors against unregulated products, including foreign securities — angle score 3 < 6
+- drop — 'Chinese spy' asked Jensen Huang for job: What Nvidia's Tim Teter told US lawmakers during testimony — Rep Meeks reveals — safety: UNSAFE (Involves politicians, espionage, and political testimony.)
+- drop — Apple stores face shortage of replacement screens for $2,000 foldable iPhone Duo: Report — angle score 5 < 6
+- drop — Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet — no business angle returned
+- drop — Black Friday and Cyber Monday spending stays strong despite inflation — no verifiable fact in the last 24 h; resting
+- drop — Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner — safety: UNSAFE (Involves politicians and government appointments.)
+- drop — Business Insider to cut a quarter of staff as AI disrupts website traffic — angle score 4 < 6
+- KEEP — ramayana movie box office — PICKED: score 9, Rs 1,850 cr global gross reported
+- KEEP — FarMart raises $35 million from Impact Fund Denmark, Orios Venture Partners — runner-up: score 8, Series funding round for agri‑tech platform
+- KEEP — AI Express expects to take delivery of 1st B737 MAX-10 in Feb; aims to complete white-tail aircraft retrofit by March-end — runner-up: score 8, First delivery of new aircraft model and retrofit schedule
+- KEEP — space exploration technologies corp. — runner-up: score 7, potential merger valuation of SpaceX/Tesla
+- KEEP — Nvidia backs AI for Indian roads as Centre pushes ADAS by 2030 — runner-up: score 7, Government‑industry AI investment for smart highways
+- KEEP — NTPC expands Africa push with $10 million South Africa power sector agreement — runner-up: score 7, Cross‑border power project financing
+- KEEP — Macy's stock drops 15% as guidance underwhelms Wall Street — runner-up: score 7, Earnings miss triggers sharp share decline
+- KEEP — cruz azul — runner-up: score 6, Liga MX broadcast fees and gate receipts
+- KEEP — Buzzing stocks: BSE, Happiest Minds, SpiceJet, KPI Green, Shakti Pumps among 12 stocks in focus — runner-up: score 6, stock performance and market cap highlights
+- KEEP — Tata Motors has an uphill drive at Italy's Iveco — runner-up: score 6, Joint venture expansion in European market
+- KEEP — Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal — runner-up: score 6, Continued capex despite deal restructuring
+- KEEP — APL Apollo deal not scrapped, only restructured; acquisition objective stands: Tata Steel CEO — runner-up: score 6, Restructured acquisition maintaining strategic goals
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, box‑office totals and market share
+- KEEP — Grand Theft Auto VI — runner-up: score 8, pre‑order sales and projected launch revenue
