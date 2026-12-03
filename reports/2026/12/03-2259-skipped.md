@@ -1,0 +1,67 @@
+# Skipped slot — 20261203-2259
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-03T17:29:16.562454+00:00
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Shakira Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine filmography — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Susan Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Patricia Haines — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Graham Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Susan Alice Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Peter Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Chi McBride — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Charlie Munger — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Stanley Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Wayne — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Haloti Ngata — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a person on their own.)
+- drop — ChatGPT — angle score 5 < 6
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — doug christie — safety: UNSAFE (Topic is a person on their own.)
+- drop — senator kim — safety: UNSAFE (Politician, political controversy.)
+- drop — ps5 system software update — angle score 4 < 6
+- drop — finn allen — safety: UNSAFE (Topic is a person on their own.)
+- drop — cisco share price — angle score 5 < 6
+- drop — home — safety: UNSAFE (Headlines mention deaths and plane crash.)
+- drop — raphael warnock — safety: UNSAFE (Politician, political controversy.)
+- drop — senator gallego — safety: UNSAFE (Politician, political controversy.)
+- drop — colter shaw tracker season 4 updates — safety: UNSAFE (Topic is a person on their own.)
+- drop — ava duvernay — safety: UNSAFE (Topic is a person on their own.)
+- drop — alias rukmini movie — angle score 3 < 6
+- drop — saudi arabia — safety: UNSAFE (Headlines mention deaths and military attack.)
+- drop — Petrol prices fall 16p in November in biggest monthly drop on record — tried: no clean topic name for a news headline
+- drop — Tech companies issue urgent call for advanced security over AI threat — angle score 4 < 6
+- drop — Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker — safety: UNSAFE (Involves espionage, crime, and private individuals.)
+- drop — 'It used to be against my morals': The young defence entrepreneurs — safety: UNSAFE (Defense industry involves war and military conflict.)
+- drop — Jensen Huang acknowledges Nvidia chips were smuggled through a complex supply chain — safety: UNSAFE (Smuggling is a criminal activity.)
+- drop — Quantum computers could break today’s encryption: Why cybersecurity agencies are urging an urgent upgrade — angle score 4 < 6
+- drop — Agri-staples company Halder Venture to leverage agri-tech to trim cost of organic rice production — angle score 5 < 6
+- drop — India prioritising securing digital public infrastructure amid global encryption warnings — angle score 5 < 6
+- drop — Jensen Huang admits he hid affair with Alice Huang as Nvidia’s October statement comes under scrutiny — safety: UNSAFE (Involves private individuals and personal scandal.)
+- drop — Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators — safety: UNSAFE (Involves smuggling (crime) and political testimony.)
+- drop — SpiceJet operates no scheduled flights on Thursday as financial crisis deepens - Report — tried: no clean topic name for a news headline
+- drop — Who is the mystery trader Kenobi? How he turned Jensen Huang’s Nvidia return prediction into a $928,000 payday — safety: UNSAFE (Focuses on a private individual (trader).)
+- drop — SpiceJet suspends all Thursday flights as financial crisis deepens: Report — tried: no clean topic name for a news headline
+- drop — How to measure B2B Marketing ROI: Metrics that connect campaigns to business growth — angle score 1 < 6
+- drop — Your everyday Indian thali may be missing something. Here's how to make it more balanced — safety: UNSAFE (Involves health and medical/nutritional claims.)
+- drop — AI skills for business leaders: Inside IIMBx AI for Managers certificate programme — angle score 2 < 6
+- KEEP — gold silver — PICKED: score 7, Daily spot prices and market volume
+- KEEP — iron man game — runner-up: score 7, Development cost and projected sales
+- KEEP — iron man game trailer — runner-up: score 7, Pre‑order numbers and marketing spend
+- KEEP — Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow — runner-up: score 7, valuation and stake purchase details
+- KEEP — al-hilal vs diriyah — runner-up: score 6, Matchday ticket revenue and TV rights
+- KEEP — Fertilizer sector has entered a supercycle as nations try to ensure food security, says top KBR official — runner-up: score 6, Global fertilizer sales and price surge
+- KEEP — 2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world’s best for inflight entertainment — runner-up: score 6, Revenue from premium inflight services
+- KEEP — Toyota expects record RAV4 U.S. sales in 2027 after tough transition year — runner-up: score 6, projected sales volume and revenue
+- KEEP — Berkshire Hathaway — runner-up: score 9, Annual shareholder letters reveal billions
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, Box‑office totals and market share
+- KEEP — Ramayana: Part 1 — runner-up: score 6, Production budget vs box‑office earnings
