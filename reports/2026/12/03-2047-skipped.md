@@ -1,0 +1,67 @@
+# Skipped slot — 20261203-2047
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-03T15:17:11.005222+00:00
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Shakira Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine filmography — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Susan Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Patricia Haines — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Graham Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Susan Alice Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Peter Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Chi McBride — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Charlie Munger — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Stanley Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Wayne — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Haloti Ngata — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — new jersey port blocks russian fuel — safety: UNSAFE (Involves war, politics, and international conflict.)
+- drop — janai norman — safety: UNSAFE (Topic is a person on their own.)
+- drop — aj allmendinger nebraska racing sponsorship — safety: UNSAFE (Topic is a person on their own.)
+- drop — tim scott — safety: UNSAFE (Topic is a politician.)
+- drop — ibit — angle score 5 < 6
+- drop — mike mccarthy aaron rodgers draft — safety: UNSAFE (Topic involves specific individuals.)
+- drop — jason holder — safety: UNSAFE (Topic is a person on their own.)
+- drop — jonas brothers disney cruise line — safety: UNSAFE (Topic involves specific individuals (band).)
+- drop — croatia u-17 vs argentina u-17 — safety: UNSAFE (Involves minors (U-17 teams).)
+- drop — croacia sub-17 - argentina sub-17 — safety: UNSAFE (Involves minors (U-17 teams).)
+- drop — brazil u-17 vs morocco u-17 — safety: UNSAFE (Involves minors (U-17 teams).)
+- drop — al-taawoun vs abha — angle score 4 < 6
+- drop — liam livingstone — safety: UNSAFE (Topic is a person on their own.)
+- drop — auction — safety: UNSAFE (Headlines involve political controversy and parties.)
+- drop — al-shabab vs al-ettifaq — angle score 4 < 6
+- drop — todd graham — safety: UNSAFE (Topic is a person on their own.)
+- drop — Tech companies issue urgent call for advanced security over AI threat — angle score 3 < 6
+- drop — Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker — safety: UNSAFE (Involves crime, espionage, and private individuals.)
+- drop — 'It used to be against my morals': The young defence entrepreneurs — safety: UNSAFE (Involves defense industry and private individuals.)
+- drop — J.C. Flowers Asset Reconstruction files insolvency petition against debt-laden McLeod Russell for ₹793-crore default — safety: UNSURE (classifier gave no answer)
+- drop — Tata Sons creates a taskforce to list in the second half of 2027 — tried: no clean topic name for a news headline
+- drop — Railway Ministry spends 3/4th of capex BE in April-Oct — safety: UNSAFE (Involves government ministry and political administration.)
+- drop — US encryption warning puts India’s post-quantum readiness under spotlight — safety: UNSAFE (Involves government policy and international relations.)
+- drop — Anthropic to start applied frontier AI lab in India, to be operational in early 2027 — angle score 5 < 6
+- drop — Who is the mystery trader Kenobi? How he turned Jensen Huang’s Nvidia return prediction into a $928,000 payday — safety: UNSAFE (Involves private individuals and specific persons.)
+- drop — Mehli Mistry challenges Noel Tata’s eligibility as trustee, seeks affidavit on practising Zoroastrianism — safety: UNSAFE (Involves religion and private individuals.)
+- drop — Anthropic's AI research rattles encryption debate: Why Amazon, Google and OpenAI are backing US warning — safety: UNSAFE (Involves government warning and political entities.)
+- drop — Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over  ₹134 crore — tried: no clean topic name for a news headline
+- drop — How to measure B2B Marketing ROI: Metrics that connect campaigns to business growth — angle score 2 < 6
+- drop — Your everyday Indian thali may be missing something. Here's how to make it more balanced — safety: UNSAFE (Involves health and medical/dietary claims.)
+- drop — Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow — tried: no clean topic name for a news headline
+- drop — AI skills for business leaders: Inside IIMBx AI for Managers certificate programme — angle score 3 < 6
+- drop — Piramal Pharma receives USFDA EIR for UK manufacturing facility — safety: UNSAFE (Involves pharmaceuticals and medical regulation.)
+- KEEP — india women vs england women t20 — PICKED: score 7, Prize money and broadcast rights for tournament
+- KEEP — Toyota expects record RAV4 U.S. sales in 2027 after tough transition year — runner-up: score 7, Projected sales volume and revenue impact
+- KEEP — Petrol prices fall 16p in November in biggest monthly drop on record — runner-up: score 6, Government subsidy impact on fuel market
+- KEEP — Berkshire Hathaway — runner-up: score 9, Annual shareholder letters reveal billions
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, Box‑office totals and market share
+- KEEP — Ramayana: Part 1 — runner-up: score 7, Production budget vs box‑office earnings
+- KEEP — ChatGPT — runner-up: score 6, Revenue from API usage and subscriptions
