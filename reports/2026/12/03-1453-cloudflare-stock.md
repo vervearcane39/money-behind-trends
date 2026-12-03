@@ -1,0 +1,91 @@
+# Cloudflare Stock — 20261203-1453
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-03T09:23:57.124031+00:00
+- **Trend:** "cloudflare stock" via google_trends (US)
+- **Angle:** revenue growth and ARR
+
+## Every candidate fact and its checks
+- **In May 2026, Cloudflare eliminated approximately 1,100 positions, about 20 percent of its workforce, and reported a record $639.8 million quarterly revenue, a 34 percent year-over-year increase.**
+  - source: https://en.wikipedia.org/w/index.php?title=Cloudflare&oldid=1388908548
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Cloudflare&oldid=1388908548
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - FAIL `style` — claim longer than 25 words
+- **In June 2026, Cloudflare committed $1 million to an independent Vite ecosystem fund as part of its acquisition of VoidZero.**
+  - source: https://en.wikipedia.org/w/index.php?title=Cloudflare&oldid=1388908548
+  - FAIL `a_quote_verbatim` — quote not found verbatim in https://en.wikipedia.org/w/index.php?title=Cloudflare&oldid=1388908548
+
+## Sources fetched
+- Wikipedia (4878 words): https://en.wikipedia.org/w/index.php?title=Cloudflare&oldid=1388908548
+- The Guardian (1284 words): https://www.theguardian.com/technology/2019/aug/04/mass-shootings-el-paso-texas-dayton-ohio-8chan-far-right-website
+- Ars Technica (407 words): https://arstechnica.com/tech-policy/2017/12/cloudflares-ceo-has-a-plan-to-never-censor-hate-speech-again/
+- BBC (378 words): https://www.bbc.com/news/technology-50138970
+- The Guardian (428 words): https://www.theguardian.com/technology/2015/nov/19/cloudflare-accused-by-anonymous-helping-isis
+- TechCrunch (1003 words): https://techcrunch.com/2017/02/23/major-cloudflare-bug-leaked-sensitive-data-from-customers-websites/
+- TechCrunch (378 words): https://techcrunch.com/2018/07/19/cloudflare-athenian-project/
+- TechCrunch (418 words): https://techcrunch.com/2010/09/27/cloudflare-wants-to-be-a-cdn-for-the-masses-and-takes-five-minutes-to-set-up/
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Shakira Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine filmography — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Susan Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Patricia Haines — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Graham Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Susan Alice Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Peter Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Chi McBride — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Charlie Munger — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Stanley Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Howard Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Wayne — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Haloti Ngata — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Huw Edwards — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — rajya sabha seats — safety: UNSAFE (Involves politicians and political parties.)
+- drop — love is blind jungkook — safety: UNSAFE (Topic is a person on their own.)
+- drop — gaia dr4 milky way map — angle score 2 < 6
+- drop — mahhi vij — safety: UNSAFE (Topic is a person on their own.)
+- drop — kapil sibal — safety: UNSAFE (Topic is a politician.)
+- drop — spectrum outage — angle score 1 < 6
+- drop — ethereum price — angle score 3 < 6
+- drop — radar — safety: UNSAFE (Involves military weapons and defense.)
+- drop — fitness — safety: UNSAFE (Involves politicians and political parties.)
+- drop — swimming — angle score 5 < 6
+- drop — indonesia — safety: UNSAFE (Involves a country and its president.)
+- drop — schools — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Petrol prices fall 16p in November in biggest monthly drop on record — angle score 2 < 6
+- drop — Tech companies issue urgent call for advanced security over AI threat — angle score 1 < 6
+- drop — US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing — safety: UNSAFE (Involves politicians and ongoing legal/political controversy.)
+- drop — Huang's Nvidia comeback sends troubling message to women, tech leaders say — safety: UNSAFE (Focuses on a specific individual (Jensen Huang).)
+- drop — Made in Chelsea's Jamie Laing: It took me a long time to gain credibility — safety: UNSAFE (Topic is a specific individual (actor/influencer).)
+- drop — Sensex today | Stock Market Live: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy — angle score 4 < 6
+- drop — 80% odds of El Nino continuing through May 2027, says WMO — angle score 0 < 6
+- drop — Information relating to cross border and FX services available on bank websites: RBI — safety: UNSURE (classifier gave no answer)
+- drop — Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone — tried: no clean topic name for a news headline
+- drop — What is gerrymandering? Is it a concern in the delimitation process? — safety: UNSAFE (Political process and electoral boundaries.)
+- drop — Puma lands 15-year-old sensation Vaibhav Sooryavanshi on multi-year deal a year after parting ways with Virat Kohli — safety: UNSAFE (Involves a minor (15-year-old) and individuals.)
+- drop — Ola Electric service centre ordered to refund  ₹1.11 lakh after EV scooter goes unrepaired for over a year — safety: UNSAFE (Ongoing court case/legal order.)
+- drop — Acme Universal targets 20-25 pc annual growth, aims to expand exports — angle score 5 < 6
+- drop — Beyond traditional office leasing: Why global enterprises may choose managed workspaces in India — angle score 5 < 6
+- drop — Jio, Airtel and Vi may soon turn up the heat on your mobile recharge bills: Report — angle score 4 < 6
+- drop — Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet — angle score 4 < 6
+- drop — Black Friday and Cyber Monday spending stays strong despite inflation — no verifiable fact in the last 24 h; resting
+- drop — Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner — safety: UNSAFE (Involves politicians and government appointments.)
+- KEEP — cloudflare stock — PICKED: score 7, revenue growth and ARR
+- KEEP — Tamara Leisure may raise debt for first time to fund  ₹600 crore hotel expansion — runner-up: score 7, ₹600 crore debt financing
+- KEEP — Gold lenders seek 6-month RBI relief as 18% price slump puts pledged jewellery at risk of auction: Report — runner-up: score 7, Gold loan defaults risk valuation
+- KEEP — bbl women — runner-up: score 6, broadcast rights and sponsorship deals
+- KEEP — India emerges as a high-margin engineering hub for Apple, Microsoft — runner-up: score 6, high-margin engineering services revenue
+- KEEP — Macy's stock drops 15% as guidance underwhelms Wall Street — runner-up: score 6, Macy's earnings miss expectations
+- KEEP — Berkshire Hathaway — runner-up: score 9, annual earnings and portfolio value
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide gross rankings
+- KEEP — Ramayana: Part 1 — runner-up: score 8, opening weekend box office
+- KEEP — ChatGPT — runner-up: score 7, subscription revenue and compute costs
