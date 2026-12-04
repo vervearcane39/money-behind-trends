@@ -1,0 +1,97 @@
+# Bayern Munich — 20261205-0239
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-04T21:09:04.690591+00:00
+- **Trend:** "bayern munich" via google_trends (IN)
+- **Angle:** club's annual revenue
+
+## Every candidate fact and its checks
+- **Bayern earned a record breaking €988.2 million in the 2025–26 season.**
+  - source: https://en.wikipedia.org/w/index.php?title=FC%20Bayern%20Munich&oldid=1389559686
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=FC%20Bayern%20Munich&oldid=1389559686
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In November 2026, Bayern had more than 500,000 official club members.**
+  - source: https://en.wikipedia.org/w/index.php?title=FC%20Bayern%20Munich&oldid=1389559686
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=FC%20Bayern%20Munich&oldid=1389559686
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (9253 words): https://en.wikipedia.org/w/index.php?title=FC%20Bayern%20Munich&oldid=1389559686
+- BBC (462 words): https://www.bbc.com/sport/football/live/cm4gnpwp8280t
+- BBC (347 words): https://www.bbc.com/sport/football/36211832
+- BBC (467 words): https://www.bbc.com/sport/football/26574681
+- BBC (archived) (310 words): https://web.archive.org/web/20100518141828/http://news.bbc.co.uk/sport2/hi/football/europe/8684950.stm
+- BBC (archived) (488 words): https://web.archive.org/web/20171005220836/http://www.bbc.com/sport/football/36211832
+- BBC (archived) (442 words): https://web.archive.org/web/20140315010523/http://www.bbc.com/sport/0/football/26574681
+- The Guardian (303 words): https://www.theguardian.com/football/2019/nov/03/bayern-munich-niko-kovac
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Topic is a private individual.)
+- drop — Michael Caine — safety: UNSAFE (Topic is a private individual.)
+- drop — Prairie madness — safety: UNSAFE (Involves mass hysteria and health claims.)
+- drop — Chi McBride — safety: UNSAFE (Topic is a private individual.)
+- drop — Shakira Caine — safety: UNSAFE (Topic is a private individual.)
+- drop — Jensen Huang — safety: UNSAFE (Topic is a private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Ramayana: Part 1 — angle score 5 < 6
+- drop — Nidal Hasan — safety: UNSAFE (Involves crime and terrorism.)
+- drop — David Jason — safety: UNSAFE (Topic is a private individual.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a private individual.)
+- drop — Claire Sweeney — safety: UNSAFE (Topic is a private individual.)
+- drop — Michael Caine filmography — safety: UNSAFE (Topic is a private individual.)
+- drop — Susan Buffett — safety: UNSAFE (Topic is a private individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — Ricky Hatton — safety: UNSAFE (Topic is a private individual.)
+- drop — Avengers: Doomsday — angle score 2 < 6
+- drop — Elizabeth Holmes — safety: UNSAFE (Involves crime and court cases.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if product or individual.)
+- drop — Sam Lloyd — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Lisa Bonet — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Grand Theft Auto VI — angle score 4 < 6
+- drop — Patricia Haines — safety: UNSAFE (Individual person, not a company or product.)
+- drop — ohio state bowl game — angle score 3 < 6
+- drop — fort hood — safety: UNSAFE (Involves execution, crime, and military violence.)
+- drop — roma — angle score 3 < 6
+- drop — wow forever patch notes — angle score 2 < 6
+- drop — ligue 1 — angle score 4 < 6
+- drop — alavés vs espanyol — angle score 3 < 6
+- drop — jerrod johnson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — sporting vs marítimo — angle score 3 < 6
+- drop — la nación — safety: UNSAFE (Political controversy and international relations.)
+- drop — noah codjo-evora — safety: UNSAFE (Individual person, not a company or product.)
+- drop — shipwreck — safety: UNSAFE (Involves disaster and potential accident context.)
+- drop — nick saban iron bowl comments — safety: UNSAFE (Individual person, not a company or product.)
+- drop — bayern — angle score 5 < 6
+- drop — sheffield united vs west ham — angle score 3 < 6
+- drop — thunderbolts — angle score 2 < 6
+- drop — gabriel martinelli — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Nvidia shares tumble and US markets slide on ongoing AI concerns — angle score 0 < 6
+- drop — OECD upgrades UK growth outlook but  says inflation risks remain — angle score 0 < 6
+- drop — Surprise 6,000 fall in US jobs in November ahead of Fed rate decision — angle score 0 < 6
+- drop — Wall Street to launch all-night share trading — angle score 0 < 6
+- drop — Higher returns for depositors, bigger burden for borrowers — angle score 0 < 6
+- drop — Higher borrowing costs to weigh on India Inc, consumer demand — angle score 3 < 6
+- drop — Banks shrug off RBI’s 50 bps hike, lead market recovery — angle score 4 < 6
+- drop — DAP sales surge 17% in November, but farmers lift 5% less urea — angle score 5 < 6
+- drop — RBI’s rate panel hikes repo rate by 50 bps to curb inflation — angle score 4 < 6
+- drop — Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes — angle score 5 < 6
+- drop — Muttiah Muralitharan-linked factory bottling Reliance's Campa drinks flagged over expired flavouring — safety: UNSAFE (Involves private individual and product safety issue.)
+- drop — PRISM IPO: OYO parent company to raise up to  ₹3,350 crore, eyes December launch; check FY26 revenue, profit, key details — no business angle returned
+- drop — FSSAI finds expired flavouring at Reliance's Campa bottler of ex-cricketer Muralitharan — safety: UNSAFE (Involves private individual and regulatory violation.)
+- drop — The new CXO challenge is turning AI adoption and technology into a lasting business advantage — angle score 2 < 6
+- drop — FSSAI bans sale of Patanjali vanaspati batch after Kolkata sample fails safety test — safety: UNSAFE (Involves health/medical safety claims and product ban.)
+- drop — House of Harddik Bhatia HOHB facilitates sales of Rs 720 crore in H1 2027 sales — safety: UNSAFE (Topic is a private individual.)
+- KEEP — bayern munich — PICKED: score 7, club's annual revenue
+- KEEP — SpiceJet crisis deepens: Airline seeks govt nod to suspend all scheduled flights from December 5 to 10; what did it say? — runner-up: score 7, Revenue loss from flight suspension
+- KEEP — oakland roots — runner-up: score 6, operating loss leading to closure
+- KEEP — Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff — runner-up: score 6, Bondholder advisory fees and debt restructuring costs
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
