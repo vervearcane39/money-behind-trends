@@ -1,0 +1,73 @@
+# Bank of America Stadium — 20261205-2202
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-05T16:32:32.291886+00:00
+- **Trend:** "bank of america stadium" via google_trends (US)
+- **Angle:** Stadium naming rights value
+
+## Sources fetched
+- Wikipedia (3634 words): https://en.wikipedia.org/w/index.php?title=Bank%20of%20America%20Stadium&oldid=1389068442
+- ESPN (archived) (710 words): https://web.archive.org/web/20200818005022/https://www.espn.com/college-football/recap?gameId=262850228
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jensen Huang — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ramayana (2026 film) — angle score 2 < 6
+- drop — John Kennedy (Louisiana politician) — safety: UNSAFE (Politician and individual person.)
+- drop — Chi McBride — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Ambiguous title, likely a person or minor entity.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Lisa Bonet — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Nidal Hasan — safety: UNSAFE (Individual involved in crime/violence.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Shakira Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Priya Saroj — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 5 < 6
+- drop — Alice Huang (executive) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Madan Mitra — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSAFE (Topic is a person on their own.)
+- drop — hunter yurachek — safety: UNSAFE (Topic is a person on their own.)
+- drop — karan johar — safety: UNSAFE (Topic is a person on their own.)
+- drop — black clover season 2 episode 10 release date — angle score 4 < 6
+- drop — başakşehir vs fenerbahçe — angle score 5 < 6
+- drop — jitendra singh — safety: UNSAFE (Topic is a politician on their own.)
+- drop — prince harry meghan markle — safety: UNSAFE (Topic involves private individuals and royal family.)
+- drop — aditi rao hydari — safety: UNSAFE (Topic is a person on their own.)
+- drop — manoj tiwari — safety: UNSAFE (Topic is a person on their own.)
+- drop — frosinone vs inter — angle score 5 < 6
+- drop — liam livingstone — safety: UNSAFE (Topic is a person on their own.)
+- drop — tn tech vs youngstown st — angle score 3 < 6
+- drop — daniel cormier — safety: UNSAFE (Topic is a person on their own.)
+- drop — drake fortnite concert — tried: only 0 usable news source(s)
+- drop — championship standings — angle score 4 < 6
+- drop — data center — safety: UNSAFE (Headlines involve ongoing court cases and lawsuits.)
+- drop — Nvidia shares tumble and US markets slide on ongoing AI concerns — angle score 0 < 6
+- drop — Surprise 6,000 fall in US jobs in November ahead of Fed rate decision — angle score 0 < 6
+- drop — Wall Street to launch all-night share trading — angle score 0 < 6
+- drop — OECD upgrades UK growth outlook but  says inflation risks remain — angle score 0 < 6
+- drop — Who Am I? December 6, 2026 — safety: UNSURE (Ambiguous title, likely a quiz or person.)
+- drop — In the wreckage of Crypto, a warning for Wall Street’s tech boom — angle score 0 < 6
+- drop — Bandu’s Blockbusters for December 6, 2026 — safety: UNSURE (Ambiguous title, likely a specific person or show.)
+- drop — Short-term debt funds in the sweet spot — angle score 0 < 6
+- drop — Beware the global stock trap — angle score 0 < 6
+- drop — Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand — safety: UNSAFE (Involves politician and communal/caste community dispute.)
+- drop — Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26 — safety: UNSAFE (Topic is a person on their own.)
+- drop — LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal? — angle score 1 < 6
+- drop — Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit — angle score 2 < 6
+- drop — Who is investor Mohnish Pabrai? Here’s why he called his $650,100 Warren Buffett lunch the ‘bargain of the century’ — safety: UNSAFE (Topic is a person on their own.)
+- drop — Oil firm with Indian roots is quietly building a Nigerian empire — angle score 3 < 6
+- drop — Ladakh gets second airport after Leh: Thoise flights likely this month, airport sits 10,046 feet above sea level and could make winter travel to Nubra Valley easier — angle score 4 < 6
+- drop — India's critical minerals mission gets a $5 billion push; World Bank's Shalabh Tandon explains — tried: only 0 usable news source(s)
+- drop — Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan — safety: UNSAFE (Involves private individuals and internal dispute.)
+- drop — YouTube to pay $415 million to air the Oscars in a multiyear deal — used in the last 7 days
+- KEEP — bank of america stadium — PICKED: score 7, Stadium naming rights value
+- KEEP — wake forest vs miami fl — runner-up: score 6, College football revenue clash
+- KEEP — Toyota expects record RAV4 U.S. sales in 2027 after tough transition year — runner-up: score 6, record RAV4 sales forecast
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, India box office rankings
+- KEEP — Avengers: Doomsday — runner-up: score 9, Marvel blockbuster financials
