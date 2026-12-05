@@ -1,0 +1,79 @@
+# Game of Thrones — 20261206-0220
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-05T20:50:36.946188+00:00
+- **Trend:** "game of thrones" via google_trends (IN)
+- **Angle:** Streaming licensing and merchandise sales
+
+## Sources fetched
+- Wikipedia (11503 words): https://en.wikipedia.org/w/index.php?title=Game%20of%20Thrones&oldid=1388991690
+- Variety (271 words): https://variety.com/2007/scene/markets-festivals/hbo-turns-fire-into-fantasy-series-1117957532/
+- The Hollywood Reporter (archived) (342 words): https://web.archive.org/web/20160629182833/http://www.hollywoodreporter.com/live-feed/game-thrones-spartacus-vengeance-deadliest-shows-327911
+- The Guardian (1349 words): https://www.theguardian.com/tv-and-radio/2013/mar/24/game-of-thrones-realistic-history
+- BBC (archived) (1210 words): https://web.archive.org/web/20160721223613/http://www.bbc.com/news/magazine-26824993
+- The Hollywood Reporter (archived) (549 words): https://web.archive.org/web/20160813105026/http://www.hollywoodreporter.com/live-feed/game-thrones-cast-signs-season-744314
+- Variety (2352 words): https://variety.com/2015/tv/news/game-of-thrones-ending-season-5-producers-interview-1201469516/
+- Variety (archived) (2352 words): https://web.archive.org/web/20160825210144/http://variety.com/2015/tv/news/game-of-thrones-ending-season-5-producers-interview-1201469516/
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Topic is a private individual.)
+- drop — Michael Caine — safety: UNSAFE (Topic is a private individual.)
+- drop — Jensen Huang — safety: UNSAFE (Topic is a private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ramayana (2026 film) — angle score 2 < 6
+- drop — John Kennedy (Louisiana politician) — safety: UNSAFE (Involves a politician.)
+- drop — tornado watch — safety: UNSAFE (Involves disasters and deaths.)
+- drop — Chi McBride — safety: UNSAFE (Topic is a private individual.)
+- drop — Eetha — safety: UNSURE (Unclear if person or product.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Lisa Bonet — safety: UNSAFE (Topic is a private individual.)
+- drop — Nidal Hasan — safety: UNSAFE (Involves crime and private individual.)
+- drop — Emma Corrin — safety: UNSAFE (Topic is a private individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — Shakira Caine — safety: UNSAFE (Topic is a private individual.)
+- drop — Priya Saroj — safety: UNSAFE (Topic is a private individual.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a private individual.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 3 < 6
+- drop — Alice Huang (executive) — safety: UNSAFE (Topic is a private individual.)
+- drop — Madan Mitra — safety: UNSAFE (Topic is a private individual.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a private individual.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title, unclear if product or person.)
+- drop — cfp bracket — angle score 4 < 6
+- drop — cfb games today — angle score 3 < 6
+- drop — montana state football — angle score 3 < 6
+- drop — college football bracket — angle score 4 < 6
+- drop — fcs playoff bracket — angle score 3 < 6
+- drop — is miami out of the playoffs — angle score 3 < 6
+- drop — nate frazier — safety: UNSAFE (Topic is a private individual.)
+- drop — luke riley — safety: UNSAFE (Topic is a private individual.)
+- drop — gta vi game — tried: only 0 usable news source(s)
+- drop — jesse bisiwu — safety: UNSAFE (Topic is a private individual.)
+- drop — pio esposito — safety: UNSAFE (Topic is a private individual.)
+- drop — islam makhachev — safety: UNSAFE (Topic is a private individual.)
+- drop — ian machado garry — safety: UNSAFE (Topic is a private individual.)
+- drop — ca — safety: UNSAFE (Headlines involve politicians and political controversy.)
+- drop — sooraj barjatya — safety: UNSAFE (Topic is a person on their own.)
+- drop — dexter — safety: UNSAFE (Headlines involve real-world murder and crime.)
+- drop — Nvidia shares tumble and US markets slide on ongoing AI concerns — angle score 5 < 6
+- drop — Surprise 6,000 fall in US jobs in November ahead of Fed rate decision — angle score 4 < 6
+- drop — OECD upgrades UK growth outlook but  says inflation risks remain — angle score 4 < 6
+- drop — Holdco discounts: Indian market’s unsolved puzzle — angle score 5 < 6
+- drop — Who Am I? December 6, 2026 — safety: UNSURE (Ambiguous title, unclear subject matter.)
+- drop — In the wreckage of Crypto, a warning for Wall Street’s tech boom — angle score 5 < 6
+- drop — ‘I do not recall’ 138 times: Nvidia CEO Jensen Huang’s repeated memory lapses raise questions in US congressional probe — safety: UNSAFE (Involves politician/congressional probe and specific individual.)
+- drop — Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand — safety: UNSAFE (Involves politician and communal/caste issues.)
+- drop — Oil firm with Indian roots is quietly building a Nigerian empire — angle score 4 < 6
+- drop — Ladakh gets second airport after Leh: Thoise flights likely this month, airport sits 10,046 feet above sea level and could make winter travel to Nubra Valley easier — angle score 5 < 6
+- KEEP — game of thrones — PICKED: score 8, Streaming licensing and merchandise sales
+- KEEP — Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions — runner-up: score 8, C$50 million loan to sustain operations
+- KEEP — Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26 — runner-up: score 8, Underneat FY26 profit and revenue
+- KEEP — fc barcelona vs rc celta de vigo lineups — runner-up: score 7, Matchday revenue and TV rights
+- KEEP — Integris Medtech IPO: Acquisition-led growth — runner-up: score 7, IPO valuation and acquisition pipeline
+- KEEP — Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible? — runner-up: score 7, Voluntary buyout payout details
+- KEEP — India's critical minerals mission gets a $5 billion push; World Bank's Shalabh Tandon explains — runner-up: score 7, $5 billion funding for critical minerals
+- KEEP — c.d. santa clara vs fc porto standings — runner-up: score 6, European TV rights and betting turnover
+- KEEP — Wall Street to launch all-night share trading — runner-up: score 6, Extended trading volume and fees
+- KEEP — Can the Dollar Index-Rupee tango continue? — runner-up: score 6, Rupee movement versus dollar index
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, Box office totals and market share
+- KEEP — Avengers: Doomsday — runner-up: score 8, Franchise revenue and merchandising
