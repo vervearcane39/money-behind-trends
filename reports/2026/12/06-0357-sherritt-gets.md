@@ -1,0 +1,72 @@
+# Sherritt Gets — 20261206-0357
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-05T22:27:45.444876+00:00
+- **Trend:** "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions" via feed
+- **Angle:** C$50M loan to sustain operations
+
+## Sources fetched
+- Mint (333 words): https://www.livemint.com/companies/sherritt-gets-c-50-million-lifeline-to-survive-cuba-sanctions-11796499381573.html
+
+## Topic decisions
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jensen Huang — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — John Kennedy (Louisiana politician) — safety: UNSAFE (Politician and individual person.)
+- drop — Chi McBride — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Ambiguous title, likely a person or minor entity.)
+- drop — Scene (2026 film) — angle score 4 < 6
+- drop — Lisa Bonet — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Nidal Hasan — safety: UNSAFE (Individual involved in crime/violence.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Shakira Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Priya Saroj — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Alice Huang (executive) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Madan Mitra — safety: UNSAFE (Topic is a person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if film, book, or other media.)
+- drop — video — safety: UNSAFE (Headlines involve physical attack and violence.)
+- drop — laliga stats — tried: only 0 usable news source(s)
+- drop — dar e nijaat — safety: UNSAFE (Headline discusses moral politics and patriarchy.)
+- drop — taylor sheridan — safety: UNSAFE (Topic is a person on their own.)
+- drop — erling haaland — safety: UNSAFE (Topic is a person on their own.)
+- drop — rockstar gta vi — tried: only 0 usable news source(s)
+- drop — fabrizio romano — safety: UNSAFE (Topic is a person on their own.)
+- drop — cleetus mcfarland — safety: UNSAFE (Topic is a person on their own.)
+- drop — anthony gordon — safety: UNSAFE (Topic is a person on their own.)
+- drop — charles iii — safety: UNSAFE (Topic is a person on their own.)
+- drop — rockefeller center — angle score 5 < 6
+- drop — paris hilton — safety: UNSAFE (Topic is a person on their own.)
+- drop — viral video — safety: UNSAFE (Headlines involve arrest and jail.)
+- drop — fawn weaver — safety: UNSAFE (Topic is a person on their own.)
+- drop — unlv vs san diego st — angle score 4 < 6
+- drop — iago aspas — safety: UNSAFE (Topic is a person on their own.)
+- drop — Nvidia shares tumble and US markets slide on ongoing AI concerns — angle score 2 < 6
+- drop — Surprise 6,000 fall in US jobs in November ahead of Fed rate decision — angle score 1 < 6
+- drop — Wall Street to launch all-night share trading — angle score 2 < 6
+- drop — OECD upgrades UK growth outlook but  says inflation risks remain — angle score 1 < 6
+- drop — Holdco discounts: Indian market’s unsolved puzzle — angle score 2 < 6
+- drop — Can the Dollar Index-Rupee tango continue? — angle score 2 < 6
+- drop — Who Am I? December 6, 2026 — safety: UNSURE (Unclear subject matter, likely a generic or unknown entity.)
+- drop — In the wreckage of Crypto, a warning for Wall Street’s tech boom — angle score 5 < 6
+- drop — ‘I do not recall’ 138 times: Nvidia CEO Jensen Huang’s repeated memory lapses raise questions in US congressional probe — safety: UNSAFE (Involves a private individual and political probe.)
+- drop — Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand — safety: UNSAFE (Involves a politician and communal/religious community dispute.)
+- drop — Oil firm with Indian roots is quietly building a Nigerian empire — angle score 5 < 6
+- drop — Ladakh gets second airport after Leh: Thoise flights likely this month, airport sits 10,046 feet above sea level and could make winter travel to Nubra Valley easier — angle score 4 < 6
+- drop — Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan — safety: UNSAFE (Involves private individuals in a legal/financial dispute.)
+- drop — YouTube to pay $415 million to air the Oscars in a multiyear deal — used in the last 7 days
+- KEEP — Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions — PICKED: score 8, C$50M loan to sustain operations
+- KEEP — Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26 — runner-up: score 8, rapid profit and revenue growth
+- KEEP — India's critical minerals mission gets a $5 billion push; World Bank's Shalabh Tandon explains — runner-up: score 8, government $5B minerals investment
+- KEEP — fc barcelona vs rc celta de vigo standings — runner-up: score 7, matchday revenue and TV rights
+- KEEP — barcelona vs celta vigo — runner-up: score 7, matchday revenue and TV rights
+- KEEP — Integris Medtech IPO: Acquisition-led growth — runner-up: score 7, IPO valuation and acquisition plan
+- KEEP — Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible? — runner-up: score 7, voluntary severance payout amounts
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget and global box office
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, all-time Indian box office rankings
+- KEEP — Pride and Prejudice (2026 TV series) — runner-up: score 6, production budget and streaming revenue
