@@ -1,0 +1,96 @@
+# Tata Sons — 20261206-2204
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-06T16:34:33.418305+00:00
+- **Trend:** "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing" via feed
+- **Angle:** valuation, share pricing and IPO proceeds
+
+## Every candidate fact and its checks
+- **In November 2025, Tata Capital secured USD 15.85 million from the Green Climate Fund under the “BEACON INDIA” programme.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In November 2025, the initiative included an additional USD 3 million grant.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - FAIL `g_on_topic` — fact does not name the topic 'Tata Sons'
+- **In November 2025, Tata Capital’s own contribution was about USD 47.6 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - FAIL `b_claim_in_quote` — numbers not in quote: ['2025']
+
+## Sources fetched
+- Wikipedia (779 words): https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+- Mint (920 words): https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html
+- The Times of India (513 words): https://timesofindia.indiatimes.com/business/india-business/tata-sons-looks-to-shed-its-public-ltd-tag-for-pvt-ltd/articleshow/60705040.cms
+- The Economic Times (805 words): https://economictimes.indiatimes.com/markets/stocks/news/shareholders-approve-tata-sons-move-to-become-private-entity/articleshow/60780879.cms
+- The Times of India (archived) (535 words): https://web.archive.org/web/20180828172725/https://timesofindia.indiatimes.com/business/india-business/tata-sons-looks-to-shed-its-public-ltd-tag-for-pvt-ltd/articleshow/60705040.cms
+- The Economic Times (archived) (706 words): https://web.archive.org/web/20180709185122/https://economictimes.indiatimes.com/markets/stocks/news/shareholders-approve-tata-sons-move-to-become-private-entity/articleshow/60780879.cms
+- The Economic Times (archived) (687 words): https://web.archive.org/web/20200316141936/https://economictimes.indiatimes.com/news/company/corporate-trends/tata-vs-mistry-supreme-court-stays-nclat-order-favouring-cyrus-mistry/articleshow/73184138.cms
+- The Times of India (385 words): https://timesofindia.indiatimes.com/business/india-business/supreme-court-upholds-tata-sons-decision-to-sack-cyrus-mistry-as-chairman/articleshow/81701642.cms
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in military crime and terrorism.)
+- drop — Eetha — safety: UNSURE (Unclear entity; possibly person or obscure product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Ramayana (2026 film) — angle score 4 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and mortality statistics.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — Scene (2026 film) — angle score 3 < 6
+- drop — Mike Waltz — safety: UNSAFE (Individual person (politician) on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person (photographer) on their own.)
+- drop — Blaise Metreweli — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in fraud and court cases.)
+- drop — Priya Saroj — safety: UNSAFE (Individual person on their own.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear entity; possibly film or book.)
+- drop — Jensen Huang — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 5 < 6
+- drop — John Wayne — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — aurélien tchouaméni — safety: UNSAFE (Topic is a person on their own.)
+- drop — scottie scheffler — safety: UNSAFE (Topic is a person on their own.)
+- drop — queen — safety: UNSAFE (Involves politicians and political figures.)
+- drop — mn vikings schedule — angle score 5 < 6
+- drop — chiefs players week 12 fines — angle score 4 < 6
+- drop — lucá williams-barnett — safety: UNSAFE (Topic is a person on their own.)
+- drop — trabzonspor vs çorum — angle score 5 < 6
+- drop — karan johar — safety: UNSAFE (Topic is a person on their own.)
+- drop — ksl — safety: UNSAFE (Headlines involve celebrity pregnancy rumors.)
+- drop — seattle weather — angle score 0 < 6
+- drop — new jersey — angle score 0 < 6
+- drop — mark warner — safety: UNSAFE (Topic is a politician.)
+- drop — kyiv air defense f-16 fighters — safety: UNSAFE (Involves war and military conflict.)
+- drop — joe buck troy aikman prediction market — safety: UNSAFE (Topic involves specific individuals.)
+- drop — Business secretary warns against laws to slow AI development — safety: UNSAFE (Involves politicians and government policy.)
+- drop — Do you need a back-up bank account? Why millions of people already have one — angle score 2 < 6
+- drop — Two British men freed after 18 years in Dubai prison — safety: UNSAFE (Involves private individuals and legal imprisonment.)
+- drop — Warren Buffett made billions - here's what you can learn from his approach to money — safety: UNSAFE (Topic is a person on their own.)
+- drop — A restless dreamer — safety: UNSURE (Vague title, likely a person or book.)
+- drop — Editorial. Fading lustre — safety: UNSURE (Vague title, context missing.)
+- drop — Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush — safety: UNSAFE (Topic is a person on their own.)
+- drop — Unravelling the microcredit paradox — angle score 3 < 6
+- drop — Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi? — safety: UNSAFE (Topic is a person on their own.)
+- drop — ‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry — safety: UNSAFE (Topic is a person on their own.)
+- drop — Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai? — safety: UNSAFE (Topic is a person on their own.)
+- drop — Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann — angle score 3 < 6
+- drop — Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives — angle score 2 < 6
+- drop — Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins — angle score 4 < 6
+- drop — Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart — safety: UNSURE (Vague, potentially political or educational policy.)
+- drop — Why are Europe’s carmakers scrambling to scale back their operations? — angle score 5 < 6
+- KEEP — Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing — PICKED: score 9, valuation, share pricing and IPO proceeds
+- KEEP — India's 29 big listed realty firms sell properties worth Rs 98,400 cr in H1, Godrej leads — runner-up: score 9, massive property sales volume
+- KEEP — SpiceJet's survival plans run into auditor doubts — runner-up: score 8, debt restructuring and cash‑burn analysis
+- KEEP — SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds — runner-up: score 8, airline loss and fundraising
+- KEEP — Ather sees global electric two-wheeler opportunity as Japan weighs transition — runner-up: score 7, market size and projected sales revenue
+- KEEP — Glenmark USA settles antitrust litigation for USD 6.6 million — runner-up: score 7, settlement amount and market impact
+- KEEP — dubai capitals vs desert vipers match scorecard — runner-up: score 6, ticket sales and fantasy league sponsorship
+- KEEP — juventus vs udinese — runner-up: score 6, matchday gate receipts and TV rights
+- KEEP — real madrid game — runner-up: score 6, broadcast rights and matchday earnings
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses and market share
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget, merchandising and global box office
+- KEEP — UFC Fight Night: Adesanya vs. Kopylov — runner-up: score 7, pay‑per‑view revenue and gate receipts
