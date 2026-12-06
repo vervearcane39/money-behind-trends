@@ -1,0 +1,73 @@
+# Gold Silver Price — 20261207-0222
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-06T20:52:50.099831+00:00
+- **Trend:** "gold silver price" via google_trends (IN)
+- **Angle:** daily retail gold and silver rates
+
+## Sources fetched
+- BusinessLine (471 words): https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-6-2026/article71783351.ece
+- Mint (1025 words): https://www.livemint.com/money/gold-silver-prices-today-6-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi-11796522576245.html
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in military crime and terrorism.)
+- drop — Eetha — safety: UNSURE (Unclear entity; possibly person or obscure product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Ramayana (2026 film) — angle score 2 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and mortality statistics.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Mike Waltz — safety: UNSAFE (Individual person (politician) on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person (photographer) on their own.)
+- drop — Blaise Metreweli — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in fraud and court cases.)
+- drop — Priya Saroj — safety: UNSAFE (Individual person on their own.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear entity; possibly film or book.)
+- drop — Jensen Huang — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 5 < 6
+- drop — John Wayne — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — jahmyr gibbs — safety: UNSAFE (Topic is a person on their own.)
+- drop — how old is tiger woods — safety: UNSAFE (Topic is a person on their own.)
+- drop — haarsh limbachiyaa malang song — safety: UNSAFE (Topic is a person on their own.)
+- drop — macaulay culkin — safety: UNSAFE (Topic is a person on their own.)
+- drop — cj west — safety: UNSAFE (Topic is a person on their own.)
+- drop — jerry jeudy — safety: UNSAFE (Topic is a person on their own.)
+- drop — brian branch — safety: UNSAFE (Topic is a person on their own.)
+- drop — shraddha kapoor — safety: UNSAFE (Topic is a person on their own.)
+- drop — jordan davis — safety: UNSAFE (Topic is a person on their own.)
+- drop — film — angle score 1 < 6
+- drop — clark phillips iii — safety: UNSAFE (Topic is a person on their own.)
+- drop — bradley cooper — safety: UNSAFE (Topic is a person on their own.)
+- drop — zero day — safety: UNSAFE (Involves cybercrime and hacking attacks.)
+- drop — atletico madrid — angle score 3 < 6
+- drop — marseille vs nice — angle score 3 < 6
+- drop — nick woltemade — safety: UNSAFE (Topic is a person on their own.)
+- drop — Business secretary warns against laws to slow AI development — safety: UNSAFE (Involves politicians and political policy.)
+- drop — Do you need a back-up bank account? Why millions of people already have one — angle score 2 < 6
+- drop — Two British men freed after 18 years in Dubai prison — safety: UNSAFE (Involves crime and legal proceedings.)
+- drop — Warren Buffett made billions - here's what you can learn from his approach to money — safety: UNSAFE (Topic is a specific individual.)
+- drop — A restless dreamer — safety: UNSURE (Ambiguous title, likely a person or book.)
+- drop — Editorial. Fading lustre — safety: UNSURE (Ambiguous title, context missing.)
+- drop — Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush — safety: UNSAFE (Topic is a specific individual.)
+- drop — Unravelling the microcredit paradox — angle score 5 < 6
+- drop — Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi? — safety: UNSAFE (Topic is a specific individual.)
+- drop — ‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry — safety: UNSAFE (Topic is a specific individual.)
+- drop — Glenmark USA settles antitrust litigation for USD 6.6 million — safety: UNSAFE (Involves ongoing or settled court cases.)
+- drop — Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives — angle score 0 < 6
+- drop — Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says — angle score 0 < 6
+- drop — Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart — angle score 0 < 6
+- KEEP — gold silver price — PICKED: score 8, daily retail gold and silver rates
+- KEEP — India's 29 big listed realty firms sell properties worth Rs 98,400 cr in H1, Godrej leads — runner-up: score 8, H1 property sales worth 98,400 cr
+- KEEP — Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle — runner-up: score 7, 2 billion funding round for cattle AI
+- KEEP — Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant — runner-up: score 7, 500k tonne green ammonia plant investment
+- KEEP — Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann — runner-up: score 7, airport construction budget and future revenue
+- KEEP — grêmio vs palmeiras — runner-up: score 6, final match TV rights and ticket revenue
+- KEEP — Ather sees global electric two-wheeler opportunity as Japan weighs transition — runner-up: score 6, global e‑two‑wheeler market valuation
+- KEEP — SpiceJet's survival plans run into auditor doubts — runner-up: score 6, audit concerns over restructuring plan
+- KEEP — SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds — runner-up: score 6, Q1 loss of 705 cr and fundraise
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget and projected global box office
+- KEEP — UFC Fight Night: Adesanya vs. Kopylov — runner-up: score 7, pay-per-view revenue and fighter purses
