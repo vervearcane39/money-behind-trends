@@ -1,0 +1,72 @@
+# Dhurandhar Movie — 20261206-1802
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-06T12:32:52.705172+00:00
+- **Trend:** "dhurandhar movie" via google_trends (IN)
+- **Angle:** 1300 crore production and revenue
+
+## Sources fetched
+- Variety (306 words): https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in military crime and terrorism.)
+- drop — Eetha — safety: UNSURE (Unclear entity; possibly person or obscure product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and mortality statistics.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — Scene (2026 film) — angle score 3 < 6
+- drop — Mike Waltz — safety: UNSAFE (Individual person (politician) on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person (photographer) on their own.)
+- drop — Blaise Metreweli — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in fraud and court cases.)
+- drop — Priya Saroj — safety: UNSAFE (Individual person on their own.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear entity; possibly film or book.)
+- drop — Jensen Huang — safety: UNSAFE (Individual person (executive) on their own.)
+- drop — John Wayne — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — ella langley new haircut style — safety: UNSAFE (Topic is a person on their own.)
+- drop — shaik rasheed — safety: UNSAFE (Topic is a person on their own.)
+- drop — vrinda dinesh cricketer — safety: UNSAFE (Topic is a person on their own.)
+- drop — nyt connections hints today — angle score 1 < 6
+- drop — burnley vs preston — angle score 4 < 6
+- drop — interest rate — safety: UNSAFE (Headline involves politicians and political parties.)
+- drop — chicago cubs — angle score 3 < 6
+- drop — clat 2026 — angle score 1 < 6
+- drop — f1 race today — angle score 3 < 6
+- drop — lauren boebert — safety: UNSAFE (Topic is a politician.)
+- drop — robbie avila — safety: UNSAFE (Topic is a person on their own.)
+- drop — Business secretary warns against laws to slow AI development — safety: UNSAFE (Involves government officials and political policy.)
+- drop — Do you need a back-up bank account? Why millions of people already have one — angle score 2 < 6
+- drop — Keep AI under human control or risk extinction, Anthropic investor warns — angle score 2 < 6
+- drop — Two British men freed after 18 years in Dubai prison — safety: UNSAFE (Involves crime, prison, and private individuals.)
+- drop — Oil futures may stay under pressure next week amid geopolitical tensions: Analysts — safety: UNSAFE (Involves geopolitical tensions and war risks.)
+- drop — Milma cuts 500 ml milk pack by 50 ml, price unchanged, to help dairy farmers — angle score 4 < 6
+- drop — Corporate demand for cyber insurance rising as premium rates soften — angle score 5 < 6
+- drop — ‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai? — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing — safety: UNSAFE (Involves ongoing legal dispute and corporate governance conflict.)
+- drop — Nvidia made Jensen Huang a billionaire, but co-founder Curtis Priem missed a $450 billion fortune: Here's what happened — safety: UNSAFE (Topic centers on specific private individuals.)
+- drop — Glenmark USA settles antitrust litigation for USD 6.6 million — safety: UNSAFE (Involves legal litigation and settlement.)
+- drop — SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — ‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy — no business angle returned
+- drop — Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Fears of rural revolt as farmers paid to protect nature in England could see funding cut — safety: UNSAFE (Involves political policy and potential civil unrest.)
+- drop — ‘Tata sons feud shouldn’t play out in public’: Nirmala Sitharaman seeks Parsi community, corporate leaders’ intervention — safety: UNSAFE (Involves a politician and communal issues.)
+- drop — RBI goes for steep rate hike as inflation bites — angle score 5 < 6
+- drop — Variety’s Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: ‘Dance Your Ass Off and Have Fun’ — safety: UNSAFE (Topic centers on specific private individuals.)
+- KEEP — dhurandhar movie — PICKED: score 9, 1300 crore production and revenue
+- KEEP — Adani Ports acquires Karanja Terminal for  ₹682 crore; plans  ₹2,000-crore investment over next decade | What we know — runner-up: score 9, acquisition cost and future capex
+- KEEP — f1 schedule — runner-up: score 8, long-term race hosting fee
+- KEEP — India's 29 big listed realty firms sell properties worth Rs 98,400 cr in H1, Godrej leads — runner-up: score 8, H1 property sales volume
+- KEEP — nedbank golf challenge — runner-up: score 7, prize fund and sponsorship
+- KEEP — Why are Europe’s carmakers scrambling to scale back their operations? — runner-up: score 7, Production cuts and profit impacts
+- KEEP — How TikTok Became Music’s Ultimate Discovery and Fandom Engine — runner-up: score 6, Streaming royalties and ad revenue growth
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses
+- KEEP — UFC Fight Night: Adesanya vs. Kopylov — runner-up: score 8, fighter purses and PPV revenue
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget and franchise box office
+- KEEP — Ramayana (2026 film) — runner-up: score 7, budget vs expected box office
+- KEEP — Pride and Prejudice (2026 TV series) — runner-up: score 6, production budget and streaming rights
