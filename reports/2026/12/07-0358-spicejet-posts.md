@@ -1,0 +1,92 @@
+# SpiceJet Posts — 20261207-0358
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-06T22:28:35.883805+00:00
+- **Trend:** "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties" via feed
+- **Angle:** FY26 loss and debt load
+
+## Every candidate fact and its checks
+- **As of May 2025, SpiceJet had a market share of 4%.**
+  - source: https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+  - FAIL `b_claim_in_quote` — names not in quote: ['spicejet']
+- **By September 2026, SpiceJet's market share had fallen to 0.6%.**
+  - source: https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+  - FAIL `b_claim_in_quote` — names not in quote: ['spicejet']
+- **An additional fundraising plan for ₹5,500 crore (US$590 million) was cleared by the airline board on 18 November 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+  - FAIL `g_on_topic` — fact does not name the topic 'SpiceJet Posts'
+
+## Sources fetched
+- Wikipedia (2747 words): https://en.wikipedia.org/w/index.php?title=SpiceJet&oldid=1389911055
+- Moneycontrol (archived) (987 words): https://web.archive.org/web/20120102204743/http://www.moneycontrol.com/company-facts/spicejet/history/SJ01#SJ01
+- BBC (archived) (179 words): https://web.archive.org/web/20160405091353/http://news.bbc.co.uk/2/hi/business/4735540.stm
+- The Times of India (archived) (218 words): https://web.archive.org/web/20160917221901/http://timesofindia.indiatimes.com/business/india-business/Spicey-flight-Delhi-Mumbai-for-Rs-1599/articleshow/1197332.cms
+- Mint (archived) (583 words): https://web.archive.org/web/20160405203527/http://www.livemint.com/Companies/drP6yUYfZFCelfFsnilSsK/SpiceJet-Modi-call-truce-to-sell-115-mn-shares.html
+- The Economic Times (archived) (419 words): https://web.archive.org/web/20100718072031/http://economictimes.indiatimes.com/Kalanithi-Maran-to-buy-37-stake-in-SpiceJet/articleshow/6037165.cms
+- The Hindu (archived) (230 words): https://web.archive.org/web/20100824055836/http://www.thehindu.com/business/companies/article454226.ece
+- The Hindu (archived) (409 words): https://web.archive.org/web/20140527163117/http://www.thehindu.com/business/spicejet-returns-to-profit/article4328705.ece
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Involves terrorism and crime.)
+- drop — Eetha — safety: UNSAFE (Involves a private individual.)
+- drop — Michael Caine — safety: UNSAFE (Person on their own.)
+- drop — Ramayana (2026 film) — angle score 3 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Warren Buffett — safety: UNSAFE (Person on their own.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Mike Waltz — safety: UNSAFE (Involves a politician.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Blaise Metreweli — safety: UNSAFE (Person on their own.)
+- drop — Marlyne Barrett — safety: UNSAFE (Person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Involves crime and private individual.)
+- drop — Priya Saroj — safety: UNSAFE (Person on their own.)
+- drop — Emma Corrin — safety: UNSAFE (Person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if product or person.)
+- drop — Jensen Huang — safety: UNSAFE (Person on their own.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 3 < 6
+- drop — John Wayne — safety: UNSAFE (Person on their own.)
+- drop — wizards vs knicks — angle score 2 < 6
+- drop — gta6 pc — angle score 5 < 6
+- drop — magic vs cavaliers — angle score 2 < 6
+- drop — kansas vs missouri — angle score 2 < 6
+- drop — tornado watch atlanta — safety: UNSAFE (Involves natural disaster and weather alerts.)
+- drop — atlético madrid vs real betis standings — angle score 3 < 6
+- drop — hunter henry — safety: UNSAFE (Topic is a person on their own.)
+- drop — isco — safety: UNSAFE (Topic is a person on their own.)
+- drop — gold silver price — no verifiable fact in the last 24 h; resting
+- drop — the motley fool — angle score 1 < 6
+- drop — jacob rodriguez — safety: UNSAFE (Topic is a person on their own.)
+- drop — bill self — safety: UNSAFE (Topic is a person on their own.)
+- drop — mike vrabel — safety: UNSAFE (Topic is a person on their own.)
+- drop — rockets vs suns — angle score 2 < 6
+- drop — bradley cooper — safety: UNSAFE (Topic is a person on their own.)
+- drop — eli stowers — safety: UNSAFE (Topic is a person on their own.)
+- drop — n — safety: UNSURE (Ambiguous title, likely refers to restaurant closure.)
+- drop — loki — angle score 3 < 6
+- drop — marseille vs nice — angle score 3 < 6
+- drop — Business secretary warns against laws to slow AI development — safety: UNSAFE (Involves government official and political policy.)
+- drop — Do you need a back-up bank account? Why millions of people already have one — angle score 2 < 6
+- drop — Two British men freed after 18 years in Dubai prison — safety: UNSAFE (Involves private individuals and legal imprisonment.)
+- drop — Warren Buffett made billions - here's what you can learn from his approach to money — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Invest Telagnana Global Summit 2026: Govt to unveil 13 policies, 51 industrial parks — safety: UNSAFE (Involves government policies and political entities.)
+- drop — Mutual Funds raise banking bets as credit growth, asset quality improve — angle score 5 < 6
+- drop — Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi? — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — ‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Glenmark USA settles antitrust litigation for USD 6.6 million — angle score 5 < 6
+- drop — Noida International Airport eyes international operations early next year: Vice Chairman Christoph Schnellmann — angle score 3 < 6
+- drop — Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives — angle score 2 < 6
+- drop — Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart — safety: UNSAFE (Involves political commentary on government policy.)
+- KEEP — SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties — PICKED: score 9, FY26 loss and debt load
+- KEEP — India's 29 big listed realty firms sell properties worth Rs 98,400 cr in H1, Godrej leads — runner-up: score 9, 98,400 cr property sales H1
+- KEEP — Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant — runner-up: score 8, green ammonia plant capacity valuation
+- KEEP — Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle — runner-up: score 7, AI livestock management funding
+- KEEP — SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds — runner-up: score 7, Rs 705 cr quarterly loss
+- KEEP — dubai capitals vs desert vipers — runner-up: score 6, T20 league TV rights and prize pool
+- KEEP — SpiceJet's survival plans run into auditor doubts — runner-up: score 6, auditor concerns over cash runway
+- KEEP — Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says — runner-up: score 6, billions saved from waste
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, record domestic and overseas grosses
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget, marketing and global box office
+- KEEP — UFC Fight Night: Adesanya vs. Kopylov — runner-up: score 7, pay‑per‑view and gate revenue
