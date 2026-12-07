@@ -1,0 +1,79 @@
+# Telangana — 20261208-0228
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-07T20:58:45.534692+00:00
+- **Trend:** "Telangana lands ₹1 lakh crore investment at ITGS 2026, vows protection of projects" via feed
+- **Angle:** massive state investment pledge
+
+## Sources fetched
+- Wikipedia (6339 words): https://en.wikipedia.org/w/index.php?title=Telangana&oldid=1389791565
+- telangana.gov.in (574 words): https://www.telangana.gov.in/About/State-Profile/
+- telangana.gov.in (596 words): https://www.telangana.gov.in/about/language-culture/
+- telangana.gov.in (archived) (556 words): https://web.archive.org/web/20150214053810/https://www.telangana.gov.in/About/State-Profile
+- telangana.gov.in (archived) (206 words): https://web.archive.org/web/20170519180957/https://www.telangana.gov.in/About/State-Symbols
+- The Times of India (archived) (344 words): https://web.archive.org/web/20171213235534/https://timesofindia.indiatimes.com/city/hyderabad/earliest-reference-to-telangana-found-not-in-telugu-but-gond-language/articleshow/62046296.cms
+- telangana.gov.in (archived) (1003 words): https://web.archive.org/web/20150214192358/https://www.telangana.gov.in/About/Language-Culture
+- Hindustan Times (archived) (631 words): https://web.archive.org/web/20140218081502/https://www.hindustantimes.com/india-news/telanganathetroubledstate/parliament-adjourned-till-noon-over-telangana-issue/article1-1185194.aspx
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Involves terrorism and crime.)
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person.)
+- drop — Eetha — safety: UNSURE (Unclear entity type.)
+- drop — Ramayana (2026 film) — angle score 2 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person.)
+- drop — Michael Caine — safety: UNSAFE (Individual person.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Chuck Schumer — safety: UNSAFE (Politician.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person.)
+- drop — You Can See Everything — safety: UNSURE (Unclear entity type.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 4 < 6
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves crime and death.)
+- drop — spain vs argentina u17 world cup — angle score 3 < 6
+- drop — andy garcia — safety: UNSAFE (Topic is a person on their own.)
+- drop — austin mack — safety: UNSAFE (Topic is a person on their own.)
+- drop — dow chemical — safety: UNSAFE (Headlines involve toxic dumping and health risks.)
+- drop — sevilla vs málaga — angle score 4 < 6
+- drop — fiorentina vs cagliari — angle score 4 < 6
+- drop — al sadd vs al-quwa al-jawiya — angle score 1 < 6
+- drop — will smith — safety: UNSAFE (Topic is a person on their own.)
+- drop — farm bill snap funding delay — safety: UNSAFE (Involves politicians and political parties.)
+- drop — prisoner — safety: UNSAFE (Involves crime and legal proceedings.)
+- drop — luis miguel — safety: UNSAFE (Topic is a person on their own.)
+- drop — devin duvernay — safety: UNSAFE (Topic is a person on their own.)
+- drop — cindy crawford — safety: UNSAFE (Headlines involve death of a minor.)
+- drop — vincent bolloré — safety: UNSAFE (Involves crime and ongoing court cases.)
+- drop — mahindra be 6 sporteq battery options — angle score 5 < 6
+- drop — kim ha yeon — safety: UNSAFE (Topic is a person on their own.)
+- drop — neymar jr — safety: UNSAFE (Topic is a person on their own.)
+- drop — top — angle score 1 < 6
+- drop — Nvidia shares fall further as Huang's affair delays financial filing — safety: UNSAFE (Involves private individual and personal scandal.)
+- drop — Elon Musk's Tesla and SpaceX call off talks over mega-merger — safety: UNSAFE (Topic is a person on their own.)
+- drop — New 23-hour-a-day Wall Street trading kicks off — angle score 5 < 6
+- drop — Are you already spending too much? Here's how to stop — no business angle returned
+- drop — TNERC hikes power tariff by 3.48% for 2026-27; State to absorb ₹1,054 crore cost to spare consumers — angle score 5 < 6
+- drop — Bharat Forge consortium outbids Tata by 10%, bags ₹15,000-cr AMCA fighter jet deal — tried: no clean topic name for a news headline
+- drop — Letters to the Editor dated December 7, 2026 — safety: UNSURE (Content unknown, could be anything.)
+- drop — Historic first for IAF: Wing Commander Khushboo Gupta takes command of frontline helicopter unit — safety: UNSAFE (Person on their own (military officer).)
+- drop — New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance — angle score 3 < 6
+- drop — EQB Targets a Million New Customers After PC Financial Takeover — angle score 5 < 6
+- drop — Only face or content not enough; combination of factors needed for BO success: Director Shekhar S Jha — safety: UNSAFE (Person on their own (Director).)
+- drop — From data to decisions: Why business leaders need to understand analytics and AI — angle score 2 < 6
+- drop — K J Somaiya Institute of Management opens applications for an Executive MBA designed to move working managers from functional roles to enterprise leadership roles — angle score 1 < 6
+- drop — New York Times to acquire film review platform Letterboxd — angle score 5 < 6
+- KEEP — Telangana lands ₹1 lakh crore investment at ITGS 2026, vows protection of projects — PICKED: score 9, massive state investment pledge
+- KEEP — Encube Ethicals IPO: Radhakishan Damani-backed issue to list on December 10 - check FY26 revenue, profit and key details — runner-up: score 8, upcoming IPO valuation and forecasts
+- KEEP — AIIB signs USD 1.25 billion financing agreements with 7 Indian institutions for renewable energy — runner-up: score 8, $1.25bn renewable energy financing
+- KEEP — fa cup — runner-up: score 7, FA Cup TV rights and prize money
+- KEEP — SoftBank's credit risk hits 16-year high as OpenAI growth slows and concerns mount over massive AI investments — runner-up: score 7, rising credit risk from AI spend
+- KEEP — Warning ticket prices will rise if more budget airlines collapse — runner-up: score 6, Budget airline failures driving fare hikes
+- KEEP — SpiceJet at a grinding halt! From No. 2 to zero takeoffs, what went wrong? — runner-up: score 6, collapse of airline operations
+- KEEP — 2026 Formula One World Championship — runner-up: score 9, F1 2026 budget and TV‑rights value
+- KEEP — Avengers: Doomsday — runner-up: score 9, Marvel blockbuster budget and merch sales
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, Indian box‑office rankings and revenues
+- KEEP — UEFA Euro 2028 qualifying — runner-up: score 8, Euro 2028 qualifying sponsorship and TV revenue
+- KEEP — The Hunger Games: Sunrise on the Reaping — runner-up: score 6, Upcoming franchise film production cost
