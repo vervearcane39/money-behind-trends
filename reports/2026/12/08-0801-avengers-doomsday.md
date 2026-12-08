@@ -1,0 +1,79 @@
+# Avengers Doomsday — 20261208-0801
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-08T02:31:26.023186+00:00
+- **Trend:** "avengers doomsday" via google_trends (US)
+- **Angle:** blockbuster budget vs box office
+
+## Sources fetched
+- Wikipedia (5125 words): https://en.wikipedia.org/w/index.php?title=Avengers%3A%20Doomsday&oldid=1390196998
+- Variety (1471 words): https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- Variety (archived) (1471 words): https://web.archive.org/web/20220724165117/https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- The Hollywood Reporter (archived) (613 words): https://web.archive.org/web/20220726181956/https://www.hollywoodreporter.com/movies/movie-news/avengers-the-kang-dynasty-to-be-directed-by-shang-chi-filmmaker-destin-daniel-cretton-exclusive-1235186348/
+- Deadline (archived) (390 words): https://web.archive.org/web/20200914165930/https://deadline.com/2020/09/jonathan-majors-ant-man-3-marvel-universe-1203028234/
+- The Hollywood Reporter (archived) (1983 words): https://web.archive.org/web/20210718001644/https://www.hollywoodreporter.com/tv/tv-features/loki-episode-6-ending-kate-herron-alternate-scenes-1234984129/
+- Deadline (archived) (281 words): https://web.archive.org/web/20220914214549/https://deadline.com/2022/09/marvel-jeff-loveness-avengers-kang-dynasty-1235118412/
+- Deadline (archived) (541 words): https://web.archive.org/web/20230418005744/https://deadline.com/2023/04/jonathan-majors-dropped-hollywood-manager-domestic-violence-1235325576/
+
+## Topic decisions
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in terrorism and crime.)
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Eetha — safety: UNSURE (Unclear if person or product without context.)
+- drop — Ramayana (2026 film) — angle score 3 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Scene (2026 film) — angle score 3 < 6
+- drop — Chuck Schumer — safety: UNSAFE (Politician.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person involved in legal issues.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person, not a business entity.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Pride and Prejudice (2026 TV series) — angle score 2 < 6
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves crime and death.)
+- drop — gift nifty live — angle score 2 < 6
+- drop — hegseth — safety: UNSAFE (Politician involved in military and political decisions.)
+- drop — klay thompson — safety: UNSAFE (Individual athlete is a private person.)
+- drop — cooper kupp — safety: UNSAFE (Individual athlete is a private person.)
+- drop — drew lock — safety: UNSAFE (Individual athlete is a private person.)
+- drop — brandon miller — safety: UNSAFE (Individual athlete is a private person.)
+- drop — caleb downs — safety: UNSAFE (Individual athlete is a private person.)
+- drop — is cooper kupp playing today — safety: UNSAFE (Individual athlete is a private person.)
+- drop — lamar odom — safety: UNSAFE (Individual celebrity is a private person.)
+- drop — vandalur zoo tiger — safety: UNSAFE (Animal escape incident involves safety concerns.)
+- drop — bulls vs nets — angle score 4 < 6
+- drop — 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy — safety: UNSAFE (Involves private individual and alleged espionage.)
+- drop — UK social media ban for under-16s to start on 26 May — safety: UNSAFE (Involves minors and political regulation.)
+- drop — Nvidia shares fall further as Huang's affair delays financial filing — safety: UNSAFE (Involves private individual's personal scandal.)
+- drop — Warning ticket prices will rise if more budget airlines collapse — angle score 5 < 6
+- drop — Stocks to focus: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more — angle score 2 < 6
+- drop — Today’s Stock Recommendation: December 08, 2026 — angle score 2 < 6
+- drop — Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets; to boost IAF’s AMCA programme | Details — safety: UNSAFE (Involves military weapons and defense industry.)
+- drop — Nvidia agreed to 'secret’ deal with China for $6.9 billion acquisition of Israeli firm Mellanox in 2020 — safety: UNSAFE (Involves geopolitical tensions and international trade disputes.)
+- drop — Only face or content not enough; combination of factors needed for BO success: Director Shekhar S Jha — safety: UNSAFE (Topic is a specific individual (director).)
+- drop — From data to decisions: Why business leaders need to understand analytics and AI — angle score 1 < 6
+- drop — SpiceJet at a grinding halt! From No. 2 to zero takeoffs, what went wrong? — angle score 5 < 6
+- drop — K J Somaiya Institute of Management opens applications for an Executive MBA designed to move working managers from functional roles to enterprise leadership roles — angle score 2 < 6
+- drop — New York Times to acquire film review platform Letterboxd — angle score 4 < 6
+- drop — Elon Musk’s Tesla and SpaceX end merger talks — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’ — safety: UNSAFE (Involves a specific politician (Andy Burnham).)
+- drop — Gloom deepens in German car industry as orders slump — angle score 5 < 6
+- drop — UK Treasury to scrap paper shares held by 1m investors — safety: UNSAFE (Involves government policy and political entity.)
+- drop — European stocks, US futures fall as Nvidia worries and Fed rate decision keep investors on edge — angle score 3 < 6
+- drop — NCW consultation to examine ‘neutral intermediary’ status of platforms promoting content — safety: UNSAFE (Involves government regulatory body and policy.)
+- drop — Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus — angle score 3 < 6
+- KEEP — avengers doomsday — PICKED: score 8, blockbuster budget vs box office
+- KEEP — AIIB signs USD 1.25 billion financing agreements with 7 Indian institutions for renewable energy — runner-up: score 8, multibillion-dollar renewable financing pact
+- KEEP — ‘Significant doubt’ on SpiceJet’s ability to continue, says auditor as airline posts  ₹1,843 crore FY26 loss — runner-up: score 8, SpiceJet posts 1,843 crore loss
+- KEEP — Scripbox engages IIFL, Nuvama to raise  ₹700-800 crore via IPO — runner-up: score 7, planned IPO raising up to ₹800 crore
+- KEEP — Mela Ventures hits  ₹440 crore first close for Fund II — runner-up: score 7, venture fund first close ₹440 crore
+- KEEP — Elon Musk's Tesla and SpaceX call off talks over mega-merger — runner-up: score 6, potential mega‑merger valuation
+- KEEP — TNERC hikes power tariff by 3.48% for 2026-27; State to absorb ₹1,054 crore cost to spare consumers — runner-up: score 6, tariff hike cost to state
+- KEEP — Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate — runner-up: score 6, climate drives chocolate price hikes
+- KEEP — Crisis-hit SpiceJet auditor quits, citing persistent lack of information: Report — runner-up: score 6, auditor quits amid SpiceJet info gaps
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time box office rankings
+- KEEP — 2026 Formula One World Championship — runner-up: score 7, team budgets and prize money
+- KEEP — UEFA Euro 2028 qualifying — runner-up: score 7, broadcast rights and ticket revenue
+- KEEP — The Hunger Games: Sunrise on the Reaping — runner-up: score 7, franchise box office expectations
