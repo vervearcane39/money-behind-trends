@@ -1,0 +1,79 @@
+# Highest-grossing Indian films — 20261208-2021
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-08T14:51:12.603862+00:00
+- **Trend:** "List of highest-grossing Indian films" via wikipedia
+- **Angle:** Box‑office totals and market share
+
+## Sources fetched
+- Wikipedia (1117 words): https://en.wikipedia.org/w/index.php?title=List%20of%20highest-grossing%20Indian%20films&oldid=1390241347
+- Hindustan Times (405 words): https://www.hindustantimes.com/entertainment/others/kantara-box-office-rishab-shetty-s-film-is-6th-biggest-kannada-movie-see-list-101665820758483.html
+- The Economic Times (345 words): https://economictimes.indiatimes.com/news/new-updates/kantara-star-rishabh-shetty-visits-bhoota-kola-festival-and-receives-a-blessing-from-daiva-nartaka/articleshow/97173604.cms
+- Hindustan Times (403 words): https://www.hindustantimes.com/entertainment/tamil-cinema/kamal-haasan-s-vikram-finishes-theatrical-run-as-highest-grossing-film-ever-in-tamil-nadu-registers-record-footfall-101663821451673.html
+- Hindustan Times (375 words): https://www.hindustantimes.com/entertainment/tamil-cinema/ponniyin-selvan-i-box-office-aishwarya-rai-starrer-crosses-500-crore-worldwide-only-the-second-tamil-film-to-do-so-101668752375767.html
+- Deccan Herald (595 words): https://www.deccanherald.com/entertainment/10-highest-grossing-indian-movies-worldwide-in-2022-1173800.html
+- Mint (archived) (2571 words): https://web.archive.org/web/20180222160412/http://www.livemint.com/Consumer/bQ0uThQTjybnvoYe13twlJ/70-iconic-films-of-Indian-cinema.html
+- Hindustan Times (840 words): https://www.hindustantimes.com/bollywood/on-independence-day-here-are-the-most-successful-indian-movies-of-every-decade-since-1947/story-EIf9tdhbWfO38hftOSwQIM.html
+
+## Topic decisions
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Eetha — safety: UNSURE (Unclear entity, possibly person or place.)
+- drop — Ramayana (2026 film) — angle score 2 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in crime/terrorism.)
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Individual person.)
+- drop — Kevin Godley — safety: UNSAFE (Individual person.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician.)
+- drop — Michael Caine — safety: UNSAFE (Individual person.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person.)
+- drop — Missionary position — safety: UNSAFE (Adult content.)
+- drop — Jontay Porter — safety: UNSAFE (Individual person.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person.)
+- drop — Scene (2026 film) — angle score 2 < 6
+- drop — Leigh Francis — safety: UNSAFE (Individual person.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual person.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a private individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title, unclear if product or person.)
+- drop — musician — safety: UNSAFE (Headlines involve death of a specific musician.)
+- drop — bank — angle score 3 < 6
+- drop — catherine, princess of wales — safety: UNSAFE (Topic is a private individual.)
+- drop — lake powell reservoir rise storms — safety: UNSAFE (Involves natural disaster and storm events.)
+- drop — rasikh salam dar baroda — safety: UNSAFE (Topic is a private individual (athlete).)
+- drop — jon ossoff — safety: UNSAFE (Topic is a politician.)
+- drop — tom blyth — safety: UNSAFE (Topic is a private individual (actor).)
+- drop — paul newman — safety: UNSAFE (Topic is a private individual.)
+- drop — renaissance — safety: UNSAFE (Headlines involve illegal wildlife trade/crime.)
+- drop — chicago marathon — angle score 4 < 6
+- drop — the hacker news — safety: UNSAFE (Involves cybercrime and security breaches.)
+- drop — nicky hilton — safety: UNSAFE (Topic is a private individual.)
+- drop — 'Knock louder!' - Parcel delivery firms may face stricter rules — angle score 2 < 6
+- drop — India to release bulk whisky held in trade tariff row — angle score 3 < 6
+- drop — Tories pledge to scrap stamp duty on shares for most companies — safety: UNSAFE (Involves political party policy.)
+- drop — Social media to be banned for under-16s from May — safety: UNSAFE (Involves minors and political regulation.)
+- drop — Dozens of tourists brought to safety after Gulmarg Gondola develops technical snag — safety: UNSAFE (Involves accident and safety incident.)
+- drop — Enterprises must have crypto agility in their quantum-readiness: John Roese — safety: UNSURE (classifier gave no answer)
+- drop — slice raises $100 million led by Goodwater Capital and Neo Group Private Equity Fund — safety: UNSURE (classifier gave no answer)
+- drop — ‘Broad-based private capex revival to support economy, markets next year’ — safety: UNSURE (classifier gave no answer)
+- drop — TTK Prestige looks to cook up a comeback with  ₹500-crore makeover — safety: UNSURE (classifier gave no answer)
+- drop — Mukesh Ambani’s Reliance takes Brylcreem beyond hair styling: What its new grooming range for men includes — safety: UNSURE (classifier gave no answer)
+- drop — Atomberg bets beyond fans as it heads into  ₹1,330-crore IPO — safety: UNSURE (classifier gave no answer)
+- drop — Delhi HC reserves order on Sunbird’s $8 mn claim against cash-strapped SpiceJet — safety: UNSURE (classifier gave no answer)
+- drop — Generali Central Insurance penalised  ₹1.89 crore for operating without appointed actuary; compliance lapse flagged again — safety: UNSURE (classifier gave no answer)
+- drop — Delegates don’t just arrive; they are flown in: Why airlines now shape the success of global events. — safety: UNSURE (classifier gave no answer)
+- drop — Consumer durable loan: How it works, who can apply and what you can buy? — safety: UNSURE (classifier gave no answer)
+- drop — Brazilian football icon Neymar Jr. visits Anant Ambani's Vantara, joins hands to boost animal rescue efforts — safety: UNSURE (classifier gave no answer)
+- drop — ORN.com introduces EMI options for European holidays — safety: UNSURE (classifier gave no answer)
+- drop — Adani Power best placed to benefit from Rs 15/unit evening power prices in CY27: Bernstein — safety: UNSURE (classifier gave no answer)
+- drop — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video — safety: UNSURE (classifier gave no answer)
+- drop — New York Times to acquire film review platform Letterboxd — safety: UNSURE (classifier gave no answer)
+- drop — FTSE 100 hits new all-time high; US trade deficit widens – business live — safety: UNSURE (classifier gave no answer)
+- drop — UK canned cocktail sales leap as Christmas dinner cost up over 3% — safety: UNSURE (classifier gave no answer)
+- drop — Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ — safety: UNSURE (classifier gave no answer)
+- drop — Grid operator issues power supply alert in Great Britain for second day in a row — safety: UNSURE (classifier gave no answer)
+- drop — Your Money: How to manage investments in volatile markets — safety: UNSURE (classifier gave no answer)
+- KEEP — List of highest-grossing Indian films — PICKED: score 9, Box‑office totals and market share
