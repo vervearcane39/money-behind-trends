@@ -1,0 +1,72 @@
+# Man Utd Vs Rb Leipzig — 20261209-0113
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-08T19:43:53.652959+00:00
+- **Trend:** "man utd vs rb leipzig" via google_trends (IN)
+- **Angle:** matchday revenue and prize money share
+
+## Sources fetched
+- BBC (794 words): https://www.bbc.com/sport/football/live/cm36g8z0reg1t
+
+## Topic decisions
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Eetha — safety: UNSURE (Unclear entity, possibly person or place.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in crime/terrorism.)
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Individual person.)
+- drop — Kevin Godley — safety: UNSAFE (Individual person.)
+- drop — List of highest-grossing Indian films — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician.)
+- drop — Michael Caine — safety: UNSAFE (Individual person.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person.)
+- drop — Missionary position — safety: UNSAFE (Adult content.)
+- drop — Jontay Porter — safety: UNSAFE (Individual person.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person.)
+- drop — Leigh Francis — safety: UNSAFE (Individual person.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual person.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if film, book, or other product.)
+- drop — barcelona - manchester city — tried: only 0 usable news source(s)
+- drop — dylan rourke — safety: UNSAFE (Topic is a person on their own.)
+- drop — nvidia portfolio spacex largest holding — tried: only 0 usable news source(s)
+- drop — us fed rate — angle score 5 < 6
+- drop — Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China — safety: UNSAFE (Involves crime and ongoing legal charges.)
+- drop — 'Knock louder!' - Parcel delivery firms may face stricter rules — angle score 3 < 6
+- drop — Call to speed up botched insulation repairs over fears it could take 10 years — safety: UNSURE (Ambiguous context; could imply safety hazards or construction.)
+- drop — World on borrowed time with AI safety, Microsoft warns — angle score 2 < 6
+- drop — RBI eases NRI rules for investing in debt instruments — angle score 3 < 6
+- drop — Dividend from CPSEs below 50% of Budget estimates in current FY27 till date — angle score 4 < 6
+- drop — Household inflation expectations for next three months rise to 10%, RBI survey shows — angle score 2 < 6
+- drop — Most Indian kharif crops’ prices rule above MSPs at mandis in November due to lower output — angle score 4 < 6
+- drop — Demat account additions fall 23.6% in November despite market rally — angle score 3 < 6
+- drop — Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Lululemon to Phase Out Footwear in New CEO’s First Major Shift — angle score 5 < 6
+- drop — What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — ₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility — angle score 5 < 6
+- drop — Delhi excise policy: Hotels, clubs, restaurants likely to operate till 3 am on 12 days every month — angle score 3 < 6
+- drop — Delegates don’t just arrive; they are flown in: Why airlines now shape the success of global events. — angle score 4 < 6
+- drop — Consumer durable loan: How it works, who can apply and what you can buy? — angle score 4 < 6
+- drop — Brazilian football icon Neymar Jr. visits Anant Ambani's Vantara, joins hands to boost animal rescue efforts — safety: UNSAFE (Topic involves specific private individuals.)
+- drop — ORN.com introduces EMI options for European holidays — angle score 3 < 6
+- drop — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video — safety: UNSAFE (Topic involves a specific private individual.)
+- KEEP — man utd vs rb leipzig — PICKED: score 8, matchday revenue and prize money share
+- KEEP — spider — runner-up: score 8, box office projections for animated sequel
+- KEEP — city vs barca — runner-up: score 8, Champions League broadcast revenue split
+- KEEP — barca vs city — runner-up: score 8, European competition prize pool share
+- KEEP — ucl — runner-up: score 7, broadcast rights value for Champions League
+- KEEP — bayern vs slavia praha — runner-up: score 7, European competition earnings distribution
+- KEEP — aston villa vs psg — runner-up: score 7, Champions League gate receipts
+- KEEP — roma vs sporting — runner-up: score 7, TV rights split for group stage
+- KEEP — aek vs galatasaray — runner-up: score 7, match revenue and sponsorship exposure
+- KEEP — napoli vs club brugge — runner-up: score 7, UEFA prize money allocation
+- KEEP — Eternal, DMart to Meesho: India’s top 10 self-made companies and their valuations in 2026 — runner-up: score 7, top self-made company valuations
+- KEEP — west ham vs middlesbrough — runner-up: score 6, Championship TV deal earnings
+- KEEP — aek - galatasaray — runner-up: score 6, ticket sales for Turkish derby
+- KEEP — uefa — runner-up: score 6, financial impact of historic referee appointment
+- KEEP — Ramayana (2026 film) — runner-up: score 7, budget vs projected box office
+- KEEP — Scene (2026 film) — runner-up: score 6, estimated budget and pre‑sales
