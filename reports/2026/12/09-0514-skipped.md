@@ -1,0 +1,67 @@
+# Skipped slot — 20261209-0514
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-08T23:44:47.013297+00:00
+
+## Topic decisions
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Eetha — safety: UNSURE (Unclear entity, possibly person or place.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in crime/terrorism.)
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Individual person.)
+- drop — Kevin Godley — safety: UNSAFE (Individual person.)
+- drop — List of highest-grossing Indian films — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician.)
+- drop — Michael Caine — safety: UNSAFE (Individual person.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person.)
+- drop — Missionary position — safety: UNSAFE (Adult content.)
+- drop — Jontay Porter — safety: UNSAFE (Individual person.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person.)
+- drop — Scene (2026 film) — angle score 4 < 6
+- drop — Leigh Francis — safety: UNSAFE (Individual person.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual person.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a private individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title, unclear if product or person.)
+- drop — rangers vs hurricanes — tried: only 0 usable news source(s)
+- drop — flyers vs jets — tried: only 0 usable news source(s)
+- drop — aek athens f.c. vs galatasaray standings — angle score 5 < 6
+- drop — wemby stats — safety: UNSAFE (Topic is a specific athlete.)
+- drop — haití — safety: UNSAFE (Headlines mention gang violence and attacks.)
+- drop — gta6 pc — angle score 5 < 6
+- drop — como 1907 — angle score 4 < 6
+- drop — mercy miller — safety: UNSAFE (Topic is a specific athlete.)
+- drop — rock and roll hall of fame 2026 — angle score 5 < 6
+- drop — jimmie johnson new mooresville facility — safety: UNSAFE (Topic is a specific individual.)
+- drop — and — safety: UNSAFE (Headlines focus on a specific player.)
+- drop — withdraw — safety: UNSAFE (Headlines involve politics and military.)
+- drop — nicolò tresoldi — safety: UNSAFE (Topic is a specific athlete.)
+- drop — Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China — safety: UNSAFE (Involves crime, court case, and private individual.)
+- drop — 'Knock louder!' - Parcel delivery firms may face stricter rules — angle score 5 < 6
+- drop — Call to speed up botched insulation repairs over fears it could take 10 years — angle score 4 < 6
+- drop — World on borrowed time with AI safety, Microsoft warns — angle score 3 < 6
+- drop — Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest? — tried: no clean topic name for a news headline
+- drop — RBI eases NRI rules for investing in debt instruments — angle score 5 < 6
+- drop — Dividend from CPSEs below 50% of Budget estimates in current FY27 till date — angle score 3 < 6
+- drop — Household inflation expectations for next three months rise to 10%, RBI survey shows — angle score 2 < 6
+- drop — Most Indian kharif crops’ prices rule above MSPs at mandis in November due to lower output — angle score 4 < 6
+- drop — Richemont is reviewing its involvement in De Beers acquisition, source says — safety: UNSURE (classifier gave no answer)
+- drop — Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Lululemon to Phase Out Footwear in New CEO’s First Major Shift — angle score 5 < 6
+- drop — What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing — angle score 1 < 6
+- drop — Delhi excise policy: Hotels, clubs, restaurants likely to operate till 3 am on 12 days every month — angle score 2 < 6
+- drop — Delegates don’t just arrive; they are flown in: Why airlines now shape the success of global events. — angle score 3 < 6
+- drop — Consumer durable loan: How it works, who can apply and what you can buy? — angle score 2 < 6
+- drop — Brazilian football icon Neymar Jr. visits Anant Ambani's Vantara, joins hands to boost animal rescue efforts — safety: UNSAFE (Topic is a specific private individual.)
+- drop — ORN.com introduces EMI options for European holidays — angle score 3 < 6
+- KEEP — golden knights vs canadiens — PICKED: score 7, TV ratings and ticket sales
+- KEEP — toluca vs palmeiras — runner-up: score 6, continental tournament revenue
+- KEEP — delta air lines route cancellations — runner-up: score 6, cost of cancellations and delays
+- KEEP — roma — runner-up: score 6, Champions League prize distribution
+- KEEP — west ham vs middlesbrough — runner-up: score 6, attendance and TV earnings
+- KEEP — ₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility — runner-up: score 6, high AI researcher compensation
+- KEEP — Ramayana (2026 film) — runner-up: score 6, budget vs expected box office
