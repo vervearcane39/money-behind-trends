@@ -1,0 +1,90 @@
+# Coal India — 20261210-0413
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-09T22:43:25.304869+00:00
+- **Trend:** "Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan" via feed
+- **Angle:** 8,000 crore solar project contract
+
+## Every candidate fact and its checks
+- **The IPO issue size was ₹15,500 crore (equivalent to ₹380 billion or US$4.1 billion in 2026).**
+  - source: https://en.wikipedia.org/w/index.php?title=Coal%20India&oldid=1389009305
+  - FAIL `g_on_topic` — fact does not name the topic 'Coal India'
+- **CIL’s market value was ₹2.16 lakh crore (equivalent to ₹5.3 trillion or US$56 billion in 2026).**
+  - source: https://en.wikipedia.org/w/index.php?title=Coal%20India&oldid=1389009305
+  - FAIL `g_on_topic` — fact does not name the topic 'Coal India'
+- **The 2015 OFS sale fetched ₹22,557.63 crore (equivalent to ₹370 billion or US$3.97 billion in 2026).**
+  - source: https://en.wikipedia.org/w/index.php?title=Coal%20India&oldid=1389009305
+  - FAIL `g_on_topic` — fact does not name the topic 'Coal India'
+
+## Sources fetched
+- Wikipedia (2264 words): https://en.wikipedia.org/w/index.php?title=Coal%20India&oldid=1389009305
+- The Economic Times (177 words): https://economictimes.indiatimes.com/industry/renewables/coal-india-bags-rs-8000-cr-order-for-975-mw-solar-project-with-battery-storage-in-rajasthan/articleshow/136600490.cms
+- Moneycontrol (archived) (575 words): https://web.archive.org/web/20151005204325/http://www.moneycontrol.com/company-facts/coalindia/shareholding-pattern/CI11#CI11
+- BusinessLine (archived) (270 words): https://web.archive.org/web/20131019191708/http://www.thehindubusinessline.com/markets/stock-markets/eight-bluechip-cos-add-rs-44239-cr-in-market-cap/article4566888.ece
+- The Guardian (archived) (1195 words): https://web.archive.org/web/20191014165827/https://www.theguardian.com/environment/2019/oct/09/revealed-20-firms-third-carbon-emissions
+- Moneycontrol (archived) (516 words): https://web.archive.org/web/20131019163353/http://www.moneycontrol.com/news/ipo-issues-open/coal-india-fixes-ipo-price-at-rs-245-per-share-_493865.html
+- The Hindu (archived) (348 words): https://web.archive.org/web/20131019130543/http://www.thehindu.com/business/companies/coal-india-makes-spectacular-debut/article868589.ece
+- The Economic Times (archived) (396 words): https://web.archive.org/web/20161116174106/http://economictimes.indiatimes.com/markets/stocks/news/cil-mega-share-sale-sails-through-government-to-get-rs-22600-crore/articleshow/46066139.cms
+
+## Topic decisions
+- drop — Primitive accumulation — safety: UNSAFE (Political theory involving class struggle and economics.)
+- drop — Frank Miller — safety: UNSAFE (Individual person (comics writer/director).)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death, crime, and violence.)
+- drop — Alexandria Ocasio-Cortez — safety: UNSAFE (Politician and political figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Explicitly involves deaths.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Eetha — safety: UNSURE (Ambiguous title; could be person or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person (executive).)
+- drop — Presley Gerber — safety: UNSAFE (Individual person (model/influencer).)
+- drop — Ulrich Siegmund — safety: UNSAFE (Individual person (artist).)
+- drop — Michael Caine — safety: UNSAFE (Individual person (actor).)
+- drop — Ansel Adams — safety: UNSAFE (Individual person (photographer).)
+- drop — Jun Maeda — safety: UNSAFE (Individual person (artist).)
+- drop — Ruby Franke — safety: UNSAFE (Individual person (influencer).)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person (executive).)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title; could be film or person.)
+- drop — Hilda Dajč — safety: UNSAFE (Individual person (artist).)
+- drop — Emma Corrin — safety: UNSAFE (Individual person (actor).)
+- drop — Saxony-Anhalt — safety: UNSAFE (German state with political and election relevance.)
+- drop — Nidal Hasan — safety: UNSAFE (Individual involved in terrorism and court cases.)
+- drop — nasdaq composite — angle score 3 < 6
+- drop — american bar association — safety: UNSAFE (Involves legal accreditation and court-related controversies.)
+- drop — usf — safety: UNSAFE (University administration and personnel changes.)
+- drop — nico paz — safety: UNSAFE (Individual athlete.)
+- drop — borussia dortmund vs inter milan standings — angle score 4 < 6
+- drop — pepê — safety: UNSAFE (Individual athlete.)
+- drop — venezuela — safety: UNSAFE (Country involved in geopolitical disputes.)
+- drop — boomer esiason — safety: UNSAFE (Individual person.)
+- drop — damian hurley — safety: UNSAFE (Individual person.)
+- drop — peru vs panama — angle score 3 < 6
+- drop — samu aghehowa — safety: UNSAFE (Individual athlete.)
+- drop — sheriff country spinoff news — angle score 4 < 6
+- drop — 9th circuit venezuelan tps ruling — safety: UNSAFE (Court case and political/legal issue.)
+- drop — ricardo pepi — safety: UNSAFE (Individual athlete.)
+- drop — jobe bellingham — safety: UNSAFE (Individual athlete.)
+- drop — mikel merino — safety: UNSAFE (Individual athlete.)
+- drop — champions league table — angle score 5 < 6
+- drop — vinícius júnior — safety: UNSAFE (Topic is a specific individual athlete.)
+- drop — lask vs fenerbahçe — angle score 3 < 6
+- drop — Federal Reserve hikes US interest rate and signals further rises likely in 2027 — angle score 2 < 6
+- drop — Businesses told to patch systems over vulnerability in Microsoft software — angle score 2 < 6
+- drop — Megaspeed denies links to man accused of diverting Nvidia chips to China — safety: UNSAFE (Involves crime accusations and private individual.)
+- drop — Reliance Consumer Products, 13 others sign MoU with Bihar to invest over ₹6,600 crore — tried: no clean topic name for a news headline
+- drop — NCLAT sets aside NCLT order rejecting GAIL's ₹390.6-cr claim against Videocon — safety: UNSAFE (Involves ongoing court case.)
+- drop — Power utilities across 12 States gear up for public issue — angle score 5 < 6
+- drop — Should you subscribe to InCred Holdings’ IPO? — angle score 3 < 6
+- drop — Cement prices come under pressure as demand slows — angle score 3 < 6
+- drop — Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back — angle score 2 < 6
+- drop — US to Loan Hawaiian Electric $3 Billion for Grid Upgrades — tried: no clean topic name for a news headline
+- drop — Layoffs bite again! Why is Spotify cutting 5% workforce? Inside streaming giant’s push to reshape operations for AI era — angle score 4 < 6
+- drop — Sachin Tendulkar to increase investment in JetSynthesys to $5 million, takes on corporate brand ambassador role — safety: UNSAFE (Topic centers on a specific individual.)
+- drop — Zero returns after  ₹28.65 crore investment: NRI investors demand cancellation of Jatayu Earth’s Center deal — safety: UNSAFE (Involves legal dispute and private investors.)
+- drop — Optical fibre makers seek five-year extension of import-duty exemptions — angle score 3 < 6
+- drop — Beyond battery and cameras, why mobile gaming is the smartphone industry’s next battleground — angle score 5 < 6
+- drop — Where to eat Italian this week: The 11th edition of the ‘Week of Italian Cuisine in the World’ — angle score 2 < 6
+- KEEP — Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan — PICKED: score 8, 8,000 crore solar project contract
+- KEEP — dune 3 — runner-up: score 7, Production budget versus franchise earnings
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, All‑time Indian box‑office figures
+- KEEP — Avengers: Doomsday — runner-up: score 8, Production cost vs expected global revenue
+- KEEP — Godzilla x Kong: Supernova — runner-up: score 8, Budget, marketing spend and worldwide takings
