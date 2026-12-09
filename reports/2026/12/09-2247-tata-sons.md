@@ -1,0 +1,113 @@
+# Tata Sons — 20261209-2247
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-09T17:17:32.274477+00:00
+- **Trend:** "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report" via feed
+- **Angle:** anticipated multi‑billion dollar listing
+
+## Every candidate fact and its checks
+- **In November 2025, Tata Capital secured USD 15.85 million from the Green Climate Fund (GCF) under the “BEACON INDIA” programme.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **The initiative in November 2025 includes an additional USD 3 million grant and Tata Capital’s own contribution of about USD 47.6 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - FAIL `b_claim_in_quote` — numbers not in quote: ['2025']
+- **As of 30 June 2025, Tata Sons owns stakes in 15 listed companies.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **As of September 2025, the Tata Sons board consists of six members.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **On 16 November 2026, the regulator wrote to Tata Sons telling it to comply with the mandatory listing requirement.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+  - FAIL `b_claim_in_quote` — names not in quote: ['sons', 'tata']
+
+## Sources fetched
+- Wikipedia (779 words): https://en.wikipedia.org/w/index.php?title=Tata%20Sons&oldid=1388845866
+- Mint (804 words): https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html
+- The Times of India (422 words): https://timesofindia.indiatimes.com/business/india-business/tata-sons-to-tell-rbi-of-six-month-listing-timeline-subject-to-shareholder-approval-report/articleshow/136596868.cms
+- The Times of India (513 words): https://timesofindia.indiatimes.com/business/india-business/tata-sons-looks-to-shed-its-public-ltd-tag-for-pvt-ltd/articleshow/60705040.cms
+- The Economic Times (657 words): https://economictimes.indiatimes.com/markets/stocks/news/shareholders-approve-tata-sons-move-to-become-private-entity/articleshow/60780879.cms
+- The Times of India (archived) (535 words): https://web.archive.org/web/20180828172725/https://timesofindia.indiatimes.com/business/india-business/tata-sons-looks-to-shed-its-public-ltd-tag-for-pvt-ltd/articleshow/60705040.cms
+- The Economic Times (archived) (706 words): https://web.archive.org/web/20180709185122/https://economictimes.indiatimes.com/markets/stocks/news/shareholders-approve-tata-sons-move-to-become-private-entity/articleshow/60780879.cms
+- The Economic Times (archived) (687 words): https://web.archive.org/web/20200316141936/https://economictimes.indiatimes.com/news/company/corporate-trends/tata-vs-mistry-supreme-court-stays-nclat-order-favouring-cyrus-mistry/articleshow/73184138.cms
+
+## Topic decisions
+- drop — Primitive accumulation — safety: UNSAFE (Political and economic theory involving class conflict.)
+- drop — Frank Miller — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death, crime, and a private individual.)
+- drop — Alexandria Ocasio-Cortez — safety: UNSAFE (Politician and political figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic is explicitly about deaths.)
+- drop — Eetha — safety: UNSURE (Ambiguous title; could be a person or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Presley Gerber — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ulrich Siegmund — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jun Maeda — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ruby Franke — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title; could be a film or person.)
+- drop — Hilda Dajč — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Saxony-Anhalt — angle score 2 < 6
+- drop — Nidal Hasan — safety: UNSAFE (Individual involved in terrorism and ongoing legal/court issues.)
+- drop — real betis - como — angle score 3 < 6
+- drop — betis vs como — angle score 3 < 6
+- drop — ctet admit card 2026 release date — angle score 1 < 6
+- drop — david montgomery — safety: UNSAFE (Individual athlete, rule prohibits persons on their own.)
+- drop — princess diana revenge dress — safety: UNSAFE (Involves a deceased private individual (royalty).)
+- drop — toluca fc — angle score 4 < 6
+- drop — mitch mcconnell — safety: UNSAFE (Politician, explicitly prohibited category.)
+- drop — d4vd — safety: UNSAFE (Individual involved in wrongful death lawsuit and court case.)
+- drop — who won ticket to finale in bigg boss 20 — angle score 2 < 6
+- drop — amitabh bachchan — safety: UNSAFE (Individual actor, rule prohibits persons on their own.)
+- drop — jayce brown — safety: UNSAFE (Individual athlete, rule prohibits persons on their own.)
+- drop — wage — angle score 5 < 6
+- drop — om ott release date — angle score 3 < 6
+- drop — palmeiras vs toluca — angle score 4 < 6
+- drop — al rayyan vs al-taawoun — angle score 4 < 6
+- drop — fed decision — angle score 5 < 6
+- drop — Anthropic tries to block Claude AI from being used to crack security systems — angle score 2 < 6
+- drop — Why the Man City scandal's been met by a wall of silence in Abu Dhabi — safety: UNSAFE (Involves ongoing legal scandal and political entity.)
+- drop — Are you one of the millions who will get a £10 Christmas bonus? — safety: UNSAFE (Involves government policy and public welfare.)
+- drop — Reliance Consumer Products, 13 others sign MoU with Bihar to invest over ₹6,600 crore — tried: no clean topic name for a news headline
+- drop — NCLAT sets aside NCLT order rejecting GAIL's ₹390.6-cr claim against Videocon — safety: UNSAFE (Involves ongoing court case and legal dispute.)
+- drop — Cement prices come under pressure as demand slows — angle score 4 < 6
+- drop — Who is Neha Bansal? Lenskart co-founder beats Nykaa’s Falguni Nayar as company hits  ₹1.18L cr valuation — safety: UNSAFE (Focuses on private individuals and personal wealth.)
+- drop — Why Accenture’s ex-Americas CEO John Walsh is losing $13 million in stock awards after being fired — safety: UNSAFE (Focuses on a specific private individual's employment.)
+- drop — Where to eat Italian this week: The 11th edition of the ‘Week of Italian Cuisine in the World’ — angle score 2 < 6
+- drop — Strides Pharma receives USFDA EIR for Chennai formulations facility — angle score 3 < 6
+- drop — Inside NTU Singapore: An executive learning experience beyond the classroom — angle score 2 < 6
+- drop — CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11 — no business angle returned
+- KEEP — Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report — PICKED: score 9, anticipated multi‑billion dollar listing
+- KEEP — Power utilities across 12 States gear up for public issue — runner-up: score 8, upcoming IPO size and subscriber base
+- KEEP — Govt to sell up to 7% stake in SAIL through offer for sale at  ₹148 per share — runner-up: score 8, valuation of state steel firm stake sale
+- KEEP — India's aviation growth to drive Airbus deliveries, 1,700 aircraft in pipeline: Jurgen Westermeier — runner-up: score 8, huge aircraft order backlog value
+- KEEP — hfcl board approves scheme demerger — runner-up: score 7, valuation of EPC subsidiary split
+- KEEP — Should you subscribe to InCred Holdings’ IPO? — runner-up: score 7, potential valuation and raise amount
+- KEEP — Volkswagen to spend €3.5 billion on 7,500 job cuts, plans to eliminate 100,000 positions by 2030 — runner-up: score 7, cost‑saving restructuring budget
+- KEEP — texans depth chart — runner-up: score 6, player salaries and cap space
+- KEEP — Beyond battery and cameras, why mobile gaming is the smartphone industry’s next battleground — runner-up: score 6, billions in smartphone gaming revenue
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, record box‑office totals by film
+- KEEP — Avengers: Doomsday — runner-up: score 8, production cost and global revenue
+- KEEP — Godzilla x Kong: Supernova — runner-up: score 7, production budget and worldwide takings
+- KEEP — Ramayana (2026 film) — runner-up: score 6, budget vs projected box office
