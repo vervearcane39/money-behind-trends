@@ -1,0 +1,95 @@
+# New York Times — 20261209-0656
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-09T01:26:58.129149+00:00
+- **Trend:** "New York Times to acquire film review platform Letterboxd" via feed
+- **Angle:** Media giant buys film platform
+
+## Every candidate fact and its checks
+- **As of June 2026, The New York Times had 13.35 million total subscribers: 550,000 print and 12.8 million digital.**
+  - source: https://en.wikipedia.org/w/index.php?title=The%20New%20York%20Times&oldid=1390316412
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=The%20New%20York%20Times&oldid=1390316412
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **According to a 2025 Pew Research Center study, The New York Times had 56% of its audience holding at least a bachelor's degree.**
+  - source: https://en.wikipedia.org/w/index.php?title=The%20New%20York%20Times&oldid=1390316412
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=The%20New%20York%20Times&oldid=1390316412
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (11282 words): https://en.wikipedia.org/w/index.php?title=The%20New%20York%20Times&oldid=1390316412
+- CNBC (328 words): https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html
+- Variety (565 words): https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/
+- The Guardian (693 words): https://www.theguardian.com/us-news/2023/feb/17/new-york-times-contributors-open-letter-protest-anti-trans-coverage
+- The Verge (9527 words): https://www.theverge.com/23651323/new-york-times-ceo-meredith-kopit-levien-wordle-the-athletic-sports-cooking
+- NPR (988 words): https://www.npr.org/2022/10/28/1131500833/me-too-harvey-weinstein-anniversary
+
+## Topic decisions
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Eetha — safety: UNSURE (Unclear entity, possibly person or place.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Nidal Hasan — safety: UNSAFE (Person involved in crime/terrorism.)
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Individual person.)
+- drop — Kevin Godley — safety: UNSAFE (Individual person.)
+- drop — List of highest-grossing Indian films — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician.)
+- drop — Michael Caine — safety: UNSAFE (Individual person.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Marlyne Barrett — safety: UNSAFE (Individual person.)
+- drop — Missionary position — safety: UNSAFE (Adult content.)
+- drop — Jontay Porter — safety: UNSAFE (Individual person.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person.)
+- drop — Scene (2026 film) — angle score 3 < 6
+- drop — Leigh Francis — safety: UNSAFE (Individual person.)
+- drop — Mason Rudolph (American football) — safety: UNSAFE (Individual person.)
+- drop — Amanda Seyfried — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a person on their own.)
+- drop — You Can See Everything — safety: UNSURE (Unclear if film, book, or surveillance concept.)
+- drop — navy — safety: UNSAFE (Headlines involve suicides and military personnel.)
+- drop — penn state basketball — angle score 4 < 6
+- drop — atley calvert — safety: UNSAFE (Topic is a person on their own.)
+- drop — julia roberts — safety: UNSAFE (Topic is a person on their own.)
+- drop — derrick white — safety: UNSAFE (Topic is a person on their own.)
+- drop — badger basketball — angle score 4 < 6
+- drop — neemias queta — safety: UNSAFE (Topic is a person on their own.)
+- drop — rihanna daughter rocki walking video — safety: UNSAFE (Involves a minor and private individual.)
+- drop — hallie eisenberg — safety: UNSAFE (Topic is a person on their own.)
+- drop — Millions of people will get a £10 Christmas bonus - who gets it and when? — safety: UNSAFE (Likely involves government policy or politicians.)
+- drop — Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China — safety: UNSAFE (Involves crime, court case, and private individual.)
+- drop — 'Knock louder!' - Parcel delivery firms may face stricter rules — angle score 5 < 6
+- drop — Call to speed up botched insulation repairs over fears it could take 10 years — angle score 4 < 6
+- drop — World on borrowed time with AI safety, Microsoft warns — angle score 5 < 6
+- drop — Sensex today | Stock Market Live Updates: Stock to buy today: Bharat Electronics (₹409) — safety: UNSURE (classifier gave no answer)
+- drop — Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest? — tried: only 0 usable news source(s)
+- drop — RBI eases NRI rules for investing in debt instruments — angle score 5 < 6
+- drop — Household inflation expectations for next three months rise to 10%, RBI survey shows — angle score 5 < 6
+- drop — Richemont is reviewing its involvement in De Beers acquisition, source says — safety: UNSURE (classifier gave no answer)
+- drop — Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report — safety: UNSAFE (Topic is a specific individual.)
+- drop — What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing — angle score 4 < 6
+- drop — Delhi excise policy: Hotels, clubs, restaurants likely to operate till 3 am on 12 days every month — angle score 5 < 6
+- drop — Consumer durable loan: How it works, who can apply and what you can buy? — angle score 2 < 6
+- drop — Brazilian football icon Neymar Jr. visits Anant Ambani's Vantara, joins hands to boost animal rescue efforts — safety: UNSAFE (Involves specific private individuals.)
+- drop — ORN.com introduces EMI options for European holidays — angle score 3 < 6
+- drop — GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave — safety: UNSAFE (Topic is a specific individual.)
+- drop — Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video — safety: UNSAFE (Involves a specific influencer.)
+- drop — Christmas retail jobs in UK ‘could be at risk from employment reforms’ — angle score 3 < 6
+- drop — Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed — safety: UNSAFE (Involves crime and specific individual.)
+- KEEP — New York Times to acquire film review platform Letterboxd — PICKED: score 8, Media giant buys film platform
+- KEEP — nissan stadium — runner-up: score 7, construction budget and financing
+- KEEP — JSW seeks up to $300 million for electric fleet business — runner-up: score 7, 300M capital raise for e‑fleet
+- KEEP — Lululemon says it will exit footwear category, reports declining sales — runner-up: score 7, Footwear exit after sales slump
+- KEEP — hawks vs celtics — runner-up: score 6, game revenue and TV ratings
+- KEEP — Dividend from CPSEs below 50% of Budget estimates in current FY27 till date — runner-up: score 6, budget shortfall in CPSE dividends
+- KEEP — Lululemon to Phase Out Footwear in New CEO’s First Major Shift — runner-up: score 6, footwear exit and sales impact
+- KEEP — Delegates don’t just arrive; they are flown in: Why airlines now shape the success of global events. — runner-up: score 6, airline charter revenue for global events
