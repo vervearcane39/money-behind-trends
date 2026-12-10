@@ -1,0 +1,67 @@
+# Skipped slot — 20261210-0903
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-10T03:33:05.556051+00:00
+
+## Topic decisions
+- drop — Primitive accumulation — safety: UNSAFE (Political and economic theory involving class conflict.)
+- drop — Frank Miller — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death, crime, and a private individual.)
+- drop — Alexandria Ocasio-Cortez — safety: UNSAFE (Politician and political figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic is explicitly about deaths.)
+- drop — Eetha — safety: UNSURE (Ambiguous title; could be a person or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Presley Gerber — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ulrich Siegmund — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Michael Caine — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jun Maeda — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ruby Franke — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Individual person, not a company or product.)
+- drop — You Can See Everything — safety: UNSURE (Ambiguous title; could be a film or person.)
+- drop — Hilda Dajč — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Emma Corrin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Saxony-Anhalt — angle score 1 < 6
+- drop — Nidal Hasan — safety: UNSAFE (Individual involved in terrorism and court cases.)
+- drop — posiciones de independiente santa fe contra deportivo independiente medellín — angle score 3 < 6
+- drop — filibuster — safety: UNSAFE (Political procedure involving politicians and parties.)
+- drop — john candy — safety: UNSAFE (Person on their own, deceased actor.)
+- drop — collin chandler — safety: UNSAFE (Person on their own, athlete.)
+- drop — california baptist basketball — angle score 4 < 6
+- drop — amazing race 2026 — angle score 5 < 6
+- drop — measles symptoms — safety: UNSAFE (Health and medical claims, death tolls.)
+- drop — nevada basketball — angle score 4 < 6
+- drop — ivar stenberg — safety: UNSAFE (Person on their own, athlete.)
+- drop — nepal vs uae — angle score 2 < 6
+- drop — maharashtra — safety: UNSAFE (Headlines involve politicians and political parties.)
+- drop — sachin tendulkar — safety: UNSAFE (Person on their own, athlete/influencer.)
+- drop — epic game — tried: only 0 usable news source(s)
+- drop — Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal — safety: UNSAFE (Involves crime, espionage, and legal fines.)
+- drop — Federal Reserve hikes US interest rate and signals further rises likely in 2027 — angle score 2 < 6
+- drop — Businesses told to patch systems over vulnerability in Microsoft software — angle score 1 < 6
+- drop — Megaspeed denies links to man accused of diverting Nvidia chips to China — safety: UNSAFE (Involves crime, smuggling, and legal accusations.)
+- drop — Sensex today | Stock Market Live Updates: Gift Nifty at 25,955 signals negative opening for Indian markets — angle score 2 < 6
+- drop — Lalbaba Engineering IPO opens today: Here are the key details — tried: no clean topic name for a news headline
+- drop — Fibe IPO opens today: Here’s all you need to know — safety: UNSURE (classifier gave no answer)
+- drop — Gift Nifty at 25,955 signals negative opening for Indian markets — angle score 2 < 6
+- drop — Stocks to watch, Dec 10: HFCL, Coal India, SAIL, Zydus, Mphasis, Aditya Infotech, Dynamatic Tech, NTPC Green, JSW Infa — angle score 3 < 6
+- drop — Nvidia's delayed 10-Q flags multiple lawsuits and US investigations: What are the allegations against the chipmaker? — safety: UNSAFE (Involves ongoing court cases and legal investigations.)
+- drop — Nvidia pays Colette Kress  ₹187 crore for 11 days of service as Interim CEO; check how much Jensen Huang takes home — safety: UNSAFE (Focuses on specific private individuals' compensation.)
+- drop — Wipro turns to outside talent as growth remains elusive — angle score 2 < 6
+- drop — Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services — tried: only 0 usable news source(s)
+- drop — Beyond likes and views, e-commerce firms want creators to deliver sales — angle score 4 < 6
+- drop — Optical fibre makers seek five-year extension of import-duty exemptions — angle score 3 < 6
+- drop — Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan — no verifiable fact in the last 24 h; resting
+- drop — Beyond battery and cameras, why mobile gaming is the smartphone industry’s next battleground — angle score 4 < 6
+- drop — Where to eat Italian this week: The 11th edition of the ‘Week of Italian Cuisine in the World’ — angle score 2 < 6
+- drop — House passes bill to ban Chinese vehicles in the U.S. through at least 2042 — safety: UNSAFE (Involves legislation and political party actions.)
+- drop — Federal hemp ban puts THC drinks, brewers and farmers in limbo — safety: UNSAFE (Involves federal legislation and political regulation.)
+- drop — PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround — angle score 3 < 6
+- drop — CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11 — angle score 4 < 6
+- drop — Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies — angle score 3 < 6
+- KEEP — India's aviation growth to drive Airbus deliveries, 1,700 aircraft in pipeline: Jurgen Westermeier — PICKED: score 6, 1,700 Airbus aircraft pipeline
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, record-breaking box office totals
+- KEEP — Avengers: Doomsday — runner-up: score 8, production cost and global revenue
+- KEEP — Ramayana (2026 film) — runner-up: score 7, budget vs expected box office
+- KEEP — Godzilla x Kong: Supernova — runner-up: score 7, budget and franchise earnings
