@@ -1,0 +1,86 @@
+# Reliance — 20261211-1317
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-11T07:47:05.060693+00:00
+- **Trend:** "Reliance, Centre end KG-D6 gas dispute with  ₹16,371 crore settlement" via feed
+- **Angle:** KG-D6 gas settlement amount
+
+## Every candidate fact and its checks
+- **Reliance will pay the Centre ₹16,371 crore in two equal instalments in December 2026 and April 2027.**
+  - source: https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html
+  - PASS `a_quote_verbatim` — https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html
+  - FAIL `b_claim_in_quote` — names not in quote: ['reliance']
+- **The government issued a fresh demand of $2.81 billion in March 2025.**
+  - source: https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html
+  - FAIL `g_on_topic` — fact does not name the topic 'Reliance'
+- **On February 14, 2025, the arbitral panel awarded USD 8.3 million in compensation to the three partners.**
+  - source: https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html
+  - FAIL `g_on_topic` — fact does not name the topic 'Reliance'
+
+## Sources fetched
+- Mint (1036 words): https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html
+- Mint (400 words): https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html
+- The Economic Times (570 words): https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-close-to-signing-venezuelan-crude-oil-deal/articleshow/136646791.cms
+
+## Topic decisions
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician and public figure.)
+- drop — Don McLean — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Benjamin Netanyahu — safety: UNSAFE (Politician and head of state.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Jake Dickert — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Ruth Langsford — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Eetha — safety: UNSURE (Unclear if person or entity.)
+- drop — Nicky Hilton — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Time Person of the Year — safety: UNSAFE (Focuses on individuals, often political.)
+- drop — Louis Slotin — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Dario Amodei — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — The Game Awards 2026 — angle score 5 < 6
+- drop — Frank Miller — safety: UNSAFE (Topic is a person on their own.)
+- drop — Anthony Joshua — safety: UNSAFE (Topic is a person on their own.)
+- drop — James Rothschild — safety: UNSAFE (Topic is a person on their own.)
+- drop — cm kamal yojana up — safety: UNSAFE (Involves politicians and political parties.)
+- drop — stock market — angle score 3 < 6
+- drop — kospi — angle score 3 < 6
+- drop — michael douglas — safety: UNSAFE (Topic is a person on their own.)
+- drop — colin farrell — safety: UNSAFE (Topic is a person on their own.)
+- drop — volkswagen — angle score 5 < 6
+- drop — pi industries — angle score 4 < 6
+- drop — venu srinivasan — safety: UNSAFE (Involves ongoing court cases and private individuals.)
+- drop — amar preet singh — safety: UNSAFE (Topic is a person on their own.)
+- drop — cruise — safety: UNSAFE (Headlines involve missing person and police search.)
+- drop — jarrett allen — safety: UNSAFE (Topic is a person on their own.)
+- drop — thunderbolts — angle score 5 < 6
+- drop — rui hachimura — safety: UNSAFE (Topic is a person on their own.)
+- drop — reed sheppard — safety: UNSAFE (Topic is a person on their own.)
+- drop — baba miller — safety: UNSAFE (Topic is a person on their own.)
+- drop — solo leveling season 3 release date — angle score 2 < 6
+- drop — UK economy stalls in October but overall growth robust, says ONS — angle score 5 < 6
+- drop — Drivers charged up to 12p more per litre for petrol in 'blackspots' — angle score 4 < 6
+- drop — Should you always go to work socials? — angle score 1 < 6
+- drop — What GWR renationalisation means for passengers — angle score 4 < 6
+- drop — India’s frontline jobs shift beyond the big four metros: Report — angle score 5 < 6
+- drop — Sensex today | Stock Market Live: Sensex jumps 600 pts, Nifty nears 25,900 as markets shrug off IT rout — angle score 3 < 6
+- drop — Global quality standards, certifications key for MSMEs to drive defence exports: MoD official — angle score 2 < 6
+- drop — J&K’s ₹100-crore e-commerce export target puts focus on taking Kashmir’s artisans to global markets — angle score 5 < 6
+- drop — Sahara Refund Update: Govt seeks SC approval to withdraw additional  ₹5,000 crore, says report — What we know so far — safety: UNSAFE (Ongoing court case, legal dispute.)
+- drop — Who is Puneet Kala? PhysicsWallah appoints former Atlassian, Swiggy executive as CTO — safety: UNSAFE (Topic is a specific private individual.)
+- drop — TVS family feud: Venu Srinivasan, son Sudarshan reject Madras HC's mediation offer; Lakshmi seeks status quo — safety: UNSAFE (Ongoing court case, private individuals.)
+- drop — Sebi investigating SpiceJet over disclosure violations; airline says 'revival depends on' raising Rs 55 billion — safety: UNSAFE (Regulatory investigation, legal compliance issue.)
+- drop — Parul University hosts 10th convocation with Manoj Bajpayee, P. V. Sindhu and Palki Sharma as guests — safety: UNSAFE (Involves specific private individuals.)
+- drop — Michigan auto industry under pressure from China, Southern states — angle score 3 < 6
+- drop — Skydance strikes exclusive partnership with James Cameron’s Lightstorm — angle score 4 < 6
+- KEEP — Reliance, Centre end KG-D6 gas dispute with  ₹16,371 crore settlement — PICKED: score 9, KG-D6 gas settlement amount
+- KEEP — integris medtech nse — runner-up: score 8, IPO pricing and premium
+- KEEP — Carborundum Universal, Infineon to set up $141 million silicon carbide fab in India — runner-up: score 8, 141 million fab investment
+- KEEP — philippines — runner-up: score 6, tariff impact on imports
+- KEEP — Huang says Nvidia will overhaul chip sales model amid smuggling concerns — runner-up: score 6, chip sales model revenue shift
+- KEEP — Reliance, ONGC, Repsol close to signing Venezuelan oil deal — runner-up: score 6, Venezuelan oil partnership talks
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses
+- KEEP — Dune: Part Three — runner-up: score 8, budget and franchise box office
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs expected box office
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and overseas sales
