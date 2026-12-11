@@ -1,0 +1,107 @@
+# DeepSeek — 20261211-0604
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-11T00:34:38.230866+00:00
+- **Trend:** "DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains" via feed
+- **Angle:** target $250 bn IPO valuation
+
+## Every candidate fact and its checks
+- **In May 2026, DeepSeek completed a Series A round receiving US$7 billion, reaching a post-money valuation of US$52 billion.**
+  - source: https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In October 2026, DeepSeek began a separate discussion targeting a US$70 billion pre-money valuation, which was completed in October.**
+  - source: https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - FAIL `b_claim_in_quote` — names not in quote: ['deepseek']
+- **In September 2026, Bloomberg reported DeepSeek was planning to deploy a data center in Inner Mongolia hosting 160,000 Huawei Ascend 950DT chips.**
+  - source: https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - FAIL `b_claim_in_quote` — names not in quote: ['dt']
+- **A December 2025 study identified DeepSeek as the most-used open-weight model family on OpenRouter, accounting for 14.37 trillion tokens between November 2024 and November 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - FAIL `f_fresh` — fact is about 2024; only facts from 2025 or later are posted
+- **By early June 2026, DeepSeek's share on OpenRouter was approaching 20%.**
+  - source: https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (1610 words): https://en.wikipedia.org/w/index.php?title=DeepSeek&oldid=1390623687
+- Mint (969 words): https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html
+- CNBC (1232 words): https://www.cnbc.com/2025/01/27/chinas-deepseek-ai-tops-chatgpt-app-store-what-you-should-know.html
+- CNBC (archived) (1232 words): https://web.archive.org/web/20250128201052/https://www.cnbc.com/2025/01/27/chinas-deepseek-ai-tops-chatgpt-app-store-what-you-should-know.html
+
+## Topic decisions
+- drop — Alan Jackson — safety: UNSAFE (Person on their own.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Alexandria Ocasio-Cortez — safety: UNSAFE (Politician.)
+- drop — Frank Miller — safety: UNSAFE (Person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Primitive accumulation — angle score 0 < 6
+- drop — Eetha — angle score 3 < 6
+- drop — Jeff Bezos — safety: UNSAFE (Person on their own.)
+- drop — Phil Collins — safety: UNSAFE (Person on their own.)
+- drop — Jack Clayton (cricketer) — safety: UNSAFE (Person on their own.)
+- drop — Ben Cleveland — safety: UNSAFE (Person on their own.)
+- drop — Nicky Hilton — safety: UNSAFE (Person on their own.)
+- drop — TamilRockers — safety: UNSAFE (Piracy site, involves crime.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Sade (singer) — safety: UNSAFE (Person on their own.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Person on their own.)
+- drop — Harry McKirdy — safety: UNSAFE (Individual person, not a company or product.)
+- drop — trail blazers vs mavericks — angle score 4 < 6
+- drop — raptors vs bucks — angle score 4 < 6
+- drop — vikings schedule — angle score 2 < 6
+- drop — afc bournemouth vs viktoria plzeň standings — angle score 5 < 6
+- drop — real sociedad vs torreense standings — angle score 4 < 6
+- drop — how long is the game awards — angle score 5 < 6
+- drop — cavaliers - heat — angle score 4 < 6
+- drop — jordan addison — safety: UNSAFE (Individual athlete, not a company or product.)
+- drop — charlie cox — safety: UNSAFE (Individual actor, not a company or product.)
+- drop — game awards twitch — angle score 3 < 6
+- drop — tj hockenson — safety: UNSAFE (Individual athlete, not a company or product.)
+- drop — Should you always go to work socials? — angle score 1 < 6
+- drop — Iceland supermarket bought jet before boss was made UK cost-of-living champion — angle score 5 < 6
+- drop — Royal Mail six-day delivery duty may need to change, regulator says — angle score 4 < 6
+- drop — TVS family dispute: Venu Srinivasan, Sudarshan say no to mediation in assets row — safety: UNSAFE (Ongoing legal dispute involving private individuals.)
+- drop — Tariff switch, not rule change, causes customs row over Scotch import from UK, say sources — angle score 5 < 6
+- drop — AU Small Finance Bank raises ₹6k cr equity capital via QIP — safety: UNSURE (classifier gave no answer)
+- drop — Govt rolls back mandatory SIM-binding rule for WhatsApp, other messaging apps — safety: UNSAFE (Government policy and regulation.)
+- drop — Senator Blumenthal questions Hertzs use of AI — safety: UNSAFE (Involves a politician.)
+- drop — Who is Aarti Gill? Meet OZiva entrepreneur who built  ₹1,700 cr business and became a Shark on Shark Tank India — safety: UNSAFE (Topic is a private individual.)
+- drop — Parul University hosts 10th convocation with Manoj Bajpayee, P. V. Sindhu and Palki Sharma as guests — safety: UNSAFE (Involves private individuals.)
+- drop — Instagram is all about views now. What does that mean for you and how to get more views? — angle score 2 < 6
+- drop — Signature Global wins bid to buy 190-acre land parcels in Delhi for Rs 1,284 crore, eyes Rs 22k crore revenue — no verifiable fact in the last 24 h; resting
+- drop — America’s home comfort giant DREO enters India with ultra-quiet smart air purifiers on Amazon — angle score 5 < 6
+- drop — Why Gen Z is choosing screen-free gifts this holiday season — angle score 1 < 6
+- drop — House passes bill to ban Chinese vehicles in the U.S. through at least 2042 — safety: UNSAFE (Political legislation and policy.)
+- drop — Healey refuses to pledge public sector pay rises in line with inflation next year — safety: UNSAFE (Involves a politician.)
+- KEEP — DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains — PICKED: score 9, target $250 bn IPO valuation
+- KEEP — Huang says Nvidia will overhaul chip sales model amid smuggling concerns — runner-up: score 8, chip sales restructuring and revenue
+- KEEP — Milky Mist to invest ₹925 crore towards capacity expansions in Tamil Nadu and Maharashtra — runner-up: score 8, ₹925 crore expansion investment
+- KEEP — Steel Exchange India announces Rs 5,200-cr steel project in Andhra Pradesh — runner-up: score 8, Rs 5,200 cr steel plant launch
+- KEEP — Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai — runner-up: score 8, Maserati turnaround with Chinese partnerships
+- KEEP — game awards 2026 — runner-up: score 7, sponsorship and ad revenue
+- KEEP — ITGS 2026 pact: AKSI Aerospace Group to invest  ₹100 crore in Telangana’s Peddapalli; over 750 jobs expected — runner-up: score 7, ₹100 crore aerospace investment
+- KEEP — Skydance strikes exclusive partnership with James Cameron’s Lightstorm — runner-up: score 7, exclusive partnership for future productions
+- KEEP — wheel of fortune secret santa — runner-up: score 6, prize money from winning streak
+- KEEP — Drivers charged up to 12p more per litre for petrol in 'blackspots' — runner-up: score 6, regional fuel price surcharge impact
+- KEEP — Ride-Hailing App InDrive Mulls US Share Sale Amid Expansion — runner-up: score 6, potential US share sale valuation
+- KEEP — Michigan auto industry under pressure from China, Southern states — runner-up: score 6, competitive pressure on Michigan manufacturers
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, total worldwide grosses of top Indian movies
+- KEEP — Avengers: Doomsday — runner-up: score 8, production cost vs global revenue
+- KEEP — Ramayana (2026 film) — runner-up: score 7, budget vs expected box office
+- KEEP — Sonic the Hedgehog 4 (film) — runner-up: score 6, franchise earnings and sequel budget
