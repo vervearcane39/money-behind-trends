@@ -1,0 +1,72 @@
+# Nissan to invest — 20261212-0133
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-11T20:03:05.198970+00:00
+- **Trend:** "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks" via feed
+- **Angle:** $1.4 bn investment in hybrid production
+
+## Sources fetched
+- CNBC (399 words): https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html
+
+## Topic decisions
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician and public figure.)
+- drop — Don McLean — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Benjamin Netanyahu — safety: UNSAFE (Politician and head of state.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Jake Dickert — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Ruth Langsford — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Eetha — safety: UNSURE (Unclear if person or entity.)
+- drop — Nicky Hilton — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Time Person of the Year — safety: UNSAFE (Focuses on individuals, often political.)
+- drop — Louis Slotin — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Dario Amodei — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — The Game Awards 2026 — angle score 5 < 6
+- drop — Frank Miller — safety: UNSAFE (Topic is a person on their own.)
+- drop — Anthony Joshua — safety: UNSAFE (Topic is a person on their own.)
+- drop — James Rothschild — safety: UNSAFE (Topic is a person on their own.)
+- drop — elche vs sevilla — angle score 3 < 6
+- drop — elche c. f. - sevilla — angle score 3 < 6
+- drop — bolton vs wrexham — angle score 3 < 6
+- drop — hamburg vs schalke — angle score 5 < 6
+- drop — inheritance — safety: UNSAFE (Headline involves death and legal dispute.)
+- drop — how did travis kelce react to taylor swift's star-studded suite crew at the chiefs game — safety: UNSAFE (Topic involves specific private individuals.)
+- drop — udinese vs frosinone — angle score 4 < 6
+- drop — auxerre vs toulouse — angle score 4 < 6
+- drop — kentucky volleyball — no business angle returned
+- drop — roadies — safety: UNSAFE (Headlines involve communal and caste issues.)
+- drop — UK economy stalls in October but overall growth robust — angle score 2 < 6
+- drop — Drivers charged up to 12p more per litre for petrol in 'blackspots' — angle score 2 < 6
+- drop — Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales — safety: UNSAFE (Involves politicians and political controversy.)
+- drop — From Christmas parties to leaving dos: Should you always go to work socials? — angle score 1 < 6
+- drop — Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high — angle score 4 < 6
+- drop — Legal experts flag RBI’s proposed trust norms for NBFCs as regulatory overreach — angle score 3 < 6
+- drop — AAI encashes SpiceJet’s bank guarantees to recover dues — angle score 5 < 6
+- drop — RBI cancels registration of 36 NBFCs on December 11 — check full list of affected firms — angle score 4 < 6
+- drop — Sahara Refund Update: Govt seeks SC approval to withdraw additional  ₹5,000 crore, says report — What we know so far — safety: UNSAFE (Involves ongoing court case and legal proceedings.)
+- drop — HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt — safety: UNSAFE (Involves ongoing court case and legal ruling.)
+- drop — Mumbai to Ahmedabad Bullet train can detect earthquakes before they come; 28 sensors placed along the 508-km corridor will trigger shutdowns before tremors hit; check launch date — angle score 5 < 6
+- drop — Gen Z less likely to consider major OTT platforms, survey finds — angle score 5 < 6
+- drop — The new management blind spot: Knowing how to use AI without knowing how it works — angle score 2 < 6
+- drop — U.S. hemp THC restrictions take effect after shoppers rush to stock up — safety: UNSAFE (Involves controlled substances and drug regulations.)
+- drop — Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider — angle score 3 < 6
+- drop — Michigan auto industry under pressure from China, Southern states — angle score 5 < 6
+- drop — ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation — safety: UNSAFE (Involves political controversy and government action.)
+- drop — ‘Keep fighting the fight’: women still struggle for equal standing in the City — angle score 4 < 6
+- KEEP — Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks — PICKED: score 9, $1.4 bn investment in hybrid production
+- KEEP — dune 2 — runner-up: score 8, budget and franchise earnings
+- KEEP — tomorrowland — runner-up: score 7, tourism revenue and ticket sales
+- KEEP — Vail Resorts Battles a Hedge Fund and Disgruntled Skiing Fans — runner-up: score 7, hedge fund seeks control premium
+- KEEP — astra 6.3 — runner-up: score 6, development cost and pricing model
+- KEEP — friends — runner-up: score 6, syndication and streaming revenue
+- KEEP — India’s leather and leather product exports decline 2.11% in H1’27; non-leather footwear leads growth — runner-up: score 6, export drop hits revenue
+- KEEP — Vedanta Iron and Steel to merge three subsidiaries — runner-up: score 6, consolidation creates billion‑rupee entity
+- KEEP — Last-mile delivery companies gain ground as retailers diversify carriers — runner-up: score 6, delivery market share rises 15%
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
+- KEEP — Dune: Part Three — runner-up: score 8, budget and franchise revenue
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs expected box office
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and Indian box office
