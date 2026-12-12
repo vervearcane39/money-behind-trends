@@ -1,0 +1,79 @@
+# Guardians Of The Galaxy — 20261212-1135
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-12T06:05:42.571296+00:00
+- **Trend:** "guardians of the galaxy" via google_trends (US)
+- **Angle:** Franchise box office and merchandising revenue
+
+## Sources fetched
+- Wikipedia (10581 words): https://en.wikipedia.org/w/index.php?title=Guardians%20of%20the%20Galaxy%20%28film%29&oldid=1389454533
+- The Hollywood Reporter (archived) (206 words): https://web.archive.org/web/20140531011326/http://www.hollywoodreporter.com/heat-vision/josh-brolin-voicing-thanos-guardians-708276
+- Deadline (archived) (3200 words): https://web.archive.org/web/20141022132359/http://deadline.com/2014/10/international-box-office-guardians-china-winter-soldier-records-dracula-untold-gone-girl-annabelle-maze-runner-ninja-turtles-854649/
+- Deadline (archived) (4758 words): https://web.archive.org/web/20140905013754/http://deadline.com/2014/08/international-box-office-guardians-of-the-galaxy-opens-foreign-russia-korea-uk-813091/
+- Deadline (archived) (2951 words): https://web.archive.org/web/20140821231611/http://deadline.com/2014/08/international-box-office-teenage-mutant-ninja-turtles-into-the-storm-inbetweeners-guardians-galaxy-816925/
+- Variety (archived) (453 words): https://web.archive.org/web/20141209071543/http://variety.com/2014/film/news/dancing-groot-new-wave-of-guardians-of-the-galaxy-merchandise-launches-around-homevideo-release-1201369233/
+- Variety (277 words): https://variety.com/2014/film/news/stan-lee-says-he-will-cameo-in-guardians-of-the-galaxy-1201165337/
+- Variety (281 words): https://variety.com/2014/film/news/james-gunn-finished-guardians-of-the-galaxy-1201258910/
+
+## Topic decisions
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician, explicitly prohibited category.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Benjamin Netanyahu — safety: UNSAFE (Politician, explicitly prohibited category.)
+- drop — Punch (monkey) — safety: UNSAFE (Individual animal, not a business entity.)
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, explicitly prohibited.)
+- drop — Jake Dickert — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Kelsey Grammer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dylan Rourke — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Unknown entity, no context provided.)
+- drop — American Pie (song) — angle score 2 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a person on their own.)
+- drop — Zaire Wade — safety: UNSAFE (Topic is a person on their own.)
+- drop — timothee chalamet — safety: UNSAFE (Topic is a person on their own.)
+- drop — temporary protected status — safety: UNSAFE (Involves politics, immigration policy, and Supreme Court.)
+- drop — pabbar movie — angle score 1 < 6
+- drop — epfo provident fund compliance alerts — angle score 3 < 6
+- drop — motorcade — safety: UNSAFE (Headlines involve religious celebration (Chanukah).)
+- drop — up — safety: UNSAFE (Headlines involve crime, politics, and court cases.)
+- drop — port — safety: UNSAFE (Headlines involve war, missiles, and conflict.)
+- drop — izzy moreno — safety: UNSAFE (Topic is a person on their own.)
+- drop — kaiser nurse strike notice — safety: UNSAFE (Headlines mention unsafe AI and medical context.)
+- drop — you deserve each other — angle score 2 < 6
+- drop — serbia — safety: UNSAFE (Headlines involve explosions and military plant disaster.)
+- drop — Ryanair reports data breach, affecting half a million passengers — angle score 4 < 6
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Topic is a person on their own.)
+- drop — UK economy stalls in October but overall growth robust — angle score 5 < 6
+- drop — Drivers charged up to 12p more per litre for petrol in 'blackspots' — angle score 3 < 6
+- drop — From Christmas parties to leaving dos: Should you always go to work socials? — angle score 1 < 6
+- drop — Search for elusive tiger in Chennai’s Vandalur Zoo enters eighth day — safety: UNSAFE (Involves animal escape and potential public safety risk.)
+- drop — Nvidia scandal: How Alice Huang and Megaspeed stayed off the US blacklist despite red flags — safety: UNSAFE (Involves corporate scandal and regulatory evasion.)
+- drop — Elon Musk’s SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here’s why — angle score 5 < 6
+- drop — OpenAI eyes H1 2027 IPO after Anthropic debut: Can public markets justify its $1.25 trillion valuation? — tried: no clean topic name for a news headline
+- drop — HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt — safety: UNSAFE (Ongoing court case and legal dispute.)
+- drop — Gen Z less likely to consider major OTT platforms, survey finds — angle score 2 < 6
+- drop — The new management blind spot: Knowing how to use AI without knowing how it works — angle score 1 < 6
+- drop — FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity — safety: UNSAFE (Health and medical claims.)
+- drop — U.S. hemp THC restrictions take effect after shoppers rush to stock up — safety: UNSAFE (Regulatory changes affecting controlled substances.)
+- drop — Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider — angle score 3 < 6
+- drop — Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks — no verifiable fact in the last 24 h; resting
+- drop — ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation — safety: UNSAFE (Political controversy and government intervention.)
+- drop — ‘Keep fighting the fight’: women still struggle for equal standing in the City — safety: UNSAFE (Social issues and workplace discrimination.)
+- drop — Fraudster jailed after using false identities to avoid paying creditors nearly £3m — safety: UNSAFE (Crime and legal punishment.)
+- KEEP — guardians of the galaxy — PICKED: score 8, Franchise box office and merchandising revenue
+- KEEP — OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic — runner-up: score 7, Projected licensing revenue and compute costs
+- KEEP — Mumbai to Ahmedabad Bullet train can detect earthquakes before they come; 28 sensors placed along the 508-km corridor will trigger shutdowns before tremors hit; check launch date — runner-up: score 7, Project cost, ticket pricing and economic impact
+- KEEP — How 2026 shaped India’s gold and jewellery industry: A year in review — runner-up: score 6, Market turnover and export values
+- KEEP — Vedanta Iron and Steel to merge three subsidiaries — runner-up: score 6, Merger synergies and asset valuation
+- KEEP — Last-mile delivery companies gain ground as retailers diversify carriers — runner-up: score 6, rising market share for delivery firms
+- KEEP — Grand Theft Auto VI — runner-up: score 10, Pre‑order sales, microtransactions and launch revenue
+- KEEP — Avengers: Doomsday — runner-up: score 9, Production budget vs global box office
+- KEEP — The Game Awards 2026 — runner-up: score 7, Live‑stream ad revenue and sponsorship deals
+- KEEP — Ramayana (2026 film) — runner-up: score 6, Box office earnings and streaming rights
+- KEEP — The Game Awards — runner-up: score 6, Annual sponsorship and viewership revenue
