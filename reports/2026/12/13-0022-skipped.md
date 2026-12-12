@@ -1,0 +1,67 @@
+# Skipped slot — 20261213-0022
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-12T18:52:58.493126+00:00
+
+## Topic decisions
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician, explicitly prohibited category.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Benjamin Netanyahu — safety: UNSAFE (Politician, explicitly prohibited category.)
+- drop — Punch (monkey) — safety: UNSAFE (Individual animal, not a business entity.)
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, explicitly prohibited.)
+- drop — Jake Dickert — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a team or league.)
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a team or league.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company.)
+- drop — Kelsey Grammer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dylan Rourke — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Unknown entity, insufficient context to verify safety.)
+- drop — American Pie (song) — angle score 3 < 6
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Zaire Wade — safety: UNSAFE (Individual person, not a company or product.)
+- drop — serbian explosives factory — safety: UNSAFE (Involves disaster, deaths, and industrial accident.)
+- drop — al-nassr vs al shabab fc standings — tried: only 0 usable news source(s)
+- drop — kevin feige — safety: UNSAFE (Individual person, not a company or product.)
+- drop — ivan toney — safety: UNSAFE (Individual person, not a company or product.)
+- drop — levi colwill — safety: UNSAFE (Individual person, not a company or product.)
+- drop — cole palmer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — simone biles — safety: UNSAFE (Individual person, not a company or product.)
+- drop — barca game — tried: only 0 usable news source(s)
+- drop — fermín lópez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — karim adeyemi — safety: UNSAFE (Individual person, not a company or product.)
+- drop — zimbabwe cricket — angle score 2 < 6
+- drop — danny welbeck — safety: UNSAFE (Individual person, not a company or product.)
+- drop — villarreal cf vs rayo vallecano — angle score 4 < 6
+- drop — emiliano martínez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — bruins game — angle score 3 < 6
+- drop — high wind watch — safety: UNSAFE (Involves natural disaster and safety hazards.)
+- drop — xabi alonso — safety: UNSAFE (Topic is a specific individual person.)
+- drop — tumbler — safety: UNSAFE (Headlines reference mass shooting and crime.)
+- drop — Ryanair and Jet2 hit by data breach on 575,000 passengers — safety: UNSAFE (Involves crime and data security breach.)
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Topic is a specific individual person.)
+- drop — UK economy stalls in October but overall growth robust — angle score 5 < 6
+- drop — Lego owner set to take over UK theme park giant — tried: no clean topic name for a news headline
+- drop — Winning alpha game in active small-cap funds — angle score 5 < 6
+- drop — What RBI’s proposed wilful defaulter rules mean — angle score 5 < 6
+- drop — F&O Strategy: Buy Canara Bank futures — angle score 4 < 6
+- drop — Did Alice Huang continue to control Megaspeed-linked Chinese firm after exit? New claims surface amid investigation — safety: UNSAFE (Involves ongoing investigation and private individual.)
+- drop — Sanya Malhotra opens up about long-term investment with Bree Matcha alongside acting career: ‘Films get over in 50 days’ — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Who is Arjun Ravisanker? Swiggy marketing director steps down 2 months after promotion — safety: UNSAFE (Topic is a specific individual person.)
+- drop — No SIM, no chat? Messaging apps face new rules from January 1, 2027 — angle score 2 < 6
+- KEEP — CDMO sector in spotlight — PICKED: score 7, Contract manufacturing market growth
+- KEEP — JSW Group raises stake in MG Motor India to 47.5%, dilutes Chinese partner SAIC’s holding — runner-up: score 7, Stake increase valuation of MG Motor
+- KEEP — málaga cf vs fc barcelona lineups — runner-up: score 6, Broadcast rights for La Liga clash
+- KEEP — Drivers charged up to 12p more per litre for petrol in 'blackspots' — runner-up: score 6, Petrol price increase impact on consumers
+- KEEP — Sans a ‘Fed Shock’ structural gold bull run has less to worry — runner-up: score 6, Gold price drivers without Fed shock
+- KEEP — Vedanta aims to become India's largest critical materials maker in 1-2 years: Anil Agarwal — runner-up: score 6, Ambitious expansion investment plan
+- KEEP — Vedanta Iron and Steel to merge three subsidiaries — runner-up: score 6, Subsidiary merger streamlines operations
+- KEEP — Grand Theft Auto VI — runner-up: score 9, Development budget and launch sales
+- KEEP — The Game Awards 2026 — runner-up: score 7, Live event sponsorship and ticket revenue
+- KEEP — The Game Awards — runner-up: score 7, Annual sponsorship and viewership revenue
+- KEEP — Ramayana (2026 film) — runner-up: score 6, Production cost and Indian box office
