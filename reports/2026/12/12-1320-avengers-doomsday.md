@@ -1,0 +1,79 @@
+# Avengers: Doomsday — 20261212-1320
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-12T07:50:05.317889+00:00
+- **Trend:** "Avengers: Doomsday" via wikipedia
+- **Angle:** Production budget vs opening weekend
+
+## Sources fetched
+- Wikipedia (5183 words): https://en.wikipedia.org/w/index.php?title=Avengers%3A%20Doomsday&oldid=1391033609
+- Variety (1471 words): https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- Variety (archived) (1471 words): https://web.archive.org/web/20220724165117/https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- The Hollywood Reporter (archived) (613 words): https://web.archive.org/web/20220726181956/https://www.hollywoodreporter.com/movies/movie-news/avengers-the-kang-dynasty-to-be-directed-by-shang-chi-filmmaker-destin-daniel-cretton-exclusive-1235186348/
+- Deadline (archived) (390 words): https://web.archive.org/web/20200914165930/https://deadline.com/2020/09/jonathan-majors-ant-man-3-marvel-universe-1203028234/
+- The Hollywood Reporter (archived) (1983 words): https://web.archive.org/web/20210718001644/https://www.hollywoodreporter.com/tv/tv-features/loki-episode-6-ending-kate-herron-alternate-scenes-1234984129/
+- Deadline (archived) (281 words): https://web.archive.org/web/20220914214549/https://deadline.com/2022/09/marvel-jeff-loveness-avengers-kang-dynasty-1235118412/
+- Deadline (archived) (541 words): https://web.archive.org/web/20230418005744/https://deadline.com/2023/04/jonathan-majors-dropped-hollywood-manager-domestic-violence-1235325576/
+
+## Topic decisions
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician and public figure.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Benjamin Netanyahu — safety: UNSAFE (Politician and head of state.)
+- drop — Punch (monkey) — safety: UNSAFE (Involves violence and animal welfare.)
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Explicitly involves deaths.)
+- drop — Jake Dickert — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Kelsey Grammer — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dylan Rourke — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Unknown entity, no context provided.)
+- drop — American Pie (song) — angle score 3 < 6
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Zaire Wade — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — price of oil — safety: UNSAFE (Headlines mention war, ship attacks, and political votes.)
+- drop — om — safety: UNSAFE (Likely religious symbol or unclear, high risk.)
+- drop — king — tried: only 0 usable news source(s)
+- drop — bhutan vs nepal a — angle score 4 < 6
+- drop — marvel movies — angle score 5 < 6
+- drop — tennis — angle score 2 < 6
+- drop — bennett stirtz — safety: UNSAFE (Individual athlete, not a team or league.)
+- drop — price of gold today — angle score 1 < 6
+- drop — drew barrymore — safety: UNSAFE (Individual actor, not a company or product.)
+- drop — tickets — angle score 2 < 6
+- drop — erin napier — safety: UNSAFE (Individual influencer/person, not a business entity.)
+- drop — michael douglas — safety: UNSAFE (Individual actor, personal life controversy.)
+- drop — Ryanair and Jet2 hit by data breach on 575,000 passengers — safety: UNSAFE (Data breach involves crime and security issues.)
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Individual person, security clearance implies government/politics.)
+- drop — UK economy stalls in October but overall growth robust — angle score 2 < 6
+- drop — Drivers charged up to 12p more per litre for petrol in 'blackspots' — angle score 3 < 6
+- drop — From Christmas parties to leaving dos: Should you always go to work socials? — angle score 0 < 6
+- drop — Two Alang ship recycling yards set to join European list of approved facilities — angle score 3 < 6
+- drop — Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system — safety: UNSAFE (Involves a politician and state emergency declaration.)
+- drop — India-Bangladesh Ganges Water Treaty expires without renewal — safety: UNSAFE (International political treaty and diplomatic relations.)
+- drop — PNB customers' banking alerts routed through Truecaller? Whistleblower flags data privacy risks in  ₹176-crore SMS deal — tried: no clean topic name for a news headline
+- drop — Nvidia scandal: How Alice Huang and Megaspeed stayed off the US blacklist despite red flags — safety: UNSAFE (Involves a private individual and regulatory scandal.)
+- drop — Elon Musk’s SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here’s why — safety: UNSAFE (Involves a private individual (Elon Musk).)
+- drop — Vedanta Iron and Steel to merge three subsidiaries — angle score 4 < 6
+- drop — HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt — safety: UNSAFE (Ongoing court case and legal dispute.)
+- drop — Mumbai to Ahmedabad Bullet train can detect earthquakes before they come; 28 sensors placed along the 508-km corridor will trigger shutdowns before tremors hit; check launch date — no business angle returned
+- drop — Gen Z less likely to consider major OTT platforms, survey finds — angle score 2 < 6
+- drop — The new management blind spot: Knowing how to use AI without knowing how it works — angle score 1 < 6
+- drop — FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity — safety: UNSAFE (Involves health and medical claims.)
+- drop — U.S. hemp THC restrictions take effect after shoppers rush to stock up — safety: UNSAFE (Involves controlled substances and regulatory restrictions.)
+- drop — Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider — angle score 3 < 6
+- drop — Last-mile delivery companies gain ground as retailers diversify carriers — angle score 5 < 6
+- drop — Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks — no verifiable fact in the last 24 h; resting
+- drop — ‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation — safety: UNSAFE (Involves government nationalization and political controversy.)
+- drop — ‘Keep fighting the fight’: women still struggle for equal standing in the City — angle score 2 < 6
+- drop — Fraudster jailed after using false identities to avoid paying creditors nearly £3m — safety: UNSAFE (Involves crime and a private individual.)
+- KEEP — Avengers: Doomsday — PICKED: score 9, Production budget vs opening weekend
+- KEEP — Grand Theft Auto VI — runner-up: score 8, Preorder revenue and launch sales
+- KEEP — The Game Awards 2026 — runner-up: score 7, Live streaming ad revenue
+- KEEP — Ramayana (2026 film) — runner-up: score 6, Domestic box office projections
+- KEEP — The Game Awards — runner-up: score 6, Sponsor packages and viewership
