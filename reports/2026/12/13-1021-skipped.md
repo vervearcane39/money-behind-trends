@@ -1,0 +1,67 @@
+# Skipped slot — 20261213-1021
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-13T04:51:44.295943+00:00
+
+## Topic decisions
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Martin Bakole — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deontay Wilder — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Wrestlepalooza (2026) — angle score 3 < 6
+- drop — Oleksandr Usyk — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic explicitly involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Individual person, likely political/military figure.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Ambiguous title, unclear if person or product.)
+- drop — Patsy Ramsey — safety: UNSAFE (Individual person involved in crime/death.)
+- drop — John Nellis — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Individual person involved in crime/death.)
+- drop — Daniel Dubois — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ethel Caterham — safety: UNSAFE (Individual person.)
+- drop — George Michael — safety: UNSAFE (Individual person.)
+- drop — today match live — angle score 4 < 6
+- drop — robert de niro — safety: UNSAFE (Individual person.)
+- drop — francis ngannou — safety: UNSAFE (Individual person.)
+- drop — killing castro — angle score 2 < 6
+- drop — jalen johnson — safety: UNSAFE (Individual person.)
+- drop — josh hokit — safety: UNSAFE (Individual person.)
+- drop — bmf belt — angle score 3 < 6
+- drop — mamdani — safety: UNSAFE (Politician.)
+- drop — ufc 337 — angle score 5 < 6
+- drop — jazz game — angle score 4 < 6
+- drop — usu basketball — angle score 2 < 6
+- drop — lauri markkanen — safety: UNSAFE (Individual person.)
+- drop — jazz vs nuggets — angle score 5 < 6
+- drop — Ryanair and Jet2 hit by data breach on 575,000 passengers — safety: UNSAFE (Crime/cybersecurity incident.)
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Individual person.)
+- drop — UK economy stalls in October but overall growth robust — tried: no clean topic name for a news headline
+- drop — Lego owner set to take over UK theme park giant — tried: no clean topic name for a news headline
+- drop — Pond silt: An overlooked resource for sustainable agriculture — angle score 1 < 6
+- drop — India, Canada seal mega trade pact; agree on 21 outcomes to deepen strategic ties — safety: UNSAFE (Involves politicians and political parties in trade negotiations.)
+- drop — CII recommends fiscal deficit around 4%, capex at ₹12.7 lakh crore for FY28 Budget — safety: UNSAFE (Involves government budget and political fiscal policy.)
+- drop — Turning research into revenue: Moving farm innovation from lab to field — angle score 5 < 6
+- drop — WiseTech’s White Says Plan in Place But He’s Not Retiring Soon — safety: UNSAFE (Topic is a person on their own.)
+- drop — Tata Sons IPO explained: Three legal and regulatory hurdles the holding company must overcome — tried: no clean topic name for a news headline
+- drop — Google suspends work with $20 billion AI data labeler Mercor: What we know so far — no business angle returned
+- drop — Who is Kiran Mani? Former Google and JioStar executive exits OpenAI less than six months after joining — safety: UNSAFE (Topic is a person on their own.)
+- drop — India-Canada CEPA to support India's USD 100 billion textile export ambition by 2030: CITI — safety: UNSAFE (Involves political trade agreements and government policy.)
+- drop — India to get access to Canada's favourable steel import quota under CEPA — safety: UNSAFE (Involves political trade agreements and government policy.)
+- drop — No SIM, no chat? Messaging apps face new rules from January 1, 2027 — safety: UNSAFE (Involves government regulation and political policy changes.)
+- drop — Vedanta aims to become India's largest critical materials maker in 1-2 years: Anil Agarwal — safety: UNSAFE (Topic is a person on their own.)
+- drop — FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity — safety: UNSAFE (Involves health and medical claims.)
+- drop — U.S. hemp THC restrictions take effect after shoppers rush to stock up — safety: UNSAFE (Involves government regulation and political policy.)
+- KEEP — The global rice trade in 2027: What lies ahead for Indian rice exporters? — PICKED: score 7, export volumes and price forecasts
+- KEEP — 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres — runner-up: score 7, secondary market ticket price inflation
+- KEEP — Drivers charged up to 12p more per litre for petrol in 'blackspots' — runner-up: score 6, fuel price surcharge impact
+- KEEP — Microsoft's Xbox reset rattles staff as employee confidence falls, 3,200 jobs face cuts | All you need to know — runner-up: score 6, job cuts cost savings
+- KEEP — Vedanta Iron and Steel to merge three subsidiaries — runner-up: score 6, consolidation of assets and revenue streams
+- KEEP — Why the largest used car auction in the U.S. isn't worried about Carvana — runner-up: score 6, auction volume versus online dealer growth
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, record box office revenues
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and Indian market
