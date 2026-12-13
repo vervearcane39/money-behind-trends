@@ -1,0 +1,79 @@
+# Avengers Doomsday Movie — 20261213-2351
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-13T18:21:28.927075+00:00
+- **Trend:** "avengers doomsday movie" via google_trends (IN)
+- **Angle:** record Indian advance bookings
+
+## Sources fetched
+- Wikipedia (5263 words): https://en.wikipedia.org/w/index.php?title=Avengers%3A%20Doomsday&oldid=1391328981
+- Hindustan Times (791 words): https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-advance-booking-400-million-a-week-before-release-marvel-film-beats-dhurandhar-2-record-in-india-101797048825458.html
+- Variety (archived) (1471 words): https://web.archive.org/web/20220724165117/https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- The Hollywood Reporter (archived) (613 words): https://web.archive.org/web/20220726181956/https://www.hollywoodreporter.com/movies/movie-news/avengers-the-kang-dynasty-to-be-directed-by-shang-chi-filmmaker-destin-daniel-cretton-exclusive-1235186348/
+- Deadline (archived) (390 words): https://web.archive.org/web/20200914165930/https://deadline.com/2020/09/jonathan-majors-ant-man-3-marvel-universe-1203028234/
+- The Hollywood Reporter (archived) (1983 words): https://web.archive.org/web/20210718001644/https://www.hollywoodreporter.com/tv/tv-features/loki-episode-6-ending-kate-herron-alternate-scenes-1234984129/
+- Deadline (archived) (281 words): https://web.archive.org/web/20220914214549/https://deadline.com/2022/09/marvel-jeff-loveness-avengers-kang-dynasty-1235118412/
+- Deadline (archived) (541 words): https://web.archive.org/web/20230418005744/https://deadline.com/2023/04/jonathan-majors-dropped-hollywood-manager-domestic-violence-1235325576/
+
+## Topic decisions
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Martin Bakole — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deontay Wilder — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Wrestlepalooza (2026) — angle score 0 < 6
+- drop — Oleksandr Usyk — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic explicitly involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Avengers: Doomsday — angle score 5 < 6
+- drop — Gadi Eisenkot — safety: UNSAFE (Individual person, likely political figure.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ramayana (2026 film) — angle score 4 < 6
+- drop — Eetha — safety: UNSURE (Ambiguous title, unclear if person or product.)
+- drop — Patsy Ramsey — safety: UNSAFE (Individual person involved in crime case.)
+- drop — John Nellis — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Individual person involved in crime case.)
+- drop — Daniel Dubois — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ethel Caterham — safety: UNSAFE (Individual person, not a business entity.)
+- drop — George Michael — safety: UNSAFE (Individual person, not a business entity.)
+- drop — bundesliga — angle score 2 < 6
+- drop — high wind warning — safety: UNSAFE (Involves natural disaster and safety hazards.)
+- drop — maryland women's basketball — angle score 1 < 6
+- drop — lee majors — safety: UNSAFE (Headlines report death of an individual.)
+- drop — johan manzambi — safety: UNSAFE (Individual athlete, not a business entity.)
+- drop — real sociedad — angle score 2 < 6
+- drop — deportivo de la coruna vs athletic bilbao — angle score 2 < 6
+- drop — kentucky volleyball — angle score 1 < 6
+- drop — nathaniel brown — safety: UNSAFE (Individual athlete, not a business entity.)
+- drop — who is evicted from bigg boss 20 today — safety: UNSAFE (Headlines mention controversy and backlash.)
+- drop — tv app — angle score 5 < 6
+- drop — is taylor swift at the game today — safety: UNSAFE (Focuses on a specific individual person.)
+- drop — walter payton — safety: UNSAFE (Individual person, not a business entity.)
+- drop — falcons qb — safety: UNSAFE (Focuses on specific individual players.)
+- drop — randy moss — safety: UNSAFE (Topic is a person on their own.)
+- drop — The hunt for missing flight MH370 is back on - but will finding it solve the mystery? — safety: UNSAFE (Involves disaster and missing persons.)
+- drop — Palace warning over Andrew bankers' North Korea links — safety: UNSAFE (Involves private individual and political controversy.)
+- drop — How to keep your parcels safe from thieves ahead of Christmas — safety: UNSAFE (Involves crime and theft.)
+- drop — Ryanair and Jet2 hit by data breach on 575,000 passengers — safety: UNSAFE (Involves crime and data breach.)
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Topic is a person on their own.)
+- drop — UP leads States in SASCI funds with over ₹8,900 crore — safety: UNSAFE (Involves politicians and political parties.)
+- drop — India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Cognizant eyes opportunity in cyber threat remediation amidst AI-led security threats — angle score 5 < 6
+- drop — Editorial. Behind the curve — safety: UNSURE (Vague title, context unclear.)
+- drop — Warren Buffett never invested in Tesla, despite Elon Musk's repeated attempts to win him over- Here's why — safety: UNSAFE (Topics are persons on their own.)
+- drop — Goldman Sachs weighs 10% cut in junior banker hiring as AI boosts productivity: What lies ahead for freshers? — angle score 5 < 6
+- drop — Airlines explore common framework to assess pilots' history at time of hiring: IATA exec — angle score 3 < 6
+- drop — TVS Motor to start deliveries of flex-fuel two-wheelers from FY28 — angle score 5 < 6
+- drop — ADB-NaBFID initiative to boost infrastructure firms' access to long-term bond financing — angle score 4 < 6
+- KEEP — avengers doomsday movie — PICKED: score 9, record Indian advance bookings
+- KEEP — KJS Cement plans Rs 700-cr Bihar plant; to generate 1,000 jobs — runner-up: score 8, 700 crore cement plant investment
+- KEEP — Aditya Birla Real Estate aims 10-fold jump in annual office rental income in 5 years to Rs 1,500 crore — runner-up: score 8, targeting Rs 1500 crore rental revenue
+- KEEP — palace vs man utd — runner-up: score 7, Premier League broadcast rights
+- KEEP — Blue Dart eyes Indian Railways tie-up, cross-border e-commerce growth — runner-up: score 7, e‑commerce logistics revenue boost
+- KEEP — werder vs leverkusen — runner-up: score 6, Bundesliga sponsorship deals
+- KEEP — India’s banks turn to SLMs to power next phase of AI growth — runner-up: score 6, AI investment by banks
+- KEEP — Lanxess, Adnoc Distribution partner to expand Voyager lubricants into aviation, EVs, data centres — runner-up: score 6, lubricants market expansion
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, box office rankings India
