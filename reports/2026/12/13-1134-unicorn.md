@@ -1,0 +1,74 @@
+# Unicorn — 20261213-1134
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-13T06:04:49.637613+00:00
+- **Trend:** "unicorn" via google_trends (IN)
+- **Angle:** valuation and funding round
+
+## Sources fetched
+- Wikipedia (3495 words): https://en.wikipedia.org/w/index.php?title=Unicorn&oldid=1388799366
+- The Guardian (251 words): https://www.theguardian.com/world/2012/nov/30/unicorn-lair-discovered-north-korea
+- BBC (348 words): https://www.bbc.com/news/uk-scotland-tayside-central-33237947
+
+## Topic decisions
+- drop — Anthony Joshua — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Tyson Fury — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Martin Bakole — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deontay Wilder — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Wrestlepalooza (2026) — angle score 3 < 6
+- drop — Oleksandr Usyk — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic explicitly involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Individual person, likely political/military figure.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Don McLean — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Eetha — safety: UNSURE (Ambiguous title, unclear if person or product.)
+- drop — Patsy Ramsey — safety: UNSAFE (Individual person involved in crime/death.)
+- drop — John Nellis — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Individual person involved in crime/death.)
+- drop — Daniel Dubois — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Manni L. Perez — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ethel Caterham — safety: UNSAFE (Individual person, not a business entity.)
+- drop — George Michael — safety: UNSAFE (Individual person, not a business entity.)
+- drop — smriti mandhana gautam gambhir comparisons — safety: UNSAFE (Individual athletes, not business entities.)
+- drop — bears game tomorrow — angle score 2 < 6
+- drop — crypto exchange binance — safety: UNSAFE (Headlines involve politicians and political controversy.)
+- drop — denver nuggets vs utah jazz — angle score 2 < 6
+- drop — olivia wilde — safety: UNSAFE (Individual person, not a business entity.)
+- drop — adam driver — safety: UNSAFE (Individual person, not a business entity.)
+- drop — hawaii basketball — angle score 1 < 6
+- drop — reyner baker ucsb — safety: UNSAFE (Involves death of a minor/student.)
+- drop — kenan thompson — safety: UNSAFE (Individual person, not a business entity.)
+- drop — bill cosby — safety: UNSAFE (Individual person with legal/crime history.)
+- drop — nfl tomorrow — angle score 1 < 6
+- drop — brazil — safety: UNSAFE (Involves politicians and political parties.)
+- drop — trail blazers vs hawks — angle score 2 < 6
+- drop — Ryanair and Jet2 hit by data breach on 575,000 passengers — safety: UNSAFE (Involves crime (data breach).)
+- drop — Jensen Huang was unsure if he had security clearance. How is that possible? — safety: UNSAFE (Individual person, not a business entity.)
+- drop — UK economy stalls in October but overall growth robust — angle score 3 < 6
+- drop — Drivers charged up to 12p more per litre for petrol in 'blackspots' — angle score 5 < 6
+- drop — Govt allows duty-free raw sugar imports without volume cap until July 2027 — angle score 4 < 6
+- drop — WiseTech’s White Says Plan in Place But He’s Not Retiring Soon — safety: UNSAFE (Topic focuses on a specific individual executive.)
+- drop — Who is Kiran Mani? Former Google and JioStar executive exits OpenAI less than six months after joining — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — India to get access to Canada's favourable steel import quota under CEPA — angle score 5 < 6
+- drop — No SIM, no chat? Messaging apps face new rules from January 1, 2027 — angle score 2 < 6
+- drop — FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity — safety: UNSAFE (Involves medical claims and health product approval.)
+- drop — U.S. hemp THC restrictions take effect after shoppers rush to stock up — safety: UNSAFE (Involves regulated substance and potential health implications.)
+- KEEP — unicorn — PICKED: score 9, valuation and funding round
+- KEEP — tax — runner-up: score 8, MLB luxury tax total
+- KEEP — PepsiCo aims to double India business in five years; commits ₹5,700 crore investment by 2030 — runner-up: score 8, multi‑billion rupee investment plan
+- KEEP — Google suspends work with $20 billion AI data labeler Mercor: What we know so far — runner-up: score 8, cancelled $20B AI data deal
+- KEEP — 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres — runner-up: score 8, premium resale tickets hit $300
+- KEEP — Lego owner set to take over UK theme park giant — runner-up: score 7, takeover valuation
+- KEEP — Amway India FY26 loss widens to ₹85 cr; revenue rises marginally 2.3% to ₹1,174 cr — runner-up: score 7, FY26 loss and revenue figures
+- KEEP — India-Canada CEPA to support India's USD 100 billion textile export ambition by 2030: CITI — runner-up: score 7, target $100bn textile exports
+- KEEP — Why the largest used car auction in the U.S. isn't worried about Carvana — runner-up: score 7, used‑car auction volumes outpace Carvana
+- KEEP — Tata Sons IPO explained: Three legal and regulatory hurdles the holding company must overcome — runner-up: score 6, potential IPO valuation hurdles
+- KEEP — Microsoft's Xbox reset rattles staff as employee confidence falls, 3,200 jobs face cuts | All you need to know — runner-up: score 6, layoffs and cost‑saving measures
+- KEEP — Vedanta aims to become India's largest critical materials maker in 1-2 years: Anil Agarwal — runner-up: score 6, plan to dominate critical materials market
+- KEEP — Vedanta Iron and Steel to merge three subsidiaries — runner-up: score 6, consolidation of steel subsidiaries
+- KEEP — List of highest-grossing Indian films — runner-up: score 10, all-time Indian box office rankings
+- KEEP — Ramayana (2026 film) — runner-up: score 7, production cost and Indian box office
