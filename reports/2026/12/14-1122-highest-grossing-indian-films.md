@@ -1,0 +1,79 @@
+# Highest-grossing Indian films — 20261214-1122
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-14T05:52:34.483020+00:00
+- **Trend:** "List of highest-grossing Indian films" via wikipedia
+- **Angle:** total worldwide grosses
+
+## Sources fetched
+- Wikipedia (1117 words): https://en.wikipedia.org/w/index.php?title=List%20of%20highest-grossing%20Indian%20films&oldid=1391422183
+- Hindustan Times (405 words): https://www.hindustantimes.com/entertainment/others/kantara-box-office-rishab-shetty-s-film-is-6th-biggest-kannada-movie-see-list-101665820758483.html
+- The Economic Times (345 words): https://economictimes.indiatimes.com/news/new-updates/kantara-star-rishabh-shetty-visits-bhoota-kola-festival-and-receives-a-blessing-from-daiva-nartaka/articleshow/97173604.cms
+- Hindustan Times (403 words): https://www.hindustantimes.com/entertainment/tamil-cinema/kamal-haasan-s-vikram-finishes-theatrical-run-as-highest-grossing-film-ever-in-tamil-nadu-registers-record-footfall-101663821451673.html
+- Hindustan Times (375 words): https://www.hindustantimes.com/entertainment/tamil-cinema/ponniyin-selvan-i-box-office-aishwarya-rai-starrer-crosses-500-crore-worldwide-only-the-second-tamil-film-to-do-so-101668752375767.html
+- Deccan Herald (595 words): https://www.deccanherald.com/entertainment/10-highest-grossing-indian-movies-worldwide-in-2022-1173800.html
+- Mint (archived) (2571 words): https://web.archive.org/web/20180222160412/http://www.livemint.com/Consumer/bQ0uThQTjybnvoYe13twlJ/70-iconic-films-of-Indian-cinema.html
+- Hindustan Times (840 words): https://www.hindustantimes.com/bollywood/on-independence-day-here-are-the-most-successful-indian-movies-of-every-decade-since-1947/story-EIf9tdhbWfO38hftOSwQIM.html
+
+## Topic decisions
+- drop — Lee Majors — safety: UNSAFE (Topic is a person on their own.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — bills nfl standings — angle score 3 < 6
+- drop — Deen Castronovo — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Diego Lopes (fighter) — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dick Van Dyke — safety: UNSAFE (Topic is a person on their own.)
+- drop — Farrah Fawcett — safety: UNSAFE (Topic is a person on their own.)
+- drop — Karen Velez — safety: UNSAFE (Topic is a person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a person on their own.)
+- drop — Patsy Ramsey — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jake Lang — safety: UNSAFE (Topic is a person on their own.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Topic is a person on their own.)
+- drop — Slayyyter — safety: UNSAFE (Topic is a person on their own.)
+- drop — Eetha — safety: UNSURE (Unclear if person, brand, or place.)
+- drop — Alex Pereira — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jeremiah Smith (American football) — safety: UNSAFE (Topic is a person on their own.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Topic is a politician on their own.)
+- drop — Virat Kohli — safety: UNSAFE (Topic is a person on their own.)
+- drop — nfl standings packers — angle score 3 < 6
+- drop — telegram — angle score 2 < 6
+- drop — spain u17 world cup — angle score 2 < 6
+- drop — quien gano chivas vs cruz azul — angle score 2 < 6
+- drop — rinku singh — safety: UNSAFE (Topic is a person on their own.)
+- drop — new orleans pelicans vs sacramento kings — angle score 4 < 6
+- drop — willer ditta — safety: UNSAFE (Topic is a person on their own.)
+- drop — michigan — angle score 1 < 6
+- drop — nehal wadhera — safety: UNSAFE (Topic is a person on their own.)
+- drop — instagram.com — safety: UNSAFE (Headlines involve private individual and hacking.)
+- drop — jakobi meyers — safety: UNSAFE (Topic is a person on their own.)
+- drop — la granja vip — angle score 3 < 6
+- drop — deportes — safety: UNSAFE (Headlines mention violence and shooting.)
+- drop — Anthropic boss says 'we don't know how' AI models work — safety: UNSAFE (Topic focuses on a specific executive.)
+- drop — BP agrees $3.6bn deal to exit North Sea after 60 years — no verifiable fact in the last 24 h; resting
+- drop — The hunt for missing flight MH370 is back on - but will finding it solve the mystery? — safety: UNSAFE (Involves disaster and missing persons.)
+- drop — 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out — safety: UNSURE (classifier gave no answer)
+- drop — Palace warning over Andrew bankers' North Korea links — safety: UNSURE (classifier gave no answer)
+- drop — South India key growth market for Fujifilm India’s imaging business — safety: UNSURE (classifier gave no answer)
+- drop — Hyundai Motor India hikes car prices by up to ₹30,000 from January 2027 — safety: UNSURE (classifier gave no answer)
+- drop — Sensex today | Stock Market Live: Sensex down 200 pts, Nifty below 25,900 as investors await inflation data; SunPharma leads gainers — safety: UNSURE (classifier gave no answer)
+- drop — MCX Natural Gas Futures: Makes a bullish breakout — safety: UNSURE (classifier gave no answer)
+- drop — Govt bonds tread water as market awaits CPI data — safety: UNSURE (classifier gave no answer)
+- drop — No signboards: how hard-to-find speakeasies are putting tight spaces to work in metros — safety: UNSURE (classifier gave no answer)
+- drop — Aakash plots post-Byju’s growth plan, but its balance sheet tells a tougher story — safety: UNSURE (classifier gave no answer)
+- drop — Can AstraZeneca challenge Eli Lilly, Novo Nordisk with $10 bn acquisition of obesity drugmaker Rhythm Pharmaceuticals? — safety: UNSURE (classifier gave no answer)
+- drop — Who is Gaurav Jindal? Meet the former BCG partner joining Blackstone’s AI push in Asia — safety: UNSURE (classifier gave no answer)
+- drop — Who is Ramon Laguarta? PepsiCo's 63-year-old CEO likely to be replaced amid mounting pressure | Details inside — safety: UNSURE (classifier gave no answer)
+- drop — IndiGo Flights hit by Microsoft Azure outage: 12% cancelled, passengers stranded — safety: UNSURE (classifier gave no answer)
+- drop — Blackstone hires BCG’s Jindal to lead AI deployment in Asia — safety: UNSURE (classifier gave no answer)
+- drop — Airlines explore common framework to assess pilots' history at time of hiring: IATA exec — safety: UNSURE (classifier gave no answer)
+- drop — KJS Cement plans Rs 700-cr Bihar plant; to generate 1,000 jobs — safety: UNSURE (classifier gave no answer)
+- drop — AI is changing how shoppers find gifts this holiday season — safety: UNSURE (classifier gave no answer)
+- drop — 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres — safety: UNSURE (classifier gave no answer)
+- drop — Why the largest used car auction in the U.S. isn't worried about Carvana — safety: UNSURE (classifier gave no answer)
+- drop — Unions clash with business lobby over proposed talks on zero-hours contract ban — safety: UNSURE (classifier gave no answer)
+- KEEP — List of highest-grossing Indian films — PICKED: score 9, total worldwide grosses
+- KEEP — UFC 335 — runner-up: score 8, PPV buys and gate revenue
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs expected box office
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and overseas sales
