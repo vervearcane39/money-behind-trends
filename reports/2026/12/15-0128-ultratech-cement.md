@@ -1,0 +1,79 @@
+# UltraTech Cement — 20261215-0128
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-14T19:58:16.986347+00:00
+- **Trend:** "UltraTech Cement to invest ₹13,779 crore in 30 mtpa of new capacity" via feed
+- **Angle:** massive capital expenditure for capacity expansion
+
+## Sources fetched
+- Wikipedia (497 words): https://en.wikipedia.org/w/index.php?title=UltraTech%20Cement&oldid=1390858410
+- Hindustan Times (335 words): https://www.hindustantimes.com/business/ultratech-acquires-jaypee-cement-unit-for-rs-3-800-cr/story-4RyHojaPqDACPjjeRhVt8H.html
+- The Economic Times (274 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/ultratech-completes-acquisition-of-jaiprakash-group-cement-business/articleshow/59372842.cms?from=mdr
+- The Economic Times (318 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/ultratech-cement-makes-binani-its-subsidiary/articleshow/66708386.cms?from=mdr
+- The Times of India (161 words): https://timesofindia.indiatimes.com/business/india-business/grasim-to-acquire-lt-cement-business/articleshow/27685.cms
+- The Economic Times (722 words): https://economictimes.indiatimes.com/business-empires-the-birlas/av-birla-group/ultra-tech-cemco/lt-set-for-cement-demerger/articleshow/907734.cms
+- The Economic Times (434 words): https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/finally-lt-calls-it-quits-with-ultratech/articleshow/4642321.cms
+- The Times of India (341 words): https://timesofindia.indiatimes.com/city/vijayawada/three-dead-in-cement-factory-accident/articleshow/111701435.cms
+
+## Topic decisions
+- drop — Lee Majors — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — Deen Castronovo — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and private individuals.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — Avengers: Doomsday — angle score 2 < 6
+- drop — Diego Lopes (fighter) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Dick Van Dyke — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Farrah Fawcett — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Karen Velez — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Patsy Ramsey — safety: UNSAFE (Private individual involved in crime.)
+- drop — Jake Lang — safety: UNSAFE (Individual person, not a business entity.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Private individual involved in crime.)
+- drop — Slayyyter — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Eetha — safety: UNSURE (Unclear if person or brand.)
+- drop — Alex Pereira — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Jeremiah Smith (American football) — safety: UNSAFE (Individual person, not a business entity.)
+- drop — List of highest-grossing Indian films — no verifiable fact in the last 24 h; resting
+- drop — Gadi Eisenkot — safety: UNSAFE (Individual politician, violates person-only rule.)
+- drop — Virat Kohli — safety: UNSAFE (Individual athlete, violates person-only rule.)
+- drop — blake miller — safety: UNSAFE (Individual athlete, violates person-only rule.)
+- drop — temp — angle score 0 < 6
+- drop — ryan williams — safety: UNSAFE (Individual athlete, violates person-only rule.)
+- drop — bud dupree — safety: UNSAFE (Individual athlete, violates person-only rule.)
+- drop — skydive — safety: UNSAFE (Headlines describe an accident and emergency landing.)
+- drop — srinagar temperature — angle score 0 < 6
+- drop — sparta prague — angle score 5 < 6
+- drop — punch kun — safety: UNSAFE (Headlines report the death of an animal.)
+- drop — mumbai temperature — angle score 0 < 6
+- drop — BP agrees $3.6bn deal to exit North Sea after 60 years — no verifiable fact in the last 24 h; resting
+- drop — Trade wars, real wars and the economics of the G20 — safety: UNSAFE (Involves war and political international relations.)
+- drop — Meta resolves outage after Instagram, Facebook and WhatsApp go down — angle score 1 < 6
+- drop — A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes' — angle score 2 < 6
+- drop — Xi concedes EU trade imbalances as G20 diplomacy begins — safety: UNSAFE (Involves head of state and political diplomacy.)
+- drop — Bank of Baroda increases deposits rates in select maturity buckets by up to 35 bps — angle score 5 < 6
+- drop — In a first! Inside Air India’s 1st Airbus A350-1000: 79-inch lie-flat beds, privacy doors, 4K screens across 358 seats — no business angle returned
+- drop — Nvidia buys 14% stake in L&amp;T Group’s AI and data centre firm — no business angle returned
+- drop — From the Classroom to the Boardroom: Naresh Reddy Dubbudu on Leadership, Fitness and the Power of Consistency — safety: UNSAFE (Topic is a private individual.)
+- drop — A solution for India to get rid of plastic and sewage: The cement industry — angle score 4 < 6
+- drop — Oswal Cables raises Rs 140 cr from ValueQuest, Malabar Investments ahead ofIPO — no business angle returned
+- drop — AI is changing how shoppers find gifts this holiday season — angle score 5 < 6
+- drop — Why Gen Z is choosing screen-free gifts this holiday season — no business angle returned
+- KEEP — UltraTech Cement to invest ₹13,779 crore in 30 mtpa of new capacity — PICKED: score 9, massive capital expenditure for capacity expansion
+- KEEP — dune 2 — runner-up: score 8, budget vs projected worldwide gross
+- KEEP — gta 6 ps5 discount — runner-up: score 7, price cut impact on sales
+- KEEP — varanasi rajamouli — runner-up: score 7, budget and pre‑sale rights
+- KEEP — Stellantis to Idle Plants for Weeks to Trim Bloated Inventories — runner-up: score 7, cost‑cutting by halting production lines
+- KEEP — Boeing to cut more than 800 workers in Washington state — runner-up: score 7, workforce reduction to lower operating costs
+- KEEP — Stellantis stock falls as automaker cuts North American production to reduce inventories, costs — runner-up: score 7, production cut impacts share price
+- KEEP — hull vs spurs — runner-up: score 6, matchday revenue and broadcast fees
+- KEEP — juventus vs monza — runner-up: score 6, gate receipts and TV payout
+- KEEP — rcd espanyol - celta de vigo — runner-up: score 6, broadcast rights and ticket sales
+- KEEP — espanyol vs celta — runner-up: score 6, broadcast rights and ticket sales
+- KEEP — benfica vs braga — runner-up: score 6, matchday income and TV share
+- KEEP — India-Canada trade pact: Why auto component makers Motherson, Bharat Forge could emerge as key beneficiaries | Explained — runner-up: score 6, potential export growth and tariff benefits
+- KEEP — How Unilever is quietly carving out a corner of the luxury beauty market — runner-up: score 6, premium product line boosting margins
+- KEEP — AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says — runner-up: score 6, forecasted slowdown in AI capex
+- KEEP — UFC 335 — runner-up: score 8, PPV buys and gate revenue
