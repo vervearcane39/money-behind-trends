@@ -1,0 +1,76 @@
+# AstraZeneca — 20261215-1547
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-15T10:17:41.421306+00:00
+- **Trend:** "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal" via feed
+- **Angle:** 11.2bn obesity drug acquisition
+
+## Sources fetched
+- Wikipedia (4906 words): https://en.wikipedia.org/w/index.php?title=AstraZeneca&oldid=1391051256
+- The Guardian (720 words): https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals
+- The Guardian (695 words): https://www.theguardian.com/business/2010/feb/23/astrazeneca-tax-uk-pharmaceuticals
+- CNN (archived) (501 words): https://web.archive.org/web/20100823093009/https://money.cnn.com/magazines/fortune/global500/2009/industries/21/index.html
+- BBC (980 words): https://www.bbc.co.uk/news/health-55280671
+
+## Topic decisions
+- drop — Lee Majors — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — Deen Castronovo — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and private individuals.)
+- drop — Dick Van Dyke — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — G20 — safety: UNSAFE (Political forum involving politicians and governments.)
+- drop — Paul Martin — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Patsy Ramsey — safety: UNSAFE (Private individual involved in crime/death.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Private individual involved in crime/death.)
+- drop — Eetha — safety: UNSURE (Ambiguous title, unclear if person or product.)
+- drop — Dario Amodei — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Farrah Fawcett — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Gadi Eisenkot — safety: UNSAFE (Politician, involves political figures.)
+- drop — Eamonn Holmes — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Nithya Raman — safety: UNSAFE (Individual person.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Karen Velez — safety: UNSAFE (Individual person.)
+- drop — om — safety: UNSAFE (Headlines involve war, attacks, and sanctions.)
+- drop — palworld side by side — angle score 5 < 6
+- drop — azure — angle score 2 < 6
+- drop — nieve — safety: UNSAFE (Weather event causing disruptions.)
+- drop — closings and delays — safety: UNSAFE (Weather disaster and service disruptions.)
+- drop — polina iatcenko — safety: UNSAFE (Individual person.)
+- drop — nicola coughlan — safety: UNSAFE (Individual person.)
+- drop — Pay growth fails to outstrip price rises for first time in more than three years — angle score 4 < 6
+- drop — 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items — angle score 3 < 6
+- drop — Billionaire Warren Buffett leaves millions for longtime employees — safety: UNSAFE (Focuses on a specific individual.)
+- drop — From used cooking oil to cleaner skies: M11 Energy Transition charts green growth path — angle score 5 < 6
+- drop — India-US trade deal could open ₹39 lakh crore market for MSMEs, ₹20 lakh crore for farmers: Vaishnaw — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Traditional fishers voice concern over Merchant Shipping Act amendments — safety: UNSAFE (Involves legislation and political controversy.)
+- drop — Presence of CEO’s wife at company meetings comes to spotlight amid reports of PepsiCo eying to replace Ramon Laguarta — safety: UNSAFE (Involves private individual (CEO's wife) and executive.)
+- drop — India weighs copper producers' requests for import tariffs, source and documents say — angle score 5 < 6
+- drop — What will you bring back from four days with 50 business leaders at NTU Singapore? — angle score 2 < 6
+- drop — Kotak Mahindra Bank to double cybersecurity budget share as AI-powered attacks intensify — angle score 2 < 6
+- drop — From the Classroom to the Boardroom: Naresh Reddy Dubbudu on Leadership, Fitness and the Power of Consistency — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Boeing to cut more than 800 workers in Washington state — angle score 4 < 6
+- drop — Stellantis stock falls as automaker cuts North American production to reduce inventories, costs — angle score 5 < 6
+- drop — AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says — angle score 3 < 6
+- drop — AI is changing how shoppers find gifts this holiday season — angle score 3 < 6
+- drop — Why Gen Z is choosing screen-free gifts this holiday season — angle score 2 < 6
+- drop — UK motor finance compensation scheme abandoned after watchdog’s data errors – business live — angle score 4 < 6
+- drop — UK wage growth grinds to halt and unemployment rises — angle score 5 < 6
+- drop — It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping — safety: UNSAFE (Involves medical/cosmetic procedure (Botox).)
+- drop — Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions — safety: UNSAFE (Involves workplace bullying and labor disputes.)
+- KEEP — AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal — PICKED: score 9, 11.2bn obesity drug acquisition
+- KEEP — Kauvery Hospitals engages bankers for $200 million IPO — runner-up: score 8, IPO valuation and capital raise
+- KEEP — Virtusa taps Kotak to lead India IPO at potential $7 billion valuation — runner-up: score 8, IPO size and valuation
+- KEEP — gta 6 online — runner-up: score 7, expected online mode revenue
+- KEEP — OpenAI taps Chinese ad firms to boost revenue ahead of IPO — runner-up: score 7, ad revenue partnership figures
+- KEEP — Country Delight raises $25 million from existing investor Temasek — runner-up: score 7, Series funding amount and investors
+- KEEP — Millions of drivers face possible payment delays after car finance compensation scheme axed — runner-up: score 6, compensation scheme cash flow
+- KEEP — SpiceJet extends scheduled flight cancellations till December 31 amid financial crisis — runner-up: score 6, flight cancellation cost impact
+- KEEP — Nvidia offers Amazon extended payment window of up to a year for AI chips, Meta gets 90 days; here's why — runner-up: score 6, payment window valuation effect
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, budget vs sequel box office
+- KEEP — The Lord of the Rings: The Hunt for Gollum — runner-up: score 7, production cost and streaming rights
+- KEEP — Ramayana (2026 film) — runner-up: score 6, budget and Indian box office
