@@ -1,0 +1,72 @@
+# Carlsberg India — 20261216-2348
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-16T18:18:34.121872+00:00
+- **Trend:** "Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17" via feed
+- **Angle:** IPO proceeds and market valuation
+
+## Sources fetched
+- BusinessLine (369 words): https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece
+
+## Topic decisions
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Lee Majors — safety: UNSAFE (Individual person.)
+- drop — G20 — safety: UNSAFE (Political event involving politicians.)
+- drop — Raoni Metuktire — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person.)
+- drop — Patsy Ramsey — safety: UNSAFE (Individual person involved in crime.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — John Bennett Ramsey — safety: UNSAFE (Individual person involved in crime.)
+- drop — 2027 PDC World Darts Championship — angle score 4 < 6
+- drop — Anya Taylor-Joy — safety: UNSAFE (Individual person.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person.)
+- drop — Eetha — angle score 2 < 6
+- drop — 2026 G20 Miami summit — safety: UNSAFE (Involves politicians and political parties.)
+- drop — reus fcr - real sociedad — angle score 3 < 6
+- drop — cristiano ronaldo — safety: UNSAFE (Topic is a person on their own.)
+- drop — girona - alavés — angle score 3 < 6
+- drop — reus fcr vs real sociedad — angle score 3 < 6
+- drop — lyondellbasell — safety: UNSAFE (Headlines report a fire incident.)
+- drop — ivan toney — safety: UNSAFE (Topic is a person on their own.)
+- drop — ronaldo total goals — safety: UNSAFE (Topic is a person on their own.)
+- drop — quentin ndjantou — safety: UNSAFE (Topic is a person on their own.)
+- drop — aek athens — angle score 5 < 6
+- drop — gvvv - feyenoord — angle score 3 < 6
+- drop — dulles airport flights turbulence emergency — safety: UNSAFE (Involves accidents and emergencies.)
+- drop — Travelodge criticised for ending bookings for rough sleepers — safety: UNSAFE (Involves social controversy and vulnerable individuals.)
+- drop — The Range, Wilko and Homebase warn customer data accessed in latest cyber breach — safety: UNSAFE (Involves crime and data breach.)
+- drop — Tata Sons chairman N Chandrasekaran meets Noel Tata and Shapoor Mistry — safety: UNSAFE (Involves private individuals.)
+- drop — Grasim Industries signs MoU for 50-acre land acquisition in Odisha; plans chemicals project — angle score 5 < 6
+- drop — Bullish franchises shatter IPL pay scale; Pathirana fetches record ₹28 cr — no business angle returned
+- drop — Mother of all deals — safety: UNSURE (Vague title, context missing for safety check.)
+- drop — A.M. Naik: the man who pulled a corporate miracle at L&amp;T — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Who is Debbie Bosanek? Meet Warren Buffett’s assistant who was left $3 million in his will — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Aayush Wellness enters cardiovascular nutraceutical segment with ArjunaPlus launch — safety: UNSAFE (Involves health and medical claims.)
+- drop — Your brand is visible. But is it visible to the people who make decisions? — angle score 2 < 6
+- drop — UK inflation holds at 3.6% despite pressure from fuel and energy prices — angle score 4 < 6
+- drop — Great Britain’s crisis-hit grid operator to scrap bonuses for bosses — angle score 5 < 6
+- drop — Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair — safety: UNSAFE (Involves politicians and political parties.)
+- drop — AI trained on Indian agriculture will go global in 2027: DeepMind’s Manish Gupta — angle score 4 < 6
+- drop — Unlike connected gadgets, intelligent ones know when to act: Noise’ Utsav Malhotra — angle score 3 < 6
+- KEEP — Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17 — PICKED: score 8, IPO proceeds and market valuation
+- KEEP — Patanjali Foods approves  ₹965 crore share buyback at 21% premium — runner-up: score 8, ₹965 cr share buyback premium
+- KEEP — Universal is bringing a Sphere venue to its Orlando Epic Universe park — runner-up: score 8, Universal Sphere venue investment
+- KEEP — UK inflation rate holds steady as cheaper fuel offsets higher food costs — runner-up: score 7, inflation metrics and consumer price index
+- KEEP — United Airlines taps former American exec Raja to run lucrative loyalty program — runner-up: score 7, lucrative mileage program leadership
+- KEEP — No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027 — runner-up: score 7, slow US auto sales forecast
+- KEEP — Meta brings Muse to India, taking on OpenAI and Google in the personal AI agent race — runner-up: score 7, Meta launches Muse AI agent
+- KEEP — al nassr — runner-up: score 6, club valuation and sponsorship deals
+- KEEP — What is happening to UK prices? — runner-up: score 6, price trends and monetary policy impact
+- KEEP — India's Russian oil imports drops to 7-month low in November on higher Mideast intake — runner-up: score 6, 7‑month low Russian oil imports
+- KEEP — American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing — runner-up: score 6, tighter status thresholds for flyers
+- KEEP — Tesco to test delivering groceries to shoppers’ homes by drone — runner-up: score 6, drone grocery delivery trial
+- KEEP — Dune: Part Three — runner-up: score 9, budget, VFX spend and box‑office forecast
+- KEEP — Avengers: Secret Wars — runner-up: score 9, massive budget and franchise revenue
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, box‑office totals and market share
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — The Lord of the Rings: The Hunt for Gollum — runner-up: score 7, production cost and streaming rights
+- KEEP — King (2026 film) — runner-up: score 6, studio budget and global release plan
