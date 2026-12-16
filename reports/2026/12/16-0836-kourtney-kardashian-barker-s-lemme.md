@@ -1,0 +1,84 @@
+# Kourtney Kardashian Barker's Lemme — 20261216-0836
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-16T03:06:45.651170+00:00
+- **Trend:** "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal" via feed
+- **Angle:** valuation and sale price
+
+## Every candidate fact and its checks
+- **TQG generated over $1.9bn of revenue in the year ending October 2026.**
+  - source: https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss
+  - FAIL `g_on_topic` — fact does not name the topic 'Kourtney Kardashian Barker's Lemme'
+
+## Sources fetched
+- Wikipedia (1511 words): https://en.wikipedia.org/w/index.php?title=Kourtney%20Kardashian&oldid=1389879226
+- BBC (285 words): https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss
+- The Hollywood Reporter (archived) (162 words): https://web.archive.org/web/20190407203549/http://www.hollywoodreporter.com/news/kardashians-earns-keep-154906
+- CNN (archived) (196 words): https://web.archive.org/web/20150613081410/http://edition.cnn.com/2009/SHOWBIZ/TV/12/14/kourtney.kardashian.baby/
+- Variety (330 words): https://variety.com/2022/tv/news/kardashians-season-2-pete-davidson-1235313523/
+- The Hollywood Reporter (archived) (161 words): https://web.archive.org/web/20230305113926/https://www.hollywoodreporter.com/tv/tv-news/kardashians-earns-keep-154906/
+- The Hollywood Reporter (archived) (1645 words): https://web.archive.org/web/20230622040510/https://www.hollywoodreporter.com/tv/tv-news/e-upfront-slate-more-kardashians-691219/
+- CNN (archived) (292 words): https://web.archive.org/web/20230619093757/https://www.cnn.com/2021/04/09/entertainment/kim-kardashian-hulu-show-soon-intl-scli/index.html
+
+## Topic decisions
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person.)
+- drop — Lee Majors — safety: UNSAFE (Individual person.)
+- drop — G20 — safety: UNSAFE (Political event involving politicians.)
+- drop — Raoni Metuktire — safety: UNSAFE (Individual person.)
+- drop — Warren Buffett — safety: UNSAFE (Individual person.)
+- drop — Patsy Ramsey — safety: UNSAFE (Individual person involved in crime.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — John Bennett Ramsey — safety: UNSAFE (Individual person involved in crime.)
+- drop — 2027 PDC World Darts Championship — angle score 4 < 6
+- drop — Anya Taylor-Joy — safety: UNSAFE (Individual person.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person.)
+- drop — Eetha — angle score 2 < 6
+- drop — 2026 G20 Miami summit — safety: UNSAFE (Involves politicians and political parties.)
+- drop — sabres — angle score 5 < 6
+- drop — américa - once caldas — angle score 4 < 6
+- drop — sylvester stallone — safety: UNSAFE (Topic is a person on their own.)
+- drop — bobby flay — safety: UNSAFE (Topic is a person on their own.)
+- drop — vinesh phogat — safety: UNSAFE (Person involved in ongoing court case.)
+- drop — jahiem white — safety: UNSAFE (Topic is a person on their own.)
+- drop — kaitlan collins — safety: UNSAFE (Person involved in political controversy.)
+- drop — frisco bowl 2026 — angle score 3 < 6
+- drop — matt rogers — safety: UNSAFE (Topic is a person on their own.)
+- drop — prabhas — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sainsbury's hit by data breach as spate of cyber incidents continues — angle score 5 < 6
+- drop — Sensex today | Stock Market Live Updates: Stock to buy today: Bharat Forge (₹1,981.60) — safety: UNSURE (classifier gave no answer)
+- drop — Farm organisations demand explanation for USTR statement that trade deal opens Indian market for American farmers — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Flat opening seen for cautious Indian stocks — angle score 5 < 6
+- drop — No platform fees, promises Rapido’s Ownly as it expands to more cities — angle score 5 < 6
+- drop — National Intelligence Test 2026: Helping students build the thinking skills needed for an AI-driven world — safety: UNSAFE (Involves students (minors) and educational testing.)
+- drop — ‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme — safety: UNSAFE (Involves regulatory controversy and compensation scheme.)
+- drop — London tube drivers’ strike called off after last-minute talks — safety: UNSAFE (Labor strike involves industrial action and potential disruption.)
+- drop — SNP stands in way of Burnham’s plan to water down UK electric vehicle target — safety: UNSAFE (Involves political parties and politicians.)
+- drop — The good, the bad and the absurd: What AI’s architects told us in 2026 — safety: UNSURE (Vague reference to individuals, unclear if specific people.)
+- drop — Tariff edge puts Indian textiles and apparels on stronger footing in US — angle score 5 < 6
+- drop — Sensex, Nifty flat after breakthrough in US-India trade negotiations — angle score 4 < 6
+- KEEP — Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal — PICKED: score 9, valuation and sale price
+- KEEP — Stellantis to pause production at 9 North American assembly plants to cut inventory — runner-up: score 9, inventory reduction and plant shutdown costs
+- KEEP — Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations — runner-up: score 9, patent loss impact on earnings
+- KEEP — Blackstone’s Mphasis stake sale comes amid a period of slower growth — runner-up: score 8, sale price versus growth outlook
+- KEEP — Stonebridge Targets C$1 Billion for Infrastructure Debt Fund — runner-up: score 8, fund size and targeted projects
+- KEEP — Trefoil Packaging raises Rs 300 crore from HealthKois and Edelweiss alternatives to drive capacity expansion and global growth — runner-up: score 8, fundraise amount and capacity plan
+- KEEP — Airbus to increase fuselage production in the U.S. with big North Carolina expansion — runner-up: score 8, expansion investment and output increase
+- KEEP — 401(k) — runner-up: score 7, asset size and outage impact
+- KEEP — Pay growth fails to outstrip price rises for first time in more than three years — runner-up: score 7, wage data vs inflation rates
+- KEEP — 360One Asset weighs minority stake in Synthimed Labs in pre-IPO round — runner-up: score 7, pre-IPO valuation and stake size
+- KEEP — UnitedHealth issues mixed 2027 outlook as it works on turnaround — runner-up: score 7, forecasted revenue and cost cuts
+- KEEP — Boeing to cut more than 800 workers in Washington state — runner-up: score 7, layoff numbers and cost savings
+- KEEP — Tesco plans grocery deliveries by drone — runner-up: score 6, investment in drone logistics
+- KEEP — Millions of drivers face possible payment delays after car finance compensation scheme axed — runner-up: score 6, impact on loan repayments
+- KEEP — Asian stocks decline on Fed, AI trade concerns: Markets wrap — runner-up: score 6, market indices and AI sector exposure
+- KEEP — BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production — runner-up: score 6, demand timeline and investment plan
+- KEEP — Dune: Part Three — runner-up: score 9, massive budget and franchise box office
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, record box office totals
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs projected box office
+- KEEP — Avengers: Secret Wars — runner-up: score 8, budget, merchandising, box office
+- KEEP — The Lord of the Rings: The Hunt for Gollum — runner-up: score 7, production cost and streaming rights
+- KEEP — King (2026 film) — runner-up: score 6, studio budget and international sales
