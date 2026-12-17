@@ -1,0 +1,105 @@
+# Poundland — 20261217-1558
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-17T10:28:04.820476+00:00
+- **Trend:** "Poundland rescued in last-minute deal that will save more than 10,000 jobs" via feed
+- **Angle:** acquisition value and job preservation
+
+## Every candidate fact and its checks
+- **In 2025, Gordon Brothers bought Poundland for a nominal one pound sterling.**
+  - source: https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In 2026, Poundland filed a notice of intention to appoint administrators, putting 12,000 jobs at risk.**
+  - source: https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In 2026, £50m in Poundland's bank accounts was frozen by Gordon Brothers.**
+  - source: https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - FAIL `b_claim_in_quote` — numbers not in quote: ['2026']
+- **In 2026, the owners released £10m in funding for Poundland.**
+  - source: https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+  - FAIL `b_claim_in_quote` — numbers not in quote: ['2026']
+
+## Sources fetched
+- Wikipedia (3975 words): https://en.wikipedia.org/w/index.php?title=Poundland&oldid=1392042060
+- BBC (536 words): https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss
+- The Guardian (789 words): https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs
+- The Guardian (1063 words): https://www.theguardian.com/business/2008/dec/06/poundland-recession-creditcrunch
+- The Guardian (292 words): https://www.theguardian.com/business/2010/may/04/poundland-sold-private-equity-deal
+- The Guardian (446 words): https://www.theguardian.com/business/2014/mar/12/poundland-pets-at-home-float-share-price-ipo
+- The Guardian (525 words): https://www.theguardian.com/business/nils-pratley-on-finance/2016/jul/13/poundlands-bid-decision-is-fine-but-please-dont-use-brexit-as-the-excuse
+- The Guardian (2277 words): https://www.theguardian.com/lifeandstyle/2009/aug/04/poundland
+
+## Topic decisions
+- drop — Ah Meng — safety: UNSAFE (Involves a private individual.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Anna's Archive — safety: UNSAFE (Involves piracy and legal controversies.)
+- drop — Bucky Irving — safety: UNSAFE (Person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Jeff Bezos — safety: UNSAFE (Person on their own.)
+- drop — Robert Downey Jr. — safety: UNSAFE (Person on their own.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Killing of Alex Pretti — safety: UNSAFE (Involves death and crime.)
+- drop — Patsy Ramsey — safety: UNSAFE (Involves crime and private individual.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Involves crime and private individual.)
+- drop — Anna Anderson — safety: UNSAFE (Involves a private individual.)
+- drop — Eetha — safety: UNSAFE (Involves a private individual.)
+- drop — G20 — safety: UNSAFE (Involves politicians and political parties.)
+- drop — James McConnell (footballer, born 2004) — safety: UNSAFE (Topic is a person on their own.)
+- drop — ipl auction 2027 auction players — tried: only 0 usable news source(s)
+- drop — anna archive library — safety: UNSAFE (Involves crime and piracy.)
+- drop — joel embiid mavericks 76ers trade — safety: UNSAFE (Topic is a person on their own.)
+- drop — ny islanders — angle score 3 < 6
+- drop — india national cricket team vs sri lanka national cricket team — angle score 4 < 6
+- drop — kn654 — safety: UNSAFE (Involves gambling and lottery.)
+- drop — arosa sc vs atlético madrid — angle score 3 < 6
+- drop — chipotle — no business angle returned
+- drop — hugh weibgen — safety: UNSAFE (Topic is a person on their own.)
+- drop — udin — safety: UNSAFE (Involves crime and drug smuggling.)
+- drop — shama sinha — safety: UNSAFE (Topic is a person on their own.)
+- drop — joanna garland — safety: UNSAFE (Topic is a person on their own.)
+- drop — on — safety: UNSAFE (Involves politicians and political parties.)
+- drop — clavicular — safety: UNSAFE (Topic is a person on their own.)
+- drop — from season 5 — angle score 2 < 6
+- drop — cain velasquez — safety: UNSAFE (Topic is a person on their own.)
+- drop — keke palmer — safety: UNSAFE (Topic is a person on their own.)
+- drop — My £83 a year pension forecast was a shock - it's never too late to start saving — angle score 2 < 6
+- drop — India needs to be first priority for EU: Greek PM Mitsotakis on inking of India-EU FTA — safety: UNSAFE (Involves a politician and international trade politics.)
+- drop — Sensex today | Stock Market Live Updates: Sensex, Nifty trim losses on banking support; remain in the red — angle score 3 < 6
+- drop — Bank cash deficit hits near 2-year high on advance tax outflows — angle score 5 < 6
+- drop — Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next? — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Amazon Pay India CEO Vikas Bansal quits to pursue opportunities outside company — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Citi's Kaustubh Kulkarni to head Asia South business — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Has the oil industry cracked the Hormuz chokepoint? — safety: UNSAFE (Involves geopolitical conflict and war risks.)
+- drop — Zydus Lifesciences receives USFDA EIR for Ahmedabad plant — angle score 5 < 6
+- drop — United Airlines taps former American exec Raja to run lucrative loyalty program — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Burnham to offer free travel for teenagers and bring England buses under public control in 10-year plan — safety: UNSAFE (Involves a politician and political policy.)
+- drop — Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant — safety: UNSAFE (Involves toxic fumes and safety hazards.)
+- KEEP — Poundland rescued in last-minute deal that will save more than 10,000 jobs — PICKED: score 8, acquisition value and job preservation
+- KEEP — No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027 — runner-up: score 8, forecasted slowdown cuts automaker market share
+- KEEP — ACME Group and Japan-based Mitsubishi Gas ink pact for green methanol project — runner-up: score 7, project investment and methanol market
+- KEEP — A $2 billion trail of unfulfilled deals. Now, a €3 billion SpiceJet promise — runner-up: score 7, unfulfilled deals and airline financing
+- KEEP — Indian banks face worst cash crunch in 21 months on tax outflows — runner-up: score 7, tax outflows draining bank liquidity
+- KEEP — Poundland sold to little-known Blackburn property investor, saving 10,000 jobs — runner-up: score 7, sale secures jobs, reveals valuation
+- KEEP — India-EU FTA brings competition, export opportunities for Indian winemakers — runner-up: score 6, export opportunities and market share
+- KEEP — UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live — runner-up: score 6, potential rate hike impacts utility financing
+- KEEP — List of highest-grossing Indian films — runner-up: score 9, all-time Indian box office rankings
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, production cost vs franchise earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 8, Marvel franchise revenue potential
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, prize fund and sponsorship
+- KEEP — Ramayana (2026 film) — runner-up: score 6, budget and Indian box office
+- KEEP — King (2026 film) — runner-up: score 6, production cost and streaming rights
