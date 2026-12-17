@@ -1,0 +1,96 @@
+# Oracle-OpenAI — 20261218-0125
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-17T19:55:42.798327+00:00
+- **Trend:** "US approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project" via feed
+- **Angle:** massive $165bn AI data centre pipeline
+
+## Every candidate fact and its checks
+- **In April 2025, OpenAI raised $40 billion at a $300 billion post‑money valuation.**
+  - source: https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+  - FAIL `g_on_topic` — fact does not name the topic 'Oracle-OpenAI'
+- **In July 2025, the company reported annualized revenue of $12 billion.**
+  - source: https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+  - FAIL `g_on_topic` — fact does not name the topic 'Oracle-OpenAI'
+- **In February 2026, OpenAI raised $110 billion at a $730 billion valuation.**
+  - source: https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+  - FAIL `g_on_topic` — fact does not name the topic 'Oracle-OpenAI'
+- **In April 2026, OpenAI closed a funding round of $122 billion in committed capital at a post‑money valuation of $852 billion.**
+  - source: https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+  - FAIL `g_on_topic` — fact does not name the topic 'Oracle-OpenAI'
+- **According to financial statements reported in June 2026, OpenAI recorded an operating loss of US$20.92 billion in 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+  - FAIL `g_on_topic` — fact does not name the topic 'Oracle-OpenAI'
+
+## Sources fetched
+- Wikipedia (9372 words): https://en.wikipedia.org/w/index.php?title=OpenAI&oldid=1391595510
+- Mint (1079 words): https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html
+- The Guardian (858 words): https://www.theguardian.com/technology/2019/feb/14/elon-musk-backed-ai-writes-convincing-news-fiction
+- CNBC (394 words): https://www.cnbc.com/2023/01/23/microsoft-announces-multibillion-dollar-investment-in-chatgpt-maker-openai.html
+- The Verge (archived) (587 words): https://web.archive.org/web/20190723011910/https://www.theverge.com/2019/7/22/20703578/microsoft-openai-investment-partnership-1-billion-azure-artificial-general-intelligence-agi
+- CNBC (archived) (378 words): https://web.archive.org/web/20230123154020/https://www.cnbc.com/2023/01/23/microsoft-announces-multibillion-dollar-investment-in-chatgpt-maker-openai.html
+- The Guardian (archived) (852 words): https://web.archive.org/web/20190214173112/https://www.theguardian.com/technology/2019/feb/14/elon-musk-backed-ai-writes-convincing-news-fiction
+- BBC (408 words): https://www.bbc.com/news/technology-64546299
+
+## Topic decisions
+- drop — Ah Meng — safety: UNSAFE (Involves a private individual.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Anna's Archive — safety: UNSAFE (Involves piracy and legal controversies.)
+- drop — Bucky Irving — safety: UNSAFE (Person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Jeff Bezos — safety: UNSAFE (Person on their own.)
+- drop — Robert Downey Jr. — safety: UNSAFE (Person on their own.)
+- drop — Killing of Jacky Jie Cai Liang — safety: UNSAFE (Involves death and crime.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Killing of Alex Pretti — safety: UNSAFE (Involves death and crime.)
+- drop — Patsy Ramsey — safety: UNSAFE (Involves crime and private individual.)
+- drop — John Bennett Ramsey — safety: UNSAFE (Involves crime and private individual.)
+- drop — Anna Anderson — safety: UNSAFE (Involves a private individual.)
+- drop — Eetha — safety: UNSAFE (Involves a private individual.)
+- drop — G20 — safety: UNSAFE (Involves politicians and political parties.)
+- drop — James McConnell (footballer, born 2004) — safety: UNSAFE (Topic is a person on their own.)
+- drop — real ávila vs real madrid — angle score 3 < 6
+- drop — real ávila - real madrid — angle score 3 < 6
+- drop — panathinaikos vs brighton — angle score 4 < 6
+- drop — dubai capitals vs mi emirates standings — angle score 2 < 6
+- drop — fleetwood vs everton — angle score 4 < 6
+- drop — kawhi leonard — safety: UNSAFE (Topic is a person on their own.)
+- drop — atalanta vs mjällby — angle score 4 < 6
+- drop — lucknow temperature — angle score 0 < 6
+- drop — khloé kardashian — safety: UNSAFE (Topic is a person on their own.)
+- drop — npr — safety: UNSAFE (News organization, not a business product.)
+- drop — chris murphy — safety: UNSAFE (Involves a politician.)
+- drop — gulmarg temperature — angle score 0 < 6
+- drop — ajax vs getafe — angle score 4 < 6
+- drop — europa conference league — angle score 5 < 6
+- drop — pak vs wi women — angle score 5 < 6
+- drop — messi — safety: UNSAFE (Involves crime and ongoing court case.)
+- drop — mercor — safety: UNSAFE (Involves cyberattack and hacking incident.)
+- drop — Poundland rescued in last-minute deal that will save more than 10,000 jobs — no verifiable fact in the last 24 h; resting
+- drop — Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing — safety: UNSAFE (Involves crime (smuggling) and political figure.)
+- drop — My £83 a year pension forecast was a shock - it's never too late to start saving — safety: UNSAFE (Involves a private individual.)
+- drop — US sees first net population outflow in 72 years as immigration crackdown takes toll — safety: UNSAFE (Involves political policy and immigration crackdown.)
+- drop — Anthropic launches Claude dictation tool, adds live translation and expands language support — angle score 3 < 6
+- drop — New York City moves to regulate Amazon deliveries as company threatens new fees — angle score 4 < 6
+- drop — Anglo Faces Fine, Legal Fallout Over Mine Pollution in Chile — safety: UNSAFE (Involves ongoing legal cases and pollution.)
+- drop — Aditya Birla Group, Times of India consortium completes RCB acquisition — angle score 3 < 6
+- drop — Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say — safety: UNSAFE (Involves private individuals in business talks.)
+- drop — Indian banks face worst cash crunch in 21 months on tax outflows — angle score 4 < 6
+- drop — Has the oil industry cracked the Hormuz chokepoint? — safety: UNSAFE (Involves geopolitical tensions and war risks.)
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 2 < 6
+- drop — Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise — angle score 3 < 6
+- drop — Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains — angle score 2 < 6
+- KEEP — US approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project — PICKED: score 9, massive $165bn AI data centre pipeline
+- KEEP — TikTok fined €1.9bn and told to stop 'addictive features' — runner-up: score 8, record fine for addictive features
+- KEEP — Anjali Labtech secures Rs 330 cr from anchor investors; Rs 1,100-cr IPO opens on Dec 18 — runner-up: score 7, large anchor funding and upcoming IPO
+- KEEP — Anthropic offers $100 million to test AI-generated biological research discoveries — runner-up: score 7, million-dollar AI research testing grant
+- KEEP — Cashfree holds talks with Paytm, investors for stake sale at $250 million valuation — runner-up: score 7, stake sale at $250m valuation
+- KEEP — vox machina fifth season preview — runner-up: score 6, streaming platform licensing fee
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget vs worldwide box office
+- KEEP — Dune: Part Three — runner-up: score 9, production cost and franchise earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 9, studio investment and global ticket sales
+- KEEP — List of highest-grossing Indian films — runner-up: score 8, cumulative box office totals
+- KEEP — Ramayana (2026 film) — runner-up: score 7, production budget and Indian box office
+- KEEP — King (2026 film) — runner-up: score 7, budget and expected global revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and broadcast rights
