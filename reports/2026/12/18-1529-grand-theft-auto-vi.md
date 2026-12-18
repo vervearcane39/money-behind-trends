@@ -1,0 +1,87 @@
+# Grand Theft Auto VI — 20261218-1529
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-18T09:59:52.278708+00:00
+- **Trend:** "Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live" via feed
+- **Angle:** GTA VI sales boost retail turnover
+
+## Every candidate fact and its checks
+- **34 employees were dismissed in October 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=Grand%20Theft%20Auto%20VI&oldid=1392100310
+  - FAIL `g_on_topic` — fact does not name the topic 'Grand Theft Auto VI'
+- **the game won eight of the nine accolades at the 2026 Game Awards.**
+  - source: https://en.wikipedia.org/w/index.php?title=Grand%20Theft%20Auto%20VI&oldid=1392100310
+  - FAIL `g_on_topic` — fact does not name the topic 'Grand Theft Auto VI'
+
+## Sources fetched
+- Wikipedia (9311 words): https://en.wikipedia.org/w/index.php?title=Grand%20Theft%20Auto%20VI&oldid=1392100310
+- The Guardian (1778 words): https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates
+- BBC (374 words): https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss
+- The Guardian (555 words): https://www.theguardian.com/games/live/2026/aug/27/grand-theft-auto-vis-long-overdue-gameplay-reveal-as-it-happens
+- BBC (827 words): https://www.bbc.com/news/articles/c3d7exngd5no
+- BBC (archived) (746 words): https://web.archive.org/web/20260828074444/https://www.bbc.com/news/articles/c3d7exngd5no
+- The Guardian (2046 words): https://www.theguardian.com/games/2026/nov/18/grand-theft-auto-vi-gta-6-review-playstation-rockstar
+- BBC (622 words): https://www.bbc.com/news/articles/cw8r75xm8v4po
+
+## Topic decisions
+- drop — Anna's Archive — safety: UNSAFE (Involves piracy and copyright infringement.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Ah Meng — safety: UNSAFE (Involves animal death and controversy.)
+- drop — Howard Lutnick — safety: UNSAFE (Topic is a private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Library Genesis — safety: UNSAFE (Involves piracy and copyright infringement.)
+- drop — Harvest now, decrypt later — safety: UNSAFE (Involves cybersecurity and potential crime.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a private individual.)
+- drop — Sara Duterte — safety: UNSAFE (Topic is a politician.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — Bucky Irving — safety: UNSAFE (Topic is a private individual.)
+- drop — Robert Downey Jr. — safety: UNSAFE (Topic is a private individual.)
+- drop — Tommy Tuberville — safety: UNSAFE (Topic is a private individual.)
+- drop — Asa Tribe — safety: UNSAFE (Involves communal or caste issues.)
+- drop — Patsy Ramsey — safety: UNSAFE (Private individual involved in crime.)
+- drop — House of Lords — safety: UNSAFE (Political institution and politicians.)
+- drop — clat result 2027 — angle score 1 < 6
+- drop — dolton mayor tiffany henyard — safety: UNSAFE (Politician involved in crime and court cases.)
+- drop — madeleine frank reeves — safety: UNSAFE (Private individual involved in legal allegations.)
+- drop — olivia munn — safety: UNSAFE (Person on their own.)
+- drop — owen wilson — safety: UNSAFE (Person on their own.)
+- drop — gambit doomsday — angle score 2 < 6
+- drop — xqc — safety: UNSAFE (Person on their own (influencer).)
+- drop — andrew garfield — safety: UNSAFE (Person on their own.)
+- drop — cillian murphy — safety: UNSAFE (Person on their own.)
+- drop — hugh jackman — safety: UNSAFE (Person on their own.)
+- drop — Why some cyclists run red lights - and what could stop them — safety: UNSAFE (Involves accidents and traffic violations.)
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and cyber-attacks.)
+- drop — Japan lifts interest rate again, ending the year with most hikes since 1989 — angle score 4 < 6
+- drop — Crypto thefts soar past $9bn to new high, researchers say — safety: UNSAFE (Involves crime and theft.)
+- drop — DHL Supply Chain to add 2 million sq ft of warehousing space annually in India; invests ₹700-800 crore a year — tried: no clean topic name for a news headline
+- drop — 20 Stocks to watch, Dec 17: BSE, E2E Networks, ICICI Bank, Shalimar Paints, KEC International — angle score 3 < 6
+- drop — Sensex today | Stock Market Live Updates: Sensex up 250 pts, Nifty near 25,770; BSE shares jump 9% — angle score 3 < 6
+- drop — Truecaller to acquire AI call assistant maker TaskGenie — angle score 4 < 6
+- drop — IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India — angle score 5 < 6
+- drop — Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push — angle score 5 < 6
+- drop — Bharat Forge taps ex-HAL, DRDO experts to build India's fifth-generation fighter jet — safety: UNSAFE (Involves defense industry and military hardware development.)
+- drop — India weighs $3.6 billion plan to get airlines buy locally made smaller jets — safety: UNSAFE (Government policy involving defense/aviation procurement.)
+- drop — Central Board of RBI reviews global, domestic economic situation at 626th meet — angle score 2 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 4 < 6
+- drop — Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise — angle score 5 < 6
+- drop — Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains — angle score 3 < 6
+- drop — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free — safety: UNSAFE (Involves labor exploitation and potential criminal activity.)
+- drop — Traffic on UK roads expected to peak on Friday as Christmas getaway begins — angle score 2 < 6
+- drop — Britain hit by more than 100 cyber-attacks a week, watchdog says — safety: UNSAFE (Involves cybercrime and national security threats.)
+- KEEP — Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live — PICKED: score 9, GTA VI sales boost retail turnover
+- KEEP — Sillverton Industries IPO subscribed 4 times, Svatantra Microfin issue crosses 1x on final day — runner-up: score 8, IPO subscription multiples and capital raised
+- KEEP — Prozo raises  ₹330 crore from L Catterton, Oister Global — runner-up: score 8, fundraising amount and investors
+- KEEP — Indian, Chinese refiners seek to loosen terms in Gulf oil contracts — runner-up: score 8, Gulf oil pricing renegotiation
+- KEEP — Grand Theft Auto VI release boosts UK retail sales — runner-up: score 7, retail uplift and game sales
+- KEEP — Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say — runner-up: score 7, Potential airline joint venture valuation
+- KEEP — Bank of England leaves interest rates on hold at 4% — runner-up: score 7, Rate hold impacts borrowing costs
+- KEEP — Indian banks face worst cash crunch in 21 months on tax outflows — runner-up: score 6, Tax outflows strain bank liquidity
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs box office potential
+- KEEP — Avengers: Secret Wars — runner-up: score 8, production cost and franchise earnings
+- KEEP — Dune: Part Three — runner-up: score 8, massive budget and sequel revenue
+- KEEP — Ramayana (2026 film) — runner-up: score 7, Indian epic budget and box office
+- KEEP — Survivor 51 — runner-up: score 6, prize money and advertising revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize pool and ticket sales
