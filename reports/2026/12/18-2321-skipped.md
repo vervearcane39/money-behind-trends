@@ -1,0 +1,67 @@
+# Skipped slot — 20261218-2321
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-18T17:51:26.630208+00:00
+
+## Topic decisions
+- drop — Anna's Archive — safety: UNSAFE (Involves copyright infringement and piracy.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Ah Meng — safety: UNSAFE (Involves animal death and controversy.)
+- drop — Howard Lutnick — safety: UNSAFE (Topic is a private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Library Genesis — safety: UNSAFE (Involves copyright infringement and piracy.)
+- drop — Harvest now, decrypt later — safety: UNSAFE (Involves cybersecurity and potential crime.)
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a private individual.)
+- drop — Survivor 51 — angle score 5 < 6
+- drop — Sara Duterte — safety: UNSAFE (Topic is a politician.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — Bucky Irving — safety: UNSAFE (Topic is a private individual.)
+- drop — Robert Downey Jr. — safety: UNSAFE (Topic is a private individual.)
+- drop — Tommy Tuberville — safety: UNSAFE (Topic is a private individual.)
+- drop — Asa Tribe — safety: UNSAFE (Communal or caste issues.)
+- drop — Patsy Ramsey — safety: UNSAFE (Private individual involved in crime.)
+- drop — House of Lords — safety: UNSAFE (Political institution and politicians.)
+- drop — security clearance scheme — safety: UNSAFE (Crime and national security.)
+- drop — rehan ahmed — safety: UNSAFE (Person on their own.)
+- drop — prince william — safety: UNSAFE (Person on their own.)
+- drop — hassan khan — safety: UNSAFE (Person on their own.)
+- drop — blackhawks vs senators — angle score 5 < 6
+- drop — frosinone - lazio — angle score 3 < 6
+- drop — sukesh chandrasekhar — safety: UNSAFE (Private individual and crime.)
+- drop — phil salt — safety: UNSAFE (Person on their own.)
+- drop — venu srinivasan — safety: UNSAFE (Private individual and court case.)
+- drop — travis head psl — safety: UNSAFE (Person on their own.)
+- drop — pat murphy — safety: UNSAFE (Person on their own.)
+- drop — cártel de jalisco nueva generación — safety: UNSAFE (Crime and drug trafficking.)
+- drop — sinkhole brooklyn — safety: UNSAFE (Disaster and accident.)
+- drop — uic basketball — angle score 2 < 6
+- drop — ming tsai — safety: UNSAFE (Person and death.)
+- drop — Cartel of building firms overcharged for schools and hospitals, regulator says — safety: UNSAFE (Crime and corruption.)
+- drop — Huge demand for Grand Theft Auto VI drives up shop sales — tried: no clean topic name for a news headline
+- drop — Why some cyclists run red lights - and what could stop them — safety: UNSAFE (Involves traffic violations and potential accidents.)
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and cybersecurity threats.)
+- drop — Japan lifts interest rate again, ending the year with most hikes since 1989 — angle score 1 < 6
+- drop — Crop insurance pilot launched in 4 states, claims to be paid on losses of each policy holder-farmer — angle score 2 < 6
+- drop — Letters to the Editor dated December 18, 2026 — safety: UNSURE (Content unknown, could contain unsafe topics.)
+- drop — Canada commits $250 billion investment in India over 15 years under CEPA: Goyal — safety: UNSAFE (Involves politicians and government policy.)
+- drop — Govt plans an overhaul of airport allocations to facilitate new airlines — safety: UNSAFE (Involves government policy and regulation.)
+- drop — Inside Tripura job fair: Swiggy, Jio among 50+ firms at Kaushal Mahotsav; 5,000+ jobs expected — check key recruiters — angle score 2 < 6
+- drop — Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a  ₹600 crore Kwality Wall’s deal — safety: UNSAFE (Topic is a private individual.)
+- drop — Meet Daniela Amodei: Anthropic co-founder is now America’s richest self-made woman with $32.8 billion net worth — safety: UNSAFE (Topic is a private individual.)
+- drop — Pernod Ricard, Diageo &amp; other giants resist Indian demands to reveal Scotch secrets on labels — safety: UNSAFE (Involves government regulatory demands.)
+- drop — Govt to co-invest with venture capital firms in chip startups under Semicon 2.0 — safety: UNSAFE (Involves government policy and investment.)
+- drop — India mulls easing airport slot rules for new airlines: Report — safety: UNSAFE (Involves government regulatory changes.)
+- drop — Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw — safety: UNSAFE (Involves a politician.)
+- drop — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — tried: no clean topic name for a news headline
+- drop — Nike misses earnings and revenue estimates as sales drop in all key markets — tried: no clean topic name for a news headline
+- KEEP — playstation plus — PICKED: score 7, subscriber count and revenue
+- KEEP — SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks — runner-up: score 7, venture capital raise amount
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 7, partnership revenue boost
+- KEEP — 75,000 units gone in two months: Vijay Deverakonda’s skincare brand Unhype races to restock, eyes quick commerce — runner-up: score 6, units sold and revenue
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs opening weekend
+- KEEP — Avengers: Secret Wars — runner-up: score 8, production cost and franchise revenue
+- KEEP — Dune: Part Three — runner-up: score 7, sequels budget and box office
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and regional box office
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, total prize pool and sponsorship
