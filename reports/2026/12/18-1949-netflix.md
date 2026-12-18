@@ -1,0 +1,100 @@
+# Netflix — 20261218-1949
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-18T14:19:13.790118+00:00
+- **Trend:** "netflix" via google_trends (US)
+- **Angle:** Netflix pays billions for FIFA rights
+
+## Every candidate fact and its checks
+- **Fox attracted record audiences for the 2026 tournament, with around 40m viewers in America watching the final in 2026.**
+  - source: https://www.bbc.com/sport/football/articles/cmy9771elvwjo
+  - FAIL `g_on_topic` — fact does not name the topic 'Netflix'
+- **The streamer’s budget could hit $18.9 billion by 2025.**
+  - source: https://variety.com/2021/digital/news/netflix-content-spending-2021-amortized-1235072612/
+  - FAIL `g_on_topic` — fact does not name the topic 'Netflix'
+- **Netflix had 325 million paid memberships in more than 190 countries as of 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Netflix&oldid=1392221365
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Netflix&oldid=1392221365
+  - FAIL `b_claim_in_quote` — names not in quote: ['netflix']
+- **Netflix was the 22nd most-visited website in the world as of 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Netflix&oldid=1392221365
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Netflix&oldid=1392221365
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - PASS `c_corroborated` — https://www.bbc.com/sport/football/articles/cmy9771elvwjo
+  - FAIL `d_verifier` — verdict 'NOT_SUPPORTED': Excerpt B is about the 2026 World Cup and Fox broadcasting; it does not confirm Netflix's website ranking.
+
+## Sources fetched
+- Wikipedia (12803 words): https://en.wikipedia.org/w/index.php?title=Netflix&oldid=1392221365
+- BBC (296 words): https://www.bbc.com/sport/football/articles/cmy9771elvwjo
+- Variety (338 words): https://variety.com/2019/tv/news/netflix-more-2019-originals-than-entire-tv-industry-in-2005-1203441709/
+- Variety (488 words): https://variety.com/2021/digital/news/netflix-content-spending-2021-amortized-1235072612/
+- The Hollywood Reporter (archived) (933 words): https://web.archive.org/web/20130825083624/http://www.hollywoodreporter.com/news/netflix-ted-sarandos-discusses-disney-deal-398156
+- Variety (494 words): https://variety.com/2014/tv/awards/golden-globes-brooklyn-nine-nine-nabs-upset-tv-comedy-wins-1201050849/
+- Variety (379 words): https://variety.com/2017/film/news/sundance-icarus-russian-doping-1201968509/
+- Variety (1242 words): https://variety.com/2021/film/news/sag-awards-2021-netflix-the-crown-trial-of-the-chicago-7-ma-raineys-black-bottom-1234944064/
+
+## Topic decisions
+- drop — Anna's Archive — safety: UNSAFE (Involves copyright infringement and piracy.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minors.)
+- drop — Ah Meng — safety: UNSAFE (Involves animal death and controversy.)
+- drop — Howard Lutnick — safety: UNSAFE (Topic is a private individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Library Genesis — safety: UNSAFE (Involves copyright infringement and piracy.)
+- drop — Harvest now, decrypt later — safety: UNSAFE (Involves cybersecurity and potential crime.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Jeff Bezos — safety: UNSAFE (Topic is a private individual.)
+- drop — Survivor 51 — angle score 4 < 6
+- drop — Sara Duterte — safety: UNSAFE (Topic is a politician.)
+- drop — XXXX (beer) — angle score 1 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a private individual.)
+- drop — Bucky Irving — safety: UNSAFE (Topic is a private individual.)
+- drop — Robert Downey Jr. — safety: UNSAFE (Topic is a private individual.)
+- drop — Tommy Tuberville — safety: UNSAFE (Topic is a private individual.)
+- drop — Asa Tribe — safety: UNSAFE (Involves communal or caste issues.)
+- drop — Patsy Ramsey — safety: UNSAFE (Private individual involved in crime.)
+- drop — House of Lords — safety: UNSAFE (Political institution and politicians.)
+- drop — india cricket match — angle score 3 < 6
+- drop — hbomax — angle score 3 < 6
+- drop — jeremiah smith reacts teammate exit — safety: UNSAFE (Private individual on their own.)
+- drop — magistrate — safety: UNSAFE (Ongoing court case and legal controversy.)
+- drop — cbc kids — safety: UNSAFE (Involves minors.)
+- drop — stranger things — angle score 4 < 6
+- drop — denny hamlin — safety: UNSAFE (Private individual on their own.)
+- drop — cilia flores — safety: UNSAFE (Private individual and ongoing court case.)
+- drop — Cartel of building firms overcharged for schools and hospitals, regulator says — safety: UNSAFE (Involves crime and corruption.)
+- drop — Why some cyclists run red lights - and what could stop them — safety: UNSAFE (Involves accidents and safety.)
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and hacking.)
+- drop — Japan lifts interest rate again, ending the year with most hikes since 1989 — safety: UNSAFE (Political and economic policy.)
+- drop — Keralam Bamboo Fest highlights potential of bamboo as alternative to plastic — angle score 2 < 6
+- drop — India, UK working to put Scotch duty dispute to rest — angle score 5 < 6
+- drop — IRDAI slaps ₹1 crore fine on India First Life Insurance — angle score 5 < 6
+- drop — ‘Most uncertain December of my career': Microsoft engineer shares concerns over team roles as colleagues accept VEO — angle score 2 < 6
+- drop — Kwality Wall’s CEO: Missing India is like missing the Avengers movie — angle score 5 < 6
+- drop — Meet Sunny Gupta: Chandigarh-born ex-IBM coder who sold Apptio to his former employer for  ₹40,000 crore — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Who is Sanjay Khanna? Aviation veteran with 30 years of experience appointed Noida International Airport CEO — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Pernod Ricard, Diageo &amp; other giants resist Indian demands to reveal Scotch secrets on labels — no business angle returned
+- drop — India mulls easing airport slot rules for new airlines: Report — angle score 4 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 3 < 6
+- drop — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free — safety: UNSAFE (Involves labor exploitation and crime.)
+- drop — Britain has ‘a household financial resilience problem’ as insolvencies rise – business live — angle score 5 < 6
+- drop — Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf — safety: UNSAFE (Involves crime and corruption allegations.)
+- KEEP — netflix — PICKED: score 9, Netflix pays billions for FIFA rights
+- KEEP — Adani Group to invest over ₹50,000 crore in green energy in West Bengal — runner-up: score 9, Adani green energy investment magnitude
+- KEEP — Console demand for GTA 6 drives up  shop sales — runner-up: score 8, GTA 6 console pre-order revenue
+- KEEP — Nike misses earnings and revenue estimates as sales drop in all key markets — runner-up: score 8, Nike sales slump across key markets
+- KEEP — SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks — runner-up: score 7, Savitar Series funding round
+- KEEP — Govt to co-invest with venture capital firms in chip startups under Semicon 2.0 — runner-up: score 7, Semicon 2.0 venture funding plan
+- KEEP — Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw — runner-up: score 7, New semiconductor material plants investment
+- KEEP — Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall — runner-up: score 7, GTA VI drives UK retail sales boost
+- KEEP — gulf giants vs dubai capitals players — runner-up: score 6, ILT20 franchise valuation and prize
+- KEEP — world chess — runner-up: score 6, Chess betting market revenue
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 6, Uber Eats boost to Olive Garden sales
+- KEEP — Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise — runner-up: score 6, Stellantis denies capital raise, shares recover
+- KEEP — Avengers: Doomsday — runner-up: score 8, Marvel blockbuster budget vs expected box office
+- KEEP — Avengers: Secret Wars — runner-up: score 8, Marvel franchise revenue potential
+- KEEP — Dune: Part Three — runner-up: score 8, Epic sequel production cost and earnings
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, Darts championship prize fund
