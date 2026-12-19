@@ -1,0 +1,73 @@
+# Essar Ports — 20261220-0046
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-19T19:16:26.710928+00:00
+- **Trend:** "Essar Ports wins bid to develop  ₹8,000 crore India's largest multi-modal logistics hub in Greater Noida" via feed
+- **Angle:** ₹8,000 cr logistics hub development
+
+## Sources fetched
+- Mint (500 words): https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html
+- The Indian Express (505 words): https://indianexpress.com/article/business/essar-ports-dadri-logistics-hub-greater-noida-11013048/
+
+## Topic decisions
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death and crime.)
+- drop — Deaths in 2026 — safety: UNSURE (classifier gave no answer)
+- drop — Harvest now, decrypt later — safety: UNSAFE (Involves crime.)
+- drop — Jeff Bezos — safety: UNSAFE (Person on their own.)
+- drop — Luigi Mangione — safety: UNSAFE (Person involved in crime.)
+- drop — Anna's Archive — safety: UNSURE (classifier gave no answer)
+- drop — XXXX (beer) — safety: UNSAFE (Adult content.)
+- drop — TamilRockers — safety: UNSAFE (Involves crime.)
+- drop — Ah Meng — safety: UNSURE (classifier gave no answer)
+- drop — Howard Lutnick — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Anya Taylor-Joy — safety: UNSAFE (Person on their own.)
+- drop — Dune (2021 film) — no verifiable fact in the last 24 h; resting
+- drop — Secret Wars — safety: UNSAFE (Involves war.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual, former executive.)
+- drop — tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california. — safety: UNSAFE (Natural disaster, earthquakes.)
+- drop — weather forecast — safety: UNSAFE (Severe storms, flooding, disaster.)
+- drop — timothee chalamet — safety: UNSAFE (Person on their own.)
+- drop — roma vs juventus — angle score 3 < 6
+- drop — ryan seacrest — safety: UNSAFE (Person on their own.)
+- drop — roma - juventus — angle score 3 < 6
+- drop — barcelona vs real sociedad — angle score 3 < 6
+- drop — strait of hormuz — safety: UNSAFE (War, attacks, geopolitical conflict.)
+- drop — ac milan — angle score 3 < 6
+- drop — mbappe — safety: UNSAFE (Person on their own.)
+- drop — florian wirtz — safety: UNSAFE (Person on their own.)
+- drop — chris evans — safety: UNSAFE (Person on their own.)
+- drop — luke hughes — safety: UNSAFE (Person on their own.)
+- drop — st bonaventure basketball — angle score 2 < 6
+- drop — malik willis — safety: UNSAFE (Person on their own.)
+- drop — qazi — safety: UNSAFE (Person on their own.)
+- drop — mateus fernandes — safety: UNSAFE (Person on their own.)
+- drop — dominic solanke — safety: UNSAFE (Person on their own.)
+- drop — Cartel of building firms overcharged for schools and hospitals, regulator says — safety: UNSAFE (Involves crime and regulatory fraud allegations.)
+- drop — Huge demand for Grand Theft Auto VI drives up shop sales — tried: no clean topic name for a news headline
+- drop — Why some cyclists run red lights - and what could stop them — safety: UNSAFE (Involves traffic violations and potential accidents.)
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and cybersecurity threats.)
+- drop — Japan lifts interest rate again, ending the year with most hikes since 1989 — angle score 2 < 6
+- drop — MA Siddique to be Tamil Nadu’s next Chief Secretary — safety: UNSAFE (Involves a specific government official/politician.)
+- drop — IPOs in 2026: Bonanza, but for whom? — angle score 5 < 6
+- drop — Anglo Ordered to Shut Chile Mine for 10 Days After New Spill — safety: UNSAFE (Involves industrial accident and environmental disaster.)
+- drop — Who is Rakesh Gangwal? Meet the IndiGo co-founder reportedly in talks with Adani Group over airline venture — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — Who is Bhavesh Gupta, banking veteran who led Paytm and is now appointed as Rishihood Univ's Innovation Council chief? — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank — angle score 2 < 6
+- drop — UFBU opposes Bill to raise FDI limit to 49 pc in PSU banks, threatens strike — safety: UNSAFE (Involves political party and labor strike.)
+- drop — ONGC sets up wholly owned subsidiary in US to expand overseas energy presence — no business angle returned
+- KEEP — Essar Ports wins bid to develop  ₹8,000 crore India's largest multi-modal logistics hub in Greater Noida — PICKED: score 9, ₹8,000 cr logistics hub development
+- KEEP — Nayara Energy commits ₹27.5 crore to IIM Mumbai for AI, startups and scholarships — runner-up: score 8, ₹27.5 cr corporate‑university partnership
+- KEEP — PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores — runner-up: score 8, ₹750 cr expansion and product launch
+- KEEP — Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap — runner-up: score 8, Rs 4,054 cr share‑swap acquisition
+- KEEP — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — runner-up: score 8, opening‑weekend box office versus budget
+- KEEP — deadpool — runner-up: score 7, Deadpool franchise box office
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 7, partnership driving same‑store sales growth
+- KEEP — Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch — runner-up: score 6, policy‑driven EV market surge
+- KEEP — Dune: Part Two — runner-up: score 9, Record opening weekend revenue
+- KEEP — Avengers: Doomsday — runner-up: score 8, Marvel blockbuster budget vs box office
+- KEEP — Avengers: Secret Wars — runner-up: score 8, Marvel franchise earnings potential
+- KEEP — Dune: Part Three — runner-up: score 7, Sequel production cost and expected revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, Prize fund and sponsorship details
+- KEEP — Ramayana (2026 film) — runner-up: score 6, Indian epic production cost
