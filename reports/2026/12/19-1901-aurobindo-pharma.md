@@ -1,0 +1,89 @@
+# Aurobindo Pharma — 20261219-1901
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-19T13:31:00.410673+00:00
+- **Trend:** "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know" via feed
+- **Angle:** pharma acquisition valuation
+
+## Every candidate fact and its checks
+- **In 2026, Aurobindo Pharma acquired Lannett Company for $250 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=Aurobindo%20Pharma&oldid=1390897027
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Aurobindo%20Pharma&oldid=1390897027
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (652 words): https://en.wikipedia.org/w/index.php?title=Aurobindo%20Pharma&oldid=1390897027
+- Mint (619 words): https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html
+- fda.gov (1814 words): https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aurobindo-pharma-usa-inc-initiates-voluntary-nationwide-consumer-level-recall-80-lots-amlodipine
+- fda.gov (1138 words): https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aurobindopharma-usa-inc-initiates-voluntary-nationwide-consumer-level-recall-expansion-38-lots
+- fda.gov (877 words): https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aurobindo-pharma-usa-inc-initiates-voluntary-nationwide-consumer-level-recall-38-lots-ranitidine
+- fda.gov (archived) (881 words): https://web.archive.org/web/20191111033655/https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aurobindo-pharma-usa-inc-initiates-voluntary-nationwide-consumer-level-recall-38-lots-ranitidine
+- Mint (458 words): https://www.livemint.com/Companies/HeABAdTWeZEUHYDmNMxzcJ/Aurobindo-Pharma-buys-4-biosimilar-products-from-TL-Biopharm.html
+- fda.gov (2140 words): https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aurobindo-pharma-limited-577033-06202019
+
+## Topic decisions
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Harvest now, decrypt later — safety: UNSAFE (Cybersecurity threat, crime, data breach.)
+- drop — Jeff Bezos — safety: UNSAFE (Individual person, not company.)
+- drop — Luigi Mangione — safety: UNSAFE (Individual person, crime suspect.)
+- drop — Anna's Archive — safety: UNSAFE (Piracy, copyright infringement, crime.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — TamilRockers — safety: UNSAFE (Piracy site, copyright crime.)
+- drop — Ah Meng — safety: UNSAFE (Individual person, political figure.)
+- drop — Howard Lutnick — safety: UNSAFE (Individual person, politician.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, deceased.)
+- drop — Anya Taylor-Joy — safety: UNSAFE (Individual person, actor.)
+- drop — Secret Wars — angle score 1 < 6
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual involved in ongoing legal and fraud controversies.)
+- drop — cb — safety: UNSAFE (Headlines reference Shriners Children’s, implying medical or health context.)
+- drop — vijay mallya — safety: UNSAFE (Private individual involved in ongoing court cases and debt disputes.)
+- drop — ekadashi december 2026 date and time — safety: UNSAFE (Religious festival and practice, explicitly classified as unsafe.)
+- drop — ind vs zim — angle score 4 < 6
+- drop — ind w — angle score 3 < 6
+- drop — caoimhin kelleher — safety: UNSAFE (Individual athlete, not a team or league entity.)
+- drop — will there be a season 5 of tulsa king? — angle score 5 < 6
+- drop — jim caviezel — safety: UNSAFE (Individual actor, not a film or production company.)
+- drop — phillies player development staff changes — angle score 2 < 6
+- drop — new york mets — tried: only 0 usable news source(s)
+- drop — texas tech red raiders softball — safety: UNSAFE (Headlines mention an accident involving injuries to players.)
+- drop — frente frío — angle score 0 < 6
+- drop — pittsburgh steelers will howard reps — angle score 5 < 6
+- drop — christina haack — safety: UNSAFE (Private individual/influencer, not a company or brand.)
+- drop — Cartel of building firms overcharged for schools and hospitals, regulator says — safety: UNSAFE (Involves crime (cartel) and regulatory fraud allegations.)
+- drop — Huge demand for Grand Theft Auto VI drives up shop sales — tried: no clean topic name for a news headline
+- drop — Why some cyclists run red lights - and what could stop them — safety: UNSAFE (Involves traffic violations and potential accident risks.)
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and cybersecurity threats.)
+- drop — Tax Query: Base for calculating tax for share transfer — angle score 1 < 6
+- drop — Crude Check: Bulls attempt a comeback — safety: UNSURE (classifier gave no answer)
+- drop — Index Outlook: Stuck inside a range — angle score 5 < 6
+- drop — Who is Bhavesh Gupta, banking veteran who led Paytm and is now appointed as Rishihood Univ's Innovation Council chief? — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Who is Nitish Mittersain? Nazara Technologies founder quits board after 27 years — safety: UNSAFE (Topic is a specific private individual.)
+- drop — TVS family feud: Why Lakshmi Venu says father Venu Srinivasan's undertaking over 1.84 lakh shares offers little relief — safety: UNSAFE (Involves private individuals and family dispute.)
+- drop — RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal — angle score 4 < 6
+- drop — Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank — angle score 3 < 6
+- drop — UFBU opposes Bill to raise FDI limit to 49 pc in PSU banks, threatens strike — safety: UNSAFE (Involves political bill and labor strike.)
+- drop — ONGC sets up wholly owned subsidiary in US to expand overseas energy presence — angle score 4 < 6
+- drop — Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design — safety: UNSAFE (Involves a specific politician.)
+- drop — Nike misses earnings and revenue estimates as sales drop in all key markets — no verifiable fact in the last 24 h; resting
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 3 < 6
+- drop — Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown — safety: UNSAFE (Topic is a specific private individual.)
+- KEEP — Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know — PICKED: score 8, pharma acquisition valuation
+- KEEP — Delhi records 1.08 lakh EV registrations in 2026, up 51.8% after new policy launch — runner-up: score 7, EV registration surge
+- KEEP — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — runner-up: score 7, box office performance
+- KEEP — Japan lifts interest rate again, ending the year with most hikes since 1989 — runner-up: score 6, policy impact on borrowing costs
+- KEEP — Ferrero strengthens premium play, brings Kinder Bueno to India — runner-up: score 6, projected Indian premium chocolate sales
+- KEEP — Bullion Cues: Downtrend takes a pause — runner-up: score 6, gold price volatility
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 6, restaurant delivery partnership impact
+- KEEP — Dune (2021 film) — runner-up: score 9, budget vs worldwide gross
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and sequel revenue
+- KEEP — Avengers: Secret Wars — runner-up: score 8, franchise valuation and box office
+- KEEP — Dune: Part Two — runner-up: score 8, sequel budget and pre‑sales
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, prize fund and sponsorship
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production budget and Indian box office
