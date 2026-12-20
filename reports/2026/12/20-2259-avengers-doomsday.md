@@ -1,0 +1,84 @@
+# Avengers: Doomsday — 20261220-2259
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-20T17:29:50.480215+00:00
+- **Trend:** "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend" via feed
+- **Angle:** Box office performance after mixed reviews
+
+## Every candidate fact and its checks
+- **The film has grossed $975 million worldwide, becoming the sixth-highest-grossing film of 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Avengers%3A%20Doomsday&oldid=1392541939
+  - FAIL `g_on_topic` — fact does not name the topic 'Avengers: Doomsday'
+
+## Sources fetched
+- Wikipedia (7036 words): https://en.wikipedia.org/w/index.php?title=Avengers%3A%20Doomsday&oldid=1392541939
+- CNBC (862 words): https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
+- Variety (1471 words): https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- Variety (archived) (1471 words): https://web.archive.org/web/20220724165117/https://variety.com/2022/film/news/marvel-studios-phase-5-phase-6-multiverse-saga-comic-con-1235323893/
+- The Hollywood Reporter (archived) (613 words): https://web.archive.org/web/20220726181956/https://www.hollywoodreporter.com/movies/movie-news/avengers-the-kang-dynasty-to-be-directed-by-shang-chi-filmmaker-destin-daniel-cretton-exclusive-1235186348/
+- Deadline (archived) (390 words): https://web.archive.org/web/20200914165930/https://deadline.com/2020/09/jonathan-majors-ant-man-3-marvel-universe-1203028234/
+- Deadline (archived) (281 words): https://web.archive.org/web/20220914214549/https://deadline.com/2022/09/marvel-jeff-loveness-avengers-kang-dynasty-1235118412/
+- Deadline (archived) (541 words): https://web.archive.org/web/20230418005744/https://deadline.com/2023/04/jonathan-majors-dropped-hollywood-manager-domestic-violence-1235325576/
+
+## Topic decisions
+- drop — Going postal — safety: UNSAFE (Involves workplace violence and crime.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Luigi Mangione — safety: UNSAFE (Private individual involved in crime.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Tabby Stoecker — safety: UNSAFE (Private individual involved in crime.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Delta Goodrem — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Person on their own.)
+- drop — Geneviève Bujold — safety: UNSAFE (Person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 5 < 6
+- drop — Ray Gunn — safety: UNSAFE (Person on their own.)
+- drop — Ramayana (2026 film) — angle score 3 < 6
+- drop — Virat Kohli — safety: UNSAFE (Person on their own.)
+- drop — Kirk Ferentz — safety: UNSAFE (Person on their own.)
+- drop — Mark Karmalita — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Kalani Sitake — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Sylvester Stallone — safety: UNSAFE (Individual person, not a company or product.)
+- drop — al nassr — safety: UNSAFE (Headlines mention explosion and disaster.)
+- drop — tabu — safety: UNSAFE (Individual person, not a company or product.)
+- drop — kc concepcion — safety: UNSAFE (Individual person, not a company or product.)
+- drop — flyers vs bruins — angle score 4 < 6
+- drop — finn allen — safety: UNSAFE (Individual person, not a company or product.)
+- drop — piero hincapié — safety: UNSAFE (Individual person, not a company or product.)
+- drop — tusshar kapoor — safety: UNSAFE (Individual person, not a company or product.)
+- drop — getafe - levante — angle score 4 < 6
+- drop — getafe vs levante — angle score 4 < 6
+- drop — is scout evicted from bigg boss house — safety: UNSAFE (Involves a private individual.)
+- drop — saudi arabia — safety: UNSAFE (Headlines mention military attack and violence.)
+- drop — senne lammens — safety: UNSAFE (Individual person, not a company or product.)
+- drop — alavés vs elche — angle score 4 < 6
+- drop — ajax — angle score 5 < 6
+- drop — tj hockenson — safety: UNSAFE (Individual person, not a company or product.)
+- drop — ajax fc — angle score 5 < 6
+- drop — bruno fernandes — safety: UNSAFE (Topic is a person on their own.)
+- drop — harry maguire — safety: UNSAFE (Topic is a person on their own.)
+- drop — I asked an AI bot to make my phone calls. Here's what happened — safety: UNSAFE (Involves a private individual's personal experience.)
+- drop — The food banks relieving Christmas anxiety — safety: UNSAFE (Involves health or medical claims (anxiety).)
+- drop — MCA notifies new accounting standard to overhaul corporate financial reporting from FY28 — angle score 3 < 6
+- drop — UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites and illegal charges — safety: UNSAFE (Involves politicians and political schemes.)
+- drop — ADA moves metformin to third-line therapy in new diabetes guidelines — safety: UNSAFE (Involves health or medical claims.)
+- drop — FMCG’s multi-speed consumption year — angle score 5 < 6
+- drop — Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder — angle score 5 < 6
+- drop — Vedanta's Anil Agarwal plans  ₹1 lakh crore investment in Bihar, pitches for state's own IPL team — safety: UNSAFE (Topic is a person on their own.)
+- drop — What to know about the 'Dune: Part Three' cancellations and China's political 'red lines' — safety: UNSAFE (Involves political issues and censorship.)
+- drop — Ownership concerns major hurdle for faster EV adoption: Honda Cars India — angle score 5 < 6
+- drop — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year — no verifiable fact in the last 24 h; resting
+- KEEP — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — PICKED: score 9, Box office performance after mixed reviews
+- KEEP — PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat — runner-up: score 8, activist investor targeting valuation
+- KEEP — Signature Global to launch Rs 12,000 cr projects in Gurugram by March; to meet FY27 pre-sales target — runner-up: score 8, Rs12k cr projects boost Gurugram real estate
+- KEEP — Sadhana Nitro Chem bags USD 6 million contract from US company — runner-up: score 7, contract value and market expansion
+- KEEP — Late Christmas shopping surge 'essential' says retail association — runner-up: score 6, retail sales increase percentages
+- KEEP — Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein — runner-up: score 6, Subsidy cuts shrink rooftop solar market
+- KEEP — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — runner-up: score 6, Delays persist despite upgraded terminals
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget vs box office
+- KEEP — Dune: Part Three — runner-up: score 9, budget vs box office
+- KEEP — Avengers: Secret Wars — runner-up: score 9, budget vs box office
+- KEEP — Dune (2021 film) — runner-up: score 8, budget vs box office
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, prize fund and sponsorship
