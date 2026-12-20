@@ -1,0 +1,88 @@
+# Sellafield — 20261220-1512
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-20T09:42:58.972585+00:00
+- **Trend:** "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year" via feed
+- **Angle:** Cleanup cost surges to £40bn
+
+## Every candidate fact and its checks
+- **The estimated cost of cleaning up all of Britain’s legacy nuclear sites rose by £48.4bn in the year to March, taking the total remaining bill to £271.7bn in 2026 prices, with Sellafield accounting for £40.1bn of the increase.**
+  - source: https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year
+  - PASS `a_quote_verbatim` — https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - FAIL `style` — claim longer than 25 words
+
+## Sources fetched
+- Wikipedia (9263 words): https://en.wikipedia.org/w/index.php?title=Sellafield&oldid=1385911192
+- The Guardian (722 words): https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year
+- The Guardian (472 words): https://www.theguardian.com/environment/2008/oct/27/sellafield-deal-nuclear-economy
+- The Guardian (669 words): https://www.theguardian.com/business/2013/feb/04/sellafield-management-criticised-commons-committee
+- The Guardian (662 words): https://www.theguardian.com/environment/2013/dec/04/sellafield-boss-sorry-over-cleanup-costs
+- The Guardian (629 words): https://www.theguardian.com/uk/2003/mar/21/nuclear.world
+- The Guardian (476 words): https://www.theguardian.com/society/2007/jul/10/health.nuclearindustry
+- The Guardian (694 words): https://www.theguardian.com/uk/2007/apr/22/nuclear.world
+
+## Topic decisions
+- drop — Going postal — safety: UNSAFE (Involves workplace violence and crime.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Luigi Mangione — safety: UNSAFE (Private individual involved in crime.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Tabby Stoecker — safety: UNSAFE (Private individual involved in crime.)
+- drop — XXXX (beer) — angle score 3 < 6
+- drop — Delta Goodrem — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Person on their own.)
+- drop — Geneviève Bujold — safety: UNSAFE (Person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 4 < 6
+- drop — Ray Gunn — safety: UNSAFE (Person on their own.)
+- drop — Dune (2021 film) — no verifiable fact in the last 24 h; resting
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Virat Kohli — safety: UNSAFE (Person on their own.)
+- drop — Kirk Ferentz — safety: UNSAFE (Person on their own.)
+- drop — Mark Karmalita — safety: UNSAFE (Topic is a person on their own.)
+- drop — Kalani Sitake — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sylvester Stallone — safety: UNSAFE (Topic is a person on their own.)
+- drop — lhuan-dre pretorius — safety: UNSAFE (Topic is a person on their own.)
+- drop — rishad hossain — safety: UNSAFE (Topic is a person on their own.)
+- drop — indw vs slw — angle score 2 < 6
+- drop — antti niemi hockey — safety: UNSAFE (Headline mentions death of the individual.)
+- drop — weather warning — safety: UNSAFE (Involves disasters and potential accidents.)
+- drop — angel — safety: UNSAFE (Topic is a person on their own.)
+- drop — did shang chi die in doomsday — angle score 5 < 6
+- drop — harrison ford — safety: UNSAFE (Topic is a person on their own.)
+- drop — ted bundy — safety: UNSAFE (Involves crime and a private individual.)
+- drop — cillian murphy — safety: UNSAFE (Topic is a person on their own.)
+- drop — bengals vs panthers — angle score 3 < 6
+- drop — kathryn newton — safety: UNSAFE (Topic is a person on their own.)
+- drop — I asked an AI bot to make my phone calls. Here's what happened — safety: UNSURE (Unclear if it involves private individuals or crime.)
+- drop — Cartel of building firms overcharged for schools and hospitals, regulator says — safety: UNSAFE (Involves crime and ongoing regulatory investigation.)
+- drop — Huge demand for Grand Theft Auto VI drives up shop sales — tried: no clean topic name for a news headline
+- drop — We have never seen this many cyber-attacks. This is why they're happening — safety: UNSAFE (Involves crime and cybersecurity threats.)
+- drop — After agreements with US, Europre, ECS proposes ‘Global Technology Export Opportunity Map’ — angle score 4 < 6
+- drop — ₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore — safety: UNSAFE (Involves financial fraud and crime.)
+- drop — Nirmala Sitharaman receives  ₹1,245 crore dividend cheque from IRFC; PSU get Maharatna status — safety: UNSAFE (Involves a specific politician.)
+- drop — 108 job rejections,  ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support — safety: UNSAFE (Topic is a private individual.)
+- drop — Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why — safety: UNSAFE (Topic is a specific person.)
+- drop — Signature Global to launch Rs 12,000 cr projects in Gurugram by March; to meet FY27 pre-sales target — no business angle returned
+- drop — Govt extends deepwater oil block bidding deadline for ninth time — angle score 5 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 4 < 6
+- drop — ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ — safety: UNSAFE (Involves cybercrime and hacking.)
+- drop — Modelling agencies urge fashion brands to disclose use of AI-generated models — angle score 3 < 6
+- KEEP — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year — PICKED: score 9, Cleanup cost surges to £40bn
+- KEEP — marvel — runner-up: score 8, franchise revenue and fatigue economics
+- KEEP — India’s FTAs with developed economies could add $162 billion to exports: CII — runner-up: score 8, export growth estimate from FTAs
+- KEEP — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — runner-up: score 8, Opening weekend box office vs budget
+- KEEP — Signature Global to launch ₹12K crore projects in Gurugram by March: Pradeep Aggarwal — runner-up: score 7, project valuation and pre‑sales pipeline
+- KEEP — IGI eyes more acquisitions after AGL deal, raises FY27 guidance — runner-up: score 7, acquisition cost and revenue guidance
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 7, Uber Eats deal boosts sales
+- KEEP — loki — runner-up: score 6, streaming subscriber impact analysis
+- KEEP — Ownership concerns major hurdle for faster EV adoption: Honda Cars India — runner-up: score 6, investment cost and market penetration
+- KEEP — BlackRock sees opportunities beyond AI buildout as electrification gains momentum — runner-up: score 6, AUM shift to electrification assets
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and sequel revenue expectations
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs box office projections
+- KEEP — Avengers: Secret Wars — runner-up: score 7, media rights and franchise valuation
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and ticket sales forecast
