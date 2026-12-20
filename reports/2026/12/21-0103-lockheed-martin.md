@@ -1,0 +1,87 @@
+# Lockheed Martin — 20261221-0103
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-20T19:33:21.503391+00:00
+- **Trend:** "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report" via feed
+- **Angle:** Competing for multi‑billion Indian air contract
+
+## Every candidate fact and its checks
+- **In 2026, Lockheed Martin announced plans to increase PAC-3 MSE production to 2,000 interceptors annually by the end of the decade.**
+  - source: https://en.wikipedia.org/w/index.php?title=Lockheed%20Martin&oldid=1391161998
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Lockheed%20Martin&oldid=1391161998
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - FAIL `f_fresh` — fact is about 2000; only facts from 2025 or later are posted
+
+## Sources fetched
+- Wikipedia (4567 words): https://en.wikipedia.org/w/index.php?title=Lockheed%20Martin&oldid=1391161998
+- Mint (823 words): https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html
+- TechCrunch (176 words): https://techcrunch.com/2020/03/16/lockheed-martin-ceo-marilyn-hewson-to-be-succeeded-by-board-member-james-taiclet/
+- usdoj.gov (archived) (523 words): https://web.archive.org/web/20090531174819/http://www.usdoj.gov/tax/usaopress/2003/txdv03030610-lockheed.htm
+- CNBC (468 words): https://www.cnbc.com/2018/08/14/lockheed-martin-gets-480-million-hypersonics-contract-from-pentagon.html
+- CNBC (482 words): https://www.cnbc.com/2018/04/18/lockheed-martin-just-got-one-step-closer-to-handing-hypersonic-weapons-to-the-us-air-force.html
+- nasa.gov (631 words): https://www.nasa.gov/news-release/nasa-announces-new-partnerships-for-commercial-lunar-payload-delivery-services/
+- BBC (298 words): https://www.bbc.com/news/uk-england-beds-bucks-herts-67519517
+
+## Topic decisions
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Going postal — safety: UNSAFE (Involves workplace violence and crime.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Luigi Mangione — safety: UNSAFE (Private individual involved in crime.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Tabby Stoecker — safety: UNSAFE (Private individual.)
+- drop — XXXX (beer) — angle score 3 < 6
+- drop — Delta Goodrem — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Person on their own.)
+- drop — Geneviève Bujold — safety: UNSAFE (Person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 4 < 6
+- drop — Ray Gunn — safety: UNSAFE (Person on their own.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Virat Kohli — safety: UNSAFE (Person on their own.)
+- drop — Kirk Ferentz — safety: UNSAFE (Person on their own.)
+- drop — Mark Karmalita — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Kalani Sitake — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Sylvester Stallone — safety: UNSAFE (Individual person, not a company or product.)
+- drop — raheim sanders — safety: UNSAFE (Individual person, not a company or product.)
+- drop — ben sauls — safety: UNSAFE (Individual person, not a company or product.)
+- drop — jonathan — safety: UNSAFE (Individual person, not a company or product.)
+- drop — pierre-emerick aubameyang — safety: UNSAFE (Individual person, not a company or product.)
+- drop — timothee chalamet — safety: UNSAFE (Individual person, not a company or product.)
+- drop — union berlin vs hoffenheim standings — angle score 5 < 6
+- drop — mc stan bigg boss — safety: UNSAFE (Individual person, not a company or product.)
+- drop — jalen coker — safety: UNSAFE (Individual person, not a company or product.)
+- drop — alcorn state vs minnesota — angle score 4 < 6
+- drop — shilo sanders — safety: UNSAFE (Individual person, not a company or product.)
+- drop — anya taylor-joy — safety: UNSAFE (Topic is a person on their own.)
+- drop — jacqueline fernandez — safety: UNSAFE (Involves crime, scam, and legal proceedings.)
+- drop — I asked an AI bot to make my phone calls. Here's what happened — angle score 2 < 6
+- drop — The food banks relieving Christmas anxiety — angle score 3 < 6
+- drop — Bank of Maharashtra cyber heist: ₹9 crore frozen, ₹2.5 crore returns to original accounts — safety: UNSAFE (Involves cyber crime and financial theft.)
+- drop — UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites, illegal charges — safety: UNSAFE (Involves politicians and government schemes.)
+- drop — Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder — angle score 3 < 6
+- drop — Vedanta's Anil Agarwal plans  ₹1 lakh crore investment in Bihar, pitches for state's own IPL team — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sadhana Nitro Chem bags USD 6 million contract from US company — angle score 4 < 6
+- drop — What to know about the 'Dune: Part Three' cancellations and China's political 'red lines' — safety: UNSAFE (Involves political controversies and government censorship.)
+- drop — Ownership concerns major hurdle for faster EV adoption: Honda Cars India — angle score 5 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 5 < 6
+- drop — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year — no verifiable fact in the last 24 h; resting
+- drop — Who is the Blackburn property tycoon behind Poundland’s rescue? — safety: UNSAFE (Topic is a person on their own.)
+- KEEP — Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report — PICKED: score 9, Competing for multi‑billion Indian air contract
+- KEEP — deportivo vs real madrid — runner-up: score 8, Matchday revenue and TV rights split
+- KEEP — deportivo - real madrid — runner-up: score 8, Broadcast fees and gate receipts analysis
+- KEEP — Signature Global to launch Rs 12,000 cr projects in Gurugram by March; to meet FY27 pre-sales target — runner-up: score 8, Launching ₹12,000 cr Gurugram projects
+- KEEP — colts — runner-up: score 7, NFL franchise valuation and ticket revenue
+- KEEP — wizards vs nets — runner-up: score 7, NBA TV contract and ticket income
+- KEEP — atalanta vs napoli — runner-up: score 7, Serie A TV rights distribution
+- KEEP — atalanta - napoli — runner-up: score 7, Matchday earnings and sponsorship deals
+- KEEP — GST-driven auto demand losing steam, MPC member flags slowdown — runner-up: score 7, Vehicle sales figures and GST impact
+- KEEP — Late Christmas shopping surge 'essential' says retail association — runner-up: score 6, Retail sales lift and holiday spend data
+- KEEP — Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein — runner-up: score 6, Subsidy cuts could curb solar growth
+- KEEP — ‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt — runner-up: score 6, Coach demand spikes as rail falters
+- KEEP — Dune: Part Three — runner-up: score 9, Budget vs expected sequel revenue
+- KEEP — Avengers: Secret Wars — runner-up: score 9, Production cost and streaming rights deal
+- KEEP — Dune (2021 film) — runner-up: score 9, Box office vs $165M production cost
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, Prize fund and ticket sales forecast
