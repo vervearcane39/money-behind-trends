@@ -1,0 +1,103 @@
+# IndiGo’s — 20261220-1912
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-20T13:42:29.349411+00:00
+- **Trend:** "IndiGo’s board clears deal for 1,000 engines" via feed
+- **Angle:** large engine procurement cost
+
+## Every candidate fact and its checks
+- **IndiGo had a 64.2% domestic market share as of August 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - FAIL `b_claim_in_quote` — names not in quote: ['indigo']
+- **IndiGo carried 31.9 million passengers in the fourth quarter of 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - FAIL `b_claim_in_quote` — names not in quote: ['indigo']
+- **IndiGo operated over 2,700 daily flights as of November 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **IndiGo cancelled nearly 4,500 flights after the December 2025 scheduling crisis.**
+  - source: https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - FAIL `a_quote_verbatim` — quote not found verbatim in https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+- **CEO Pieter Elbers resigned on 10 March 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+  - FAIL `g_on_topic` — fact does not name the topic 'IndiGo’s'
+
+## Sources fetched
+- Wikipedia (2035 words): https://en.wikipedia.org/w/index.php?title=IndiGo&oldid=1388471227
+- The Times of India (archived) (401 words): https://web.archive.org/web/20160328113422/http://timesofindia.indiatimes.com/business/india-business/IndiGo-orders-250-planes-for-27bn/articleshow/48519687.cms
+- The Economic Times (archived) (280 words): https://web.archive.org/web/20151029054406/http://economictimes.indiatimes.com/markets/ipos/fpos/indigo-airlines-ipo-to-open-on-tuesday-price-band-rs-700-765/articleshow/49453526.cms
+- Mint (382 words): https://www.livemint.com/companies/news/indigo-becomes-1st-indian-carrier-to-operate-1-500-daily-flights-11576678546084.html
+- The Economic Times (224 words): https://economictimes.indiatimes.com/markets/ipos/fpos/indigos-rs-3018-crore-ipo-three-times-oversubscribed/articleshow/49580179.cms
+- CNBC (274 words): https://www.cnbc.com/2015/06/30/interglobe-aviation-owner-of-indias-indigo-airline-files-for-ipo.html
+- CNBC (archived) (154 words): https://web.archive.org/web/20160329132007/http://www.cnbc.com/2015/06/30/interglobe-aviation-owner-of-indias-indigo-airline-files-for-ipo.html
+- The Economic Times (803 words): https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-is-back-with-a-bang-looking-to-start-flights-to-many-international-destinations-ceo-pieter-elbers/articleshow/98000143.cms?from=mdr
+
+## Topic decisions
+- drop — Avengers: Doomsday — angle score 0 < 6
+- drop — Dune: Part Three — angle score 0 < 6
+- drop — Going postal — safety: UNSAFE (Involves workplace violence and crime.)
+- drop — Avengers: Secret Wars — angle score 0 < 6
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Luigi Mangione — safety: UNSAFE (Private individual involved in crime.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Tabby Stoecker — safety: UNSAFE (Private individual involved in crime.)
+- drop — XXXX (beer) — angle score 0 < 6
+- drop — Delta Goodrem — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Person on their own.)
+- drop — Geneviève Bujold — safety: UNSAFE (Person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 0 < 6
+- drop — Ray Gunn — safety: UNSAFE (Person on their own.)
+- drop — Dune (2021 film) — no verifiable fact in the last 24 h; resting
+- drop — Ramayana (2026 film) — angle score 0 < 6
+- drop — Virat Kohli — safety: UNSAFE (Person on their own.)
+- drop — Kirk Ferentz — safety: UNSAFE (Person on their own.)
+- drop — Mark Karmalita — safety: UNSAFE (Individual person, not a company or product.)
+- drop — 2027 PDC World Darts Championship — angle score 0 < 6
+- drop — Kalani Sitake — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Sylvester Stallone — safety: UNSAFE (Individual person, not a company or product.)
+- drop — odisha vs kerala blasters — angle score 2 < 6
+- drop — sunderland vs palace — angle score 2 < 6
+- drop — nottm forest vs everton — angle score 2 < 6
+- drop — brighton vs ipswich town — angle score 2 < 6
+- drop — jay shah — safety: UNSAFE (Individual person, not a company or product.)
+- drop — sugar cookie recipe — angle score 0 < 6
+- drop — feyenoord vs twente — angle score 2 < 6
+- drop — heather kovich — safety: UNSAFE (Involves death and crime.)
+- drop — nottingham forest - everton — angle score 2 < 6
+- drop — rayo vallecano — angle score 2 < 6
+- drop — chris hubbard — safety: UNSAFE (Individual person, not a company or product.)
+- drop — wordle hint today mashable — angle score 0 < 6
+- drop — messi — safety: UNSAFE (Individual person, not a company or product.)
+- drop — I asked an AI bot to make my phone calls. Here's what happened — angle score 0 < 6
+- drop — We have never seen this many cyber-attacks. This is why they're happening — angle score 0 < 6
+- drop — The food banks relieving Christmas anxiety — angle score 0 < 6
+- drop — Cybersecurity incident at Bank of Maharashtra: ₹92.5 cr alleged siphoned off from 2 large a/cs — safety: UNSAFE (Involves crime and financial fraud.)
+- drop — GST-driven auto demand losing steam, MPC member flags slowdown — angle score 5 < 6
+- drop — 1 paisa per 8-gram coin: GRT Jewellers beats Titan, Malabar Gold in Tamil Nadu’s Annan Seer Thittam tender — tried: no clean topic name for a news headline
+- drop — Microsoft moves up its data-protection deadline to 2027, second time this year, citing 'existential' risk — angle score 4 < 6
+- drop — What to know about the 'Dune: Part Three' cancellations and China's political 'red lines' — safety: UNSAFE (Involves political red lines and censorship.)
+- drop — Ownership concerns major hurdle for faster EV adoption: Honda Cars India — angle score 5 < 6
+- drop — Signature Global to launch Rs 12,000 cr projects in Gurugram by March; to meet FY27 pre-sales target — no business angle returned
+- drop — Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend — tried: no clean topic name for a news headline
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 4 < 6
+- drop — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year — no verifiable fact in the last 24 h; resting
+- drop — EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’ — angle score 5 < 6
+- drop — ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ — safety: UNSAFE (Involves cybercrime and hacking.)
+- drop — How long can organisations keep your data, and should you be concerned? — angle score 3 < 6
+- KEEP — IndiGo’s board clears deal for 1,000 engines — PICKED: score 7, large engine procurement cost
+- KEEP — Why Nike is freezing hiring and cutting travel as sales slump deepens: What comes next for the sportswear firm — runner-up: score 7, sales decline affecting profit margins
+- KEEP — Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound — runner-up: score 7, partnership driving same‑store sales lift
+- KEEP — Bullion outlook hinges on US inflation data, Fed signals, crude next week — runner-up: score 6, gold price linked to macro data
+- KEEP — Sadhana Nitro Chem bags USD 6 million contract from US company — runner-up: score 6, multi‑million dollar chemical supply deal
+- KEEP — Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein — runner-up: score 6, subsidy change impacting solar market size
+- KEEP — ‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt — runner-up: score 6, seasonal demand boosting coach revenue
