@@ -1,0 +1,72 @@
+# 'Dunesday' helps smash US — 20261221-1637
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-21T11:07:47.998662+00:00
+- **Trend:** "'Dunesday' helps smash US box office record with $465m weekend" via feed
+- **Angle:** record weekend box office
+
+## Sources fetched
+- BBC (574 words): https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
+
+## Topic decisions
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Going postal — safety: UNSAFE (Involves workplace violence and crime.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and minor.)
+- drop — Luigi Mangione — safety: UNSAFE (Private individual involved in crime.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Tabby Stoecker — safety: UNSAFE (Private individual.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Delta Goodrem — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Person on their own.)
+- drop — Geneviève Bujold — safety: UNSAFE (Person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 5 < 6
+- drop — Ray Gunn — safety: UNSAFE (Person on their own.)
+- drop — Ramayana (2026 film) — angle score 4 < 6
+- drop — Virat Kohli — safety: UNSAFE (Person on their own.)
+- drop — Kirk Ferentz — safety: UNSAFE (Person on their own.)
+- drop — Mark Karmalita — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Kalani Sitake — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Sylvester Stallone — safety: UNSAFE (Individual person, not a company or product.)
+- drop — snow storm weather forecast — safety: UNSAFE (Disaster and accident risk implied by storm headlines.)
+- drop — nehal wadhera — safety: UNSAFE (Individual person, not a company or product.)
+- drop — mohammed shami — safety: UNSAFE (Individual person and political election involvement.)
+- drop — punjab vs chhattisgarh — angle score 3 < 6
+- drop — mukesh ambani — safety: UNSAFE (Individual person and ongoing court case inquiry.)
+- drop — sangam vihar — safety: UNSAFE (Headlines report deaths and bus accident disaster.)
+- drop — usman khawaja — safety: UNSAFE (Individual person, not a company or product.)
+- drop — nick frost — safety: UNSAFE (Individual person, not a company or product.)
+- drop — wmur weather — safety: UNSAFE (Weather forecast implies disaster and accident risks.)
+- drop — michael strahan — safety: UNSAFE (Individual person, not a company or product.)
+- drop — xmen — angle score 2 < 6
+- drop — jonah hill — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 5 < 6
+- drop — OpenAI shuts down AI model after it created virtual world for 'wedding' — angle score 4 < 6
+- drop — Controversial park homes fee could be scrapped — angle score 4 < 6
+- drop — Who is Viren Shetty? Devi Shetty's son, Stanford alumnus and Narayana Hrudayalaya executive calls it quits, what's next? — safety: UNSAFE (Topic is a private individual.)
+- drop — Who is B Chandra Sekhar? Meet former IAF Marshal with 5,400 hours of flying experience joining Apollyon Dynamics — safety: UNSAFE (Topic is a private individual.)
+- drop — Mint Explainer | What the corporate law amendment bill means for India Inc — angle score 2 < 6
+- drop — Gujarat launches Semiconductor Policy 2.0, targets end-to-end chip manufacturing ecosystem — angle score 3 < 6
+- drop — Online, private sale or dealer trade-in: Which is the best way to sell your car? — angle score 1 < 6
+- drop — Rakesh Gangwal helped build IndiGo. Now he may help Adani rival it — safety: UNSAFE (Topic is a private individual.)
+- drop — ICAI steps up efforts to secure global recognition for Indian CAs, tap opportunities abroad — angle score 2 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 3 < 6
+- drop — Markets shrug off US export control legislation on chip sales to China – business live — angle score 4 < 6
+- drop — Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn — angle score 3 < 6
+- drop — Who pays for AI cybersecurity? Satya Nadella’s essay opens a tricky debate — safety: UNSAFE (Topic is a private individual.)
+- KEEP — 'Dunesday' helps smash US box office record with $465m weekend — PICKED: score 9, record weekend box office
+- KEEP — Carlsberg IPO Day 3 Live Updates: IPO crosses 65x subscription, ends today — runner-up: score 9, oversubscribed IPO valuation
+- KEEP — Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals — runner-up: score 9, 29bn takeover bid
+- KEEP — South East Water shareholders exploring possible sale — runner-up: score 8, potential valuation of water utility
+- KEEP — High-frequency traders drive trading surge in new 10-year benchmark bond — runner-up: score 8, trading volume on new bond
+- KEEP — ‘Our aspiration to rebuild SpiceJet’: Amid operational and financial woes, acquisition offer sparks hope among employees — runner-up: score 8, potential acquisition valuation
+- KEEP — India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high — runner-up: score 8, 300m funding round
+- KEEP — Clean Max Enviro Energy eyes shorter duration rupee debt sale, bankers say — runner-up: score 7, upcoming rupee debt issuance
+- KEEP — India opens access to $60-trillion markets through trade agreements with US, EU and Canada — runner-up: score 7, market access valuation
+- KEEP — How ‘first of a kind’ UK factory is leading the way on flexible semiconductors — runner-up: score 6, flexible semiconductor factory investment
+- KEEP — Dune (2021 film) — runner-up: score 9, global box office earnings
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and sequel revenue
+- KEEP — Avengers: Secret Wars — runner-up: score 7, multiverse film budget
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and sponsorship
