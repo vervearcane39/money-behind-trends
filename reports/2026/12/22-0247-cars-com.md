@@ -1,0 +1,74 @@
+# Cars.com — 20261222-0247
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-21T21:17:27.257305+00:00
+- **Trend:** "Capital One to buy Cars.com for about $993 million" via feed
+- **Angle:** $993 million acquisition price
+
+## Sources fetched
+- Wikipedia (461 words): https://en.wikipedia.org/w/index.php?title=Cars.com&oldid=1391616662
+- CNBC (162 words): https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
+- Mint (333 words): https://www.livemint.com/companies/capital-one-to-acquire-cars-com-as-americans-borrow-more-and-for-longer-to-buy-vehicles-11797880548639.html
+
+## Topic decisions
+- drop — Bigg Boss (Hindi TV series) season 20 — angle score 4 < 6
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death and crime.)
+- drop — Antti Niemi (ice hockey) — safety: UNSAFE (Individual person, not a team.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 4 < 6
+- drop — Worlds End (2026) — safety: UNSURE (Ambiguous title, likely film or event.)
+- drop — Deaths in 2026 — safety: UNSAFE (Explicitly involves deaths.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Nick Cannon — safety: UNSAFE (Individual person, not a company.)
+- drop — John Tuggle — safety: UNSAFE (Individual person, not a company.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Ray Gunn — safety: UNSAFE (Individual person, not a company.)
+- drop — Timothée Chalamet — safety: UNSAFE (Individual person, not a company.)
+- drop — Beau Greaves — safety: UNSAFE (Individual person, not a company.)
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Mariah Carey — safety: UNSAFE (Individual person, not a company.)
+- drop — Ah Meng — safety: UNSAFE (Person on their own.)
+- drop — Anya Taylor-Joy — safety: UNSAFE (Person on their own.)
+- drop — gpt ada openai — angle score 3 < 6
+- drop — opus 5.6 — angle score 3 < 6
+- drop — kashmir temperature — angle score 0 < 6
+- drop — payton gendron — safety: UNSAFE (Involves crime, violence, and court case.)
+- drop — post office closed federal holidays — angle score 0 < 6
+- drop — alysson — safety: UNSAFE (Person on their own.)
+- drop — danny welbeck — safety: UNSAFE (Person on their own.)
+- drop — ben affleck — safety: UNSAFE (Person on their own.)
+- drop — will howard steelers — safety: UNSAFE (Person on their own.)
+- drop — edoardo mapelli mozzi — safety: UNSAFE (Person on their own.)
+- drop — iraq — safety: UNSAFE (Involves war, violence, and strikes.)
+- drop — kanye west — safety: UNSAFE (Person on their own.)
+- drop — famalicão vs porto — angle score 4 < 6
+- drop — nicolas jackson — safety: UNSAFE (Person on their own.)
+- drop — pedro pascal — safety: UNSAFE (Person on their own.)
+- drop — anil kapoor — safety: UNSAFE (Topic is a person on their own.)
+- drop — ayushmann khurrana udta teer — angle score 5 < 6
+- drop — China vows measures against US laws to restrict AI chip exports — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Microsoft boss calls out 'ever-increasing tax' created by new AI models — angle score 0 < 6
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 0 < 6
+- drop — OpenAI shuts down AI model after it created virtual world for 'wedding' — angle score 2 < 6
+- drop — 'Dunesday' helps smash US box office record with $465m weekend — no verifiable fact in the last 24 h; resting
+- drop — Confident show — safety: UNSURE (Ambiguous title, unclear if person or event.)
+- drop — Strong growth, sticky inflation — What’s next for the Indian economy in 2027? — angle score 3 < 6
+- drop — Gold ETFs register positive inflows for the second week in a row — angle score 5 < 6
+- drop — OpenAI Expands in Manhattan With New Downtown Office Lease — angle score 4 < 6
+- drop — 106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026 — angle score 5 < 6
+- drop — Tamil Nadu CM Vijay’s  ₹12.34 cr financial assistance to 64 startups: What are 2 flagships involved? Eligibility &amp; more — safety: UNSAFE (Involves a politician and political party.)
+- drop — We went inside the building where Air India trains its crew — angle score 2 < 6
+- drop — All that sparkles may not be natural: Tanishq invites consumers to test their diamonds — angle score 3 < 6
+- KEEP — Capital One to buy Cars.com for about $993 million — PICKED: score 9, $993 million acquisition price
+- KEEP — India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high — runner-up: score 8, large foreign funding round
+- KEEP — 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations — runner-up: score 8, box office vs analyst forecasts
+- KEEP — spacex launch — runner-up: score 7, launch cost and funding sources
+- KEEP — Carlsberg IPO gets 65x bids, UJIN Pharma, APPL Containers, Hotel Polo close today — runner-up: score 7, high demand IPO bidding
+- KEEP — epl — runner-up: score 6, broadcast rights and club revenues
+- KEEP — Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles — runner-up: score 6, strategic acquisition rationale
+- KEEP — Dune (2021 film) — runner-up: score 9, budget vs worldwide gross revenue
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and franchise earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 8, budget and franchise box office potential
+- KEEP — Dune: Part Two — runner-up: score 8, budget and projected box office
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs expected box office
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize pool and sponsorship deals
