@@ -1,0 +1,84 @@
+# Capital One Cars.Com Acquisition — 20261221-2238
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-21T17:08:12.754934+00:00
+- **Trend:** "capital one cars.com acquisition" via google_trends (US)
+- **Angle:** $993 million acquisition cost
+
+## Every candidate fact and its checks
+- **In April 2026, Capital One acquired Brex for $5.15 billion.**
+  - source: https://en.wikipedia.org/w/index.php?title=Capital%20One&oldid=1391981746
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Capital%20One&oldid=1391981746
+  - FAIL `b_claim_in_quote` — names not in quote: ['capital', 'one']
+
+## Sources fetched
+- Wikipedia (3499 words): https://en.wikipedia.org/w/index.php?title=Capital%20One&oldid=1391981746
+- TechCrunch (503 words): https://techcrunch.com/2016/10/06/capital-one-acquires-online-price-tracker-paribus/
+- federalreserve.gov (697 words): https://www.federalreserve.gov/newsevents/pressreleases/orders20110826a.htm
+- TechCrunch (503 words): https://techcrunch.com/2015/01/12/capital-one-acquires-budgeting-app-level-money/
+- TechCrunch (617 words): https://techcrunch.com/2015/07/08/capital-one-acquires-oakland-based-design-and-development-firm-monsoon/
+- BBC (326 words): https://www.bbc.com/news/business-18893998
+- TechCrunch (624 words): https://techcrunch.com/2018/05/11/capital-one-acquires-digital-identity-and-fraud-alert-startup-confyrm/
+
+## Topic decisions
+- drop — Avengers: Doomsday — no verifiable fact in the last 24 h; resting
+- drop — Bigg Boss (Hindi TV series) season 20 — angle score 4 < 6
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death and crime.)
+- drop — Antti Niemi (ice hockey) — safety: UNSAFE (Individual person on their own.)
+- drop — Bigg Boss (Tamil TV series) season 10 — angle score 4 < 6
+- drop — Worlds End (2026) — safety: UNSURE (Unclear if film or event.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Nick Cannon — safety: UNSAFE (Individual person on their own.)
+- drop — John Tuggle — safety: UNSAFE (Individual person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person on their own.)
+- drop — Ray Gunn — safety: UNSAFE (Individual person on their own.)
+- drop — Timothée Chalamet — safety: UNSAFE (Individual person on their own.)
+- drop — Beau Greaves — safety: UNSAFE (Individual person on their own.)
+- drop — Mariah Carey — safety: UNSAFE (Individual person on their own.)
+- drop — Ah Meng — safety: UNSAFE (Person on their own.)
+- drop — Anya Taylor-Joy — safety: UNSAFE (Person on their own.)
+- drop — elon musk — safety: UNSAFE (Person on their own.)
+- drop — trabzonspor vs kocaelispor — angle score 3 < 6
+- drop — al-ittihad vs al-shabab — angle score 4 < 6
+- drop — cm kamal yojana first installment — safety: UNSAFE (Involves politicians and political schemes.)
+- drop — kith lord of the rings — angle score 3 < 6
+- drop — pyaar ka pressure cooker — angle score 3 < 6
+- drop — sukesh chandrasekhar — safety: UNSAFE (Involves crime and ongoing court cases.)
+- drop — kamario taylor — safety: UNSAFE (Person on their own.)
+- drop — al ittihad - al-shabab — angle score 3 < 6
+- drop — space x stock — angle score 5 < 6
+- drop — calendar 2027 — safety: UNSAFE (Headlines involve religious holiday disputes.)
+- drop — China vows measures against US laws to restrict AI chip exports — safety: UNSAFE (Involves international political tensions.)
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 2 < 6
+- drop — OpenAI shuts down AI model after it created virtual world for 'wedding' — angle score 2 < 6
+- drop — 'Dunesday' helps smash US box office record with $465m weekend — no verifiable fact in the last 24 h; resting
+- drop — Confident show — safety: UNSURE (Vague title, context unclear without headlines.)
+- drop — Strong growth, sticky inflation — What’s next for the Indian economy in 2027? — angle score 3 < 6
+- drop — Gold ETFs register positive inflows for the second week in a row — angle score 5 < 6
+- drop — Who is Phanikumar Penukonda? Wipro elevates tech executive to VP, COO and Global Delivery Head of Engineering — safety: UNSAFE (Topic is a specific private individual.)
+- drop — We went inside the building where Air India trains its crew — angle score 2 < 6
+- drop — All that sparkles may not be natural: Tanishq invites consumers to test their diamonds — angle score 3 < 6
+- drop — Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel — angle score 3 < 6
+- drop — EU and UK agree to suspend tariffs on each other’s EV exports — angle score 5 < 6
+- drop — Anglo American mine’s toxic spill into Chile river prompts environmental crisis — safety: UNSAFE (Involves disaster and environmental crisis.)
+- drop — OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry — angle score 2 < 6
+- KEEP — capital one cars.com acquisition — PICKED: score 9, $993 million acquisition cost
+- KEEP — Capital One to buy Cars.com for about $993 million — runner-up: score 9, $993 m Cars.com acquisition
+- KEEP — Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals — runner-up: score 9, £29bn rejected Imperial Brands bid
+- KEEP — manchester united football — runner-up: score 8, broadcast rights and transfer spending
+- KEEP — Carlsberg IPO gets 65x bids, UJIN Pharma, APPL Containers, Hotel Polo close today — runner-up: score 8, 65x oversubscribed Carlsberg IPO
+- KEEP — CaixaBank’s €620 million Portugal deal: Five things to know about its BNP Paribas acquisition — runner-up: score 8, €620m Portugal acquisition
+- KEEP — 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations — runner-up: score 8, domestic box office record miss
+- KEEP — 2026 disney home alone reboot — runner-up: score 7, Disney budget and franchise revenue
+- KEEP — Two big foreign funds sell Adani Enterprises shares worth  ₹6,703 crore — runner-up: score 7, ₹6,703 cr share sell‑off
+- KEEP — India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high — runner-up: score 7, $300 m fundraising from BRICS bank
+- KEEP — South East Water shareholders exploring possible sale — runner-up: score 6, potential multi‑billion sale
+- KEEP — PC Jeweller approves  ₹750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan — runner-up: score 6, ₹750 cr gold‑diamond expansion
+- KEEP — Dune (2021 film) — runner-up: score 9, budget vs global box office
+- KEEP — Dune: Part Two — runner-up: score 9, budget vs record box office
+- KEEP — Dune: Part Three — runner-up: score 7, production cost vs franchise earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 7, Marvel franchise box office potential
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and sponsorship value
+- KEEP — Ramayana (2026 film) — runner-up: score 6, production cost and expected earnings
