@@ -1,0 +1,72 @@
+# Harry Potter Series Fan Reactions — 20261222-2046
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-22T15:16:56.020588+00:00
+- **Trend:** "harry potter series fan reactions" via google_trends (US)
+- **Angle:** $2 billion TV remake budget
+
+## Sources fetched
+- Variety (420 words): https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/
+
+## Topic decisions
+- drop — Frankie Valli — safety: UNSAFE (Individual person, not a company.)
+- drop — Lance Henriksen — safety: UNSAFE (Individual person, not a company.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves crime and death.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Nick Cannon — safety: UNSAFE (Individual person, not a company.)
+- drop — The Four Seasons (band) — angle score 3 < 6
+- drop — Bob Gaudio — safety: UNSAFE (Individual person, not a company.)
+- drop — Ray Gunn — safety: UNSAFE (Individual person, not a company.)
+- drop — Carlos Tevez — safety: UNSAFE (Individual person, not a company.)
+- drop — Carol Kirkwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Mariah Carey — safety: UNSAFE (Individual person, not a company.)
+- drop — Timothée Chalamet — safety: UNSAFE (Individual person, not a company.)
+- drop — Florence Pugh — safety: UNSAFE (Individual person, not a company.)
+- drop — Winter solstice — angle score 0 < 6
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Ah Meng — safety: UNSURE (Ambiguous identity, possibly private individual.)
+- drop — janith liyanage — safety: UNSAFE (Person on their own (cricketer).)
+- drop — sam neill — safety: UNSAFE (Person on their own (actor).)
+- drop — dasun shanaka — safety: UNSAFE (Person on their own (cricketer).)
+- drop — dementia jab — safety: UNSAFE (Health or medical claims.)
+- drop — bo bragason — safety: UNSAFE (Person on their own (actor).)
+- drop — kxan weather — angle score 0 < 6
+- drop — new domestic lpg connections resumed — angle score 4 < 6
+- drop — playstation physical games — angle score 5 < 6
+- drop — rare stock market warning signal — angle score 3 < 6
+- drop — jake garrison — safety: UNSAFE (Person on their own (influencer).)
+- drop — len blavatnik — safety: UNSAFE (Person on their own (executive).)
+- drop — albuquerque weather — angle score 0 < 6
+- drop — Festive 1p supermarket veg sale causes farmer fury — angle score 4 < 6
+- drop — China and EU criticise US move to restrict AI chip exports — angle score 5 < 6
+- drop — 'They could end up being your boss': The risks and rewards of workplace romances — angle score 1 < 6
+- drop — India recognises 2.65 lakh startups across 55-plus industries till November 2026 — angle score 2 < 6
+- drop — HCL Tech launches AMD AI factory to offer enterprises AI compute — angle score 3 < 6
+- drop — Editorial. Grid unlocked — safety: UNSURE (Vague title, context unclear without headlines.)
+- drop — TVS Electronics appoints new CEO — angle score 0 < 6
+- drop — The wheel comes full circle in Singur with JSW’s EV plans — angle score 2 < 6
+- drop — Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far — angle score 1 < 6
+- drop — Sold SIM cards, cleaned hotel rooms, and started OYO at 19: Ritesh Agarwal shares his story after IPO success — safety: UNSAFE (Topic is a private individual on their own.)
+- drop — SpiceJet crisis deepens as pilots' body asks DGCA to stop airline's operations until staff dues are cleared — angle score 2 < 6
+- drop — SpiceJet faces fresh setback: Lessors seek deregistration of six grounded Boeing 737 aircraft amid financial woes — angle score 2 < 6
+- drop — Adani-Gangwal Airline Deal? What We Know About the New Aviation Venture — angle score 1 < 6
+- drop — India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners? — angle score 0 < 6
+- drop — Understanding how to build financial resources for retirement — angle score 0 < 6
+- drop — NDMC to assess low-emission zones in markets, prepare EV transition roadmap — angle score 0 < 6
+- drop — Indian banks face worst cash crunch since 2010 on tax drain — angle score 2 < 6
+- drop — Capital One to buy Cars.com for about $993 million — no verifiable fact in the last 24 h; resting
+- drop — Oil price jumps over 3% after latest Middle East tanker attacks – as it happened — safety: UNSAFE (Involves violence and attacks.)
+- KEEP — harry potter series fan reactions — PICKED: score 9, $2 billion TV remake budget
+- KEEP — Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain — runner-up: score 8, Potential £1.5 bn cinema chain takeover
+- KEEP — Sagar Defence IPO: Autonomous growth, at premium valuations — runner-up: score 7, IPO valuation and premium
+- KEEP — 'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations — runner-up: score 7, Box office numbers vs analyst forecasts
+- KEEP — Gold poised for worst year since 2013 and first annual fall in four years — runner-up: score 6, Gold price decline with historic comparison
+- KEEP — Dune (2021 film) — runner-up: score 9, Budget vs worldwide gross
+- KEEP — Dune: Part Two — runner-up: score 9, Budget and box office performance
+- KEEP — Avengers: Doomsday — runner-up: score 8, Marvel blockbuster budget vs box office
+- KEEP — Dune: Part Three — runner-up: score 8, Sequel budget and box office expectations
+- KEEP — Avengers: Secret Wars — runner-up: score 8, Marvel ensemble cost and revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, Prize fund and sponsorship
