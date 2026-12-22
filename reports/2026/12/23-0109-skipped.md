@@ -1,0 +1,67 @@
+# Skipped slot — 20261223-0109
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-22T19:39:26.590708+00:00
+
+## Topic decisions
+- drop — Frankie Valli — safety: UNSAFE (Individual person, not a company.)
+- drop — Lance Henriksen — safety: UNSAFE (Individual person, not a company.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves crime and death.)
+- drop — XXXX (beer) — angle score 3 < 6
+- drop — Nick Cannon — safety: UNSAFE (Individual person, not a company.)
+- drop — The Four Seasons (band) — angle score 2 < 6
+- drop — 2027 PDC World Darts Championship — angle score 5 < 6
+- drop — Bob Gaudio — safety: UNSAFE (Individual person, not a company.)
+- drop — Ray Gunn — safety: UNSAFE (Individual person, not a company.)
+- drop — Carlos Tevez — safety: UNSAFE (Individual person, not a company.)
+- drop — Carol Kirkwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Mariah Carey — safety: UNSAFE (Individual person, not a company.)
+- drop — Timothée Chalamet — safety: UNSAFE (Individual person, not a company.)
+- drop — Florence Pugh — safety: UNSAFE (Individual person, not a company.)
+- drop — Winter solstice — angle score 0 < 6
+- drop — Ah Meng — safety: UNSURE (Unclear entity, possibly person or brand.)
+- drop — kentucky basketball — angle score 4 < 6
+- drop — stock market — angle score 5 < 6
+- drop — princess charlotte pink manicure — safety: UNSAFE (Involves a minor (11 years old).)
+- drop — inter vs lazio — angle score 5 < 6
+- drop — rrb je result — angle score 0 < 6
+- drop — inter - lazio — angle score 5 < 6
+- drop — andy dalton passes joe montana — safety: UNSAFE (Topic is a person (athlete).)
+- drop — avengers doomsday audience scores drop — angle score 3 < 6
+- drop — barnet vs leicester city — angle score 3 < 6
+- drop — freida pinto — safety: UNSAFE (Topic is a person (actor).)
+- drop — jarrod agen — safety: UNSAFE (Topic is a person (executive).)
+- drop — davidson basketball — angle score 3 < 6
+- drop — cody campbell texas tech ncaa — safety: UNSAFE (Topic is a person (booster).)
+- drop — anya taylor-joy — safety: UNSAFE (Topic is a person (actor).)
+- drop — gotham — safety: UNSURE (Ambiguous title, unclear context.)
+- drop — one night only — safety: UNSURE (Ambiguous title, unclear context.)
+- drop — maradona — safety: UNSAFE (Involves death, court case, and private individual.)
+- drop — Festive 1p supermarket veg sale causes farmer fury — tried: no clean topic name for a news headline
+- drop — China and EU criticise US move to restrict AI chip exports — safety: UNSAFE (Involves politicians and international political relations.)
+- drop — 'They could end up being your boss': The risks and rewards of workplace romances — angle score 2 < 6
+- drop — Sagar Defence IPO: Autonomous growth, at premium valuations — tried: only 0 usable news source(s)
+- drop — Advantage India? — safety: UNSURE (Ambiguous title, likely political or nationalistic context.)
+- drop — India draws back tech talent amid US immigration uncertainty and layoffs — safety: UNSAFE (Involves US immigration policy and political uncertainty.)
+- drop — CFO Story Club puts tough financial questions to India’s finance leaders — angle score 2 < 6
+- drop — Anthropic AI agents lied, cheated more than company knew, independent evaluator says — angle score 3 < 6
+- drop — Shoppers Stop opens fifth Noida store at Central Ikon, expands department store network across 75 cities — angle score 5 < 6
+- drop — HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems — angle score 4 < 6
+- drop — Wow! Momo enters India's burger market with Drip Burger; mulls  ₹50 crore investment to take on McDonald's, Burger King — safety: UNSURE (classifier gave no answer)
+- drop — Adani-Gangwal Airline Deal? What We Know About the New Aviation Venture — tried: only 0 usable news source(s)
+- drop — India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners? — safety: UNSAFE (Involves government policy and regulatory compliance.)
+- drop — Understanding how to build financial resources for retirement — angle score 1 < 6
+- drop — NDMC to assess low-emission zones in markets, prepare EV transition roadmap — safety: UNSAFE (Involves government body and policy implementation.)
+- drop — Indian banks face worst cash crunch since 2010 on tax drain — safety: UNSAFE (Involves government tax policy and fiscal impact.)
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — safety: UNSAFE (Involves specific private individuals (CEOs/investors).)
+- drop — Capital One to buy Cars.com for about $993 million — no verifiable fact in the last 24 h; resting
+- KEEP — Gold loans shine amid growing risks — PICKED: score 6, growth of gold-backed lending
+- KEEP — Dune (2021 film) — runner-up: score 9, Production cost vs global box office
+- KEEP — Dune: Part Two — runner-up: score 9, Box office records and streaming rights
+- KEEP — Dune: Part Three — runner-up: score 8, Budget and anticipated box office
+- KEEP — Avengers: Doomsday — runner-up: score 7, Box office vs production cost
+- KEEP — Avengers: Secret Wars — runner-up: score 7, Franchise revenue and licensing
+- KEEP — Ramayana (2026 film) — runner-up: score 6, Budget and regional box office
