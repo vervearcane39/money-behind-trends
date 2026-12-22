@@ -1,0 +1,103 @@
+# Jumanji Open World — 20261223-0231
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-22T21:01:10.111373+00:00
+- **Trend:** "jumanji open world" via google_trends (IN)
+- **Angle:** expected holiday box office
+
+## Every candidate fact and its checks
+- **Jumanji: Open World premiered in Paris on December 12, 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **Principal photography began on November 11, 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - FAIL `g_on_topic` — fact does not name the topic 'Jumanji Open World'
+- **The film is scheduled to be theatrically released in the United States on December 25, 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - FAIL `g_on_topic` — fact does not name the topic 'Jumanji Open World'
+- **The film's complete title was revealed as Jumanji: Open World during the CinemaCon 2026 presentation in April 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (817 words): https://en.wikipedia.org/w/index.php?title=Jumanji%3A%20Open%20World&oldid=1392876121
+- The Guardian (444 words): https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle
+- Variety (629 words): https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/
+- Variety (306 words): https://variety.com/2024/film/news/jumanji-3-release-date-december-2026-1236192888/
+- Variety (375 words): https://variety.com/2025/film/markets-festivals/dwayne-johnson-weight-loss-chicken-man-movie-1236512134/
+- Variety (256 words): https://variety.com/2026/film/news/jumanji-3-release-date-christmas-avengers-doomsday-dune-3-1236697974/
+- Variety (353 words): https://variety.com/2026/film/news/jumanji-3-title-open-world-trailer-cinemacon-robin-williams-tribute-1236720655/
+- Variety (256 words): https://variety.com/2026/film/news/jumanji-3-trailer-dwayne-johnson-kevin-hart-open-world-1236706410/
+
+## Topic decisions
+- drop — Frankie Valli — safety: UNSAFE (Individual person, not a company.)
+- drop — Lance Henriksen — safety: UNSAFE (Individual person, not a company.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves crime and death.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Nick Cannon — safety: UNSAFE (Individual person, not a company.)
+- drop — The Four Seasons (band) — angle score 3 < 6
+- drop — Bob Gaudio — safety: UNSAFE (Individual person, not a company.)
+- drop — Ray Gunn — safety: UNSAFE (Individual person, not a company.)
+- drop — Carlos Tevez — safety: UNSAFE (Individual person, not a company.)
+- drop — Carol Kirkwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Mariah Carey — safety: UNSAFE (Individual person, not a company.)
+- drop — Timothée Chalamet — safety: UNSAFE (Individual person, not a company.)
+- drop — Florence Pugh — safety: UNSAFE (Individual person, not a company.)
+- drop — Winter solstice — angle score 0 < 6
+- drop — Ramayana (2026 film) — angle score 5 < 6
+- drop — Ah Meng — safety: UNSURE (Unclear entity, possibly person or brand.)
+- drop — robinhood — safety: UNSAFE (Headlines involve politicians and political accounts.)
+- drop — blizzard warning — safety: UNSAFE (Involves disasters and weather emergencies.)
+- drop — bank — safety: UNSAFE (Headlines involve cyberattack and crime.)
+- drop — cedar park — safety: UNSAFE (Headlines involve police investigation and threat.)
+- drop — dawood ibrahim karachi — safety: UNSAFE (Involves a criminal and private individual.)
+- drop — sheridan refunded jennifer lawrence lessons — safety: UNSAFE (Involves private individuals (actors).)
+- drop — chris johnson — safety: UNSAFE (Involves a private individual (athlete).)
+- drop — morgan freeman — safety: UNSAFE (Involves a private individual (actor).)
+- drop — sporting vs estoril — angle score 4 < 6
+- drop — meta ai — angle score 2 < 6
+- drop — annabel bowlen — safety: UNSAFE (Headline involves death of a private individual.)
+- drop — fabrizio romano — safety: UNSAFE (Involves a private individual (journalist).)
+- drop — cap — safety: UNSAFE (Headlines involve political legislation and controversy.)
+- drop — kiss — safety: UNSAFE (Headlines involve sexual assault and crime.)
+- drop — kanye west — safety: UNSAFE (Topic is a person on their own.)
+- drop — timothee chalamet — safety: UNSAFE (Topic is a person on their own.)
+- drop — Festive 1p supermarket veg sale causes farmer fury — angle score 3 < 6
+- drop — China and EU criticise US move to restrict AI chip exports — safety: UNSAFE (Involves politicians and international political relations.)
+- drop — 'They could end up being your boss': The risks and rewards of workplace romances — angle score 0 < 6
+- drop — Sagar Defence IPO: Autonomous growth, at premium valuations — tried: no clean topic name for a news headline
+- drop — Advantage India? — safety: UNSURE (Ambiguous title, likely political or economic policy.)
+- drop — India draws back tech talent amid US immigration uncertainty and layoffs — safety: UNSAFE (Involves immigration policy and political uncertainty.)
+- drop — CFO Story Club puts tough financial questions to India’s finance leaders — angle score 2 < 6
+- drop — Gold loans shine amid growing risks — angle score 5 < 6
+- drop — Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids — safety: UNSAFE (Involves ongoing court case and minors.)
+- drop — Anthropic AI agents lied, cheated more than company knew, independent evaluator says — angle score 2 < 6
+- drop — Shoppers Stop opens fifth Noida store at Central Ikon, expands department store network across 75 cities — angle score 4 < 6
+- drop — HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems — angle score 3 < 6
+- drop — India's push to insure every vehicle: What stricter compliance could mean for two-wheeler owners? — safety: UNSAFE (Involves government policy and regulatory compliance.)
+- drop — Understanding how to build financial resources for retirement — angle score 1 < 6
+- drop — NDMC to assess low-emission zones in markets, prepare EV transition roadmap — safety: UNSAFE (Involves government body and policy planning.)
+- drop — Indian banks face worst cash crunch since 2010 on tax drain — safety: UNSAFE (Involves tax policy and government fiscal impact.)
+- KEEP — jumanji open world — PICKED: score 7, expected holiday box office
+- KEEP — Adani-Gangwal Airline Deal? What We Know About the New Aviation Venture — runner-up: score 7, Aviation venture investment valuation
+- KEEP — supercopa de italia — runner-up: score 6, broadcast rights and prize money
+- KEEP — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — runner-up: score 6, Executive stake sale valuation
+- KEEP — Dune (2021 film) — runner-up: score 9, budget vs worldwide gross
+- KEEP — Dune: Part Two — runner-up: score 9, budget and opening weekend gross
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and sequel earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 8, Marvel franchise revenue potential
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and sponsorship
