@@ -1,0 +1,83 @@
+# Cars.com — 20261223-2038
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-23T15:08:14.861243+00:00
+- **Trend:** "Capital One to buy Cars.com for about $993 million" via feed
+- **Angle:** $993 million acquisition price
+
+## Every candidate fact and its checks
+- **In December 2026, Capital One agreed to acquire Cars.com for $993 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=Cars.com&oldid=1392905855
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Cars.com&oldid=1392905855
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (473 words): https://en.wikipedia.org/w/index.php?title=Cars.com&oldid=1392905855
+- CNBC (162 words): https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
+
+## Topic decisions
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Topic is a specific individual.)
+- drop — Frankie Valli — safety: UNSAFE (Topic is a specific individual.)
+- drop — Richard Portnow — safety: UNSAFE (Topic is a specific individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — XXXX (beer) — angle score 1 < 6
+- drop — Rav Wilding — safety: UNSAFE (Topic is a specific individual.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Topic involves crime and death.)
+- drop — Nick Cannon — safety: UNSAFE (Topic is a specific individual.)
+- drop — PMSF — safety: UNSURE (Acronym is ambiguous without context.)
+- drop — Bo Bragason — safety: UNSAFE (Topic is a specific individual.)
+- drop — Sam Neill — safety: UNSAFE (Topic is a specific individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a specific individual.)
+- drop — Benjamin Evan Ainsworth — safety: UNSAFE (Topic is a specific individual.)
+- drop — Lance Henriksen — safety: UNSAFE (Topic is a specific individual.)
+- drop — Lauren Boebert — safety: UNSAFE (Topic is a politician.)
+- drop — John McEntee (political aide) — safety: UNSAFE (Political aide involves politicians and political parties.)
+- drop — csptcl admit card — angle score 0 < 6
+- drop — kiyomi mcmiller — safety: UNSAFE (Topic is a person on their own.)
+- drop — steelers mike mccarthy frustration — safety: UNSAFE (Topic is a person on their own.)
+- drop — colossal biosciences dire wolf project — angle score 2 < 6
+- drop — samay raina — safety: UNSAFE (Topic is a person on their own.)
+- drop — gill kohli rohit odi rankings — safety: UNSAFE (Topic is a person on their own.)
+- drop — discord downdetector — angle score 0 < 6
+- drop — voyager 1 — angle score 5 < 6
+- drop — stephanie ruhle — safety: UNSAFE (Topic is a person on their own.)
+- drop — fidelity international data theft — safety: UNSAFE (Involves crime (cyber-attack/data theft).)
+- drop — jaron keawe sagapolutele — safety: UNSAFE (Topic is a person on their own.)
+- drop — forex factory — angle score 0 < 6
+- drop — Pet owners given more information on vet costs as reforms kick in — angle score 5 < 6
+- drop — Why new US chip controls will be all but impossible to enforce — safety: UNSAFE (Involves government policy and political enforcement.)
+- drop — Anthropic's internal AI agents could cheat safety controls, report says — angle score 4 < 6
+- drop — 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic — no verifiable fact in the last 24 h; resting
+- drop — Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed — safety: UNSAFE (Involves accidents, disasters, or operational disruptions.)
+- drop — Mercury concerns: India looks to phase out mercury-based thermometers and BP monitors — safety: UNSAFE (Involves health or medical claims and devices.)
+- drop — Telangana plans capital subsidy of up to 25% for chip units — safety: UNSAFE (Involves government policy and political administration.)
+- drop — Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch — safety: UNSAFE (Involves crime (seizure) and legal disputes.)
+- drop — Tata Sons chair Chandra strikes caution, offers little vision for future in annual employee letter — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Adani reclaims richest Indian spot in 2026 Forbes List, Ambani &amp; Savitri Jindal follow: How rankings changed from 2025 — safety: UNSAFE (Topic is specific private individuals.)
+- drop — Unstoppable Nashik: CREDAI Nashik Metro outlines investment opportunities beyond Kumbh 2027 — safety: UNSAFE (Involves religious festival (Kumbh) context.)
+- drop — Deeper than rankings, the new compass guiding India’s global business aspirants — angle score 2 < 6
+- drop — Launching a new product? Here's how brands can make a bigger impact with digital advertising — angle score 2 < 6
+- drop — NCERT textbooks for Classes 10-12 under preparation, states can add regional history: Pralhad Joshi — safety: UNSAFE (Involves politicians and government education policy.)
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — safety: UNSAFE (Topic is specific private individuals.)
+- drop — Home Bargains pays out near £60m dividend to one of Britain’s richest families — safety: UNSAFE (Focuses on private individuals/families.)
+- drop — Cancelled Nvidia orders spark glut in secondhand AI chip market — angle score 4 < 6
+- drop — ‘A unique, safe place’: community mourns loss of rail ticket office in digital era — safety: UNSAFE (Involves mourning and loss of service.)
+- drop — Bank holidays in 2027: Banks to remain closed for over 100 days in 2027; check the complete month-wise holiday and long-weekend list — angle score 1 < 6
+- KEEP — Capital One to buy Cars.com for about $993 million — PICKED: score 9, $993 million acquisition price
+- KEEP — India set to account for 25% of global IPO volumes in 2026 as listing activity broadens: Redseer — runner-up: score 8, projected IPO market share
+- KEEP — Imperial Brands receives ‘best and final’ takeover offer, as Santa rally drives FTSE 100 higher – business live — runner-up: score 8, best‑and‑final takeover offer
+- KEEP — petrol diesel price — runner-up: score 7, price reduction per litre
+- KEEP — al nassr vs al ahli — runner-up: score 7, broadcast rights and ticket sales
+- KEEP — Is SpiceJet getting a new owner? Multiple investors show interest in takeover — runner-up: score 7, potential acquisition valuation
+- KEEP — Festive 1p supermarket veg sale causes farmer fury — runner-up: score 6, price cut effect on farmers
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, production cost and sequel earnings
+- KEEP — Avengers: Secret Wars — runner-up: score 8, production cost vs franchise earnings
+- KEEP — The Legend of Zelda (film) — runner-up: score 7, budget and franchise revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and sponsorship
