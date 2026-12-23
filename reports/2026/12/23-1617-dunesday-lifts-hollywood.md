@@ -1,0 +1,72 @@
+# 'Dunesday' lifts Hollywood — 20261223-1617
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-23T10:47:56.746583+00:00
+- **Trend:** "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic" via feed
+- **Angle:** cumulative box office milestone
+
+## Sources fetched
+- BBC (361 words): https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss
+
+## Topic decisions
+- drop — Tommy DeVito (American football) — safety: UNSAFE (Topic is a specific individual.)
+- drop — Frankie Valli — safety: UNSAFE (Topic is a specific individual.)
+- drop — Richard Portnow — safety: UNSAFE (Topic is a specific individual.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — XXXX (beer) — angle score 2 < 6
+- drop — Rav Wilding — safety: UNSAFE (Topic is a specific individual.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Topic involves crime and death.)
+- drop — Nick Cannon — safety: UNSAFE (Topic is a specific individual.)
+- drop — PMSF — safety: UNSURE (Acronym is ambiguous without context.)
+- drop — Bo Bragason — safety: UNSAFE (Topic is a specific individual.)
+- drop — Sam Neill — safety: UNSAFE (Topic is a specific individual.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a specific individual.)
+- drop — Benjamin Evan Ainsworth — safety: UNSAFE (Topic is a specific individual.)
+- drop — Lance Henriksen — safety: UNSAFE (Topic is a specific individual.)
+- drop — Lauren Boebert — safety: UNSAFE (Topic is a politician.)
+- drop — John McEntee (political aide) — safety: UNSAFE (Involves a private individual and political aide.)
+- drop — friday ott releases — angle score 5 < 6
+- drop — centerpoint outage — safety: UNSAFE (Involves disaster, emergency operations, and severe storms.)
+- drop — dl83 — angle score 1 < 6
+- drop — tovino — safety: UNSAFE (Person on their own; headlines mention controversy.)
+- drop — mohammed shami — safety: UNSAFE (Person on their own; involves politicians and politics.)
+- drop — ps4 — angle score 4 < 6
+- drop — grindr — safety: UNSAFE (Headlines involve crime, sexual abuse, and court cases.)
+- drop — weather near me — safety: UNSAFE (Headlines involve severe weather threats and storms.)
+- drop — melbourne united — angle score 5 < 6
+- drop — defense rankings week 16 — angle score 0 < 6
+- drop — power outage — safety: UNSAFE (Involves disaster, severe storms, and emergency services.)
+- drop — invincible — angle score 3 < 6
+- drop — Pet owners given more information on vet costs as reforms kick in — safety: UNSAFE (Involves health and medical claims/costs.)
+- drop — Why new US chip controls will be all but impossible to enforce — safety: UNSAFE (Involves government policy and political regulation.)
+- drop — Festive 1p supermarket veg sale causes farmer fury — angle score 2 < 6
+- drop — China and EU criticise US move to restrict AI chip exports — safety: UNSAFE (Involves international politics and government trade policy.)
+- drop — Nifty may rally to 29,500 by December 2027: Emkay — angle score 3 < 6
+- drop — Vivo V80 FE review: The mid-ranger with expensive taste — angle score 4 < 6
+- drop — Swaroop Agri Sciences sets up Cambodian subsidiary to expand Southeast Asia presence — angle score 5 < 6
+- drop — Andhra Pradesh CM lays foundation for ₹5,194-crore green steel plant in Vizianagaram — safety: UNSAFE (Involves a politician (CM) in the headline.)
+- drop — Sensex today | Stock Market Live: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% — angle score 0 < 6
+- drop — From selling SIM cards to a $2.8 billion company: How Ritesh Agarwal built OYO from the ground up — safety: UNSAFE (Topic centers on a specific individual (Ritesh Agarwal).)
+- drop — Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years — safety: UNSAFE (Topic centers on a specific individual (Tarun Chhabra).)
+- drop — From stitching bags to building a  ₹75 crore brand: How Bihar's Veena Devi turned thekua into a business — safety: UNSAFE (Topic centers on a specific individual (Veena Devi).)
+- drop — Launching a new product? Here's how brands can make a bigger impact with digital advertising — angle score 2 < 6
+- drop — NCERT textbooks for Classes 10-12 under preparation, states can add regional history: Pralhad Joshi — safety: UNSAFE (Involves a politician (Pralhad Joshi) and education policy.)
+- drop — ESG Leadership Programme 2027: The Economic Times x NTU Singapore bring executive sustainability education to business leaders — angle score 1 < 6
+- drop — Indian Bank internet banking outage enters fourth day, affecting 1.2 cr customers — angle score 0 < 6
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — safety: UNSAFE (Topic centers on specific individuals (Roberts, Blavatnik).)
+- drop — Capital One to buy Cars.com for about $993 million — used in the last 7 days
+- drop — Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live — angle score 5 < 6
+- drop — Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says — angle score 4 < 6
+- KEEP — 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic — PICKED: score 9, cumulative box office milestone
+- KEEP — Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth — runner-up: score 9, massive AI partnership valuation
+- KEEP — India targets 24x7 affordable power in 2027, but Rs 7 lakh cr discoms' losses pose hurdle — runner-up: score 8, state utility losses and investment
+- KEEP — williams f1 — runner-up: score 7, team budget and development costs
+- KEEP — Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline — runner-up: score 7, airline IPO valuation and fleet spend
+- KEEP — ea — runner-up: score 6, membership pricing and revenue forecast
+- KEEP — UK’s north-south house price divide ‘narrowest for 15 years’, data shows — runner-up: score 6, regional house price gap narrowing
+- KEEP — Dune: Part Three — runner-up: score 9, production cost and franchise revenue
+- KEEP — Avengers: Secret Wars — runner-up: score 9, budget, marketing spend, global box office
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs projected box office
+- KEEP — The Legend of Zelda (film) — runner-up: score 7, adaptation budget and merchandising sales
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and ticket revenue
