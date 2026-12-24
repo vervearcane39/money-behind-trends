@@ -1,0 +1,91 @@
+# Encompass Design India — 20261225-0041
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-24T19:11:50.998830+00:00
+- **Trend:** "Encompass Design India PAT jumps 83 pc in H1 FY27 as consumer brands contribute 60 pc of EBITDA" via feed
+- **Angle:** EBITDA surge driven by consumer brands
+
+## Every candidate fact and its checks
+- **Consumer brands accounted for 26 per cent of revenue in FY25.**
+  - source: https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/encompass-design-india-pat-jumps-83-pc-in-h1-fy27-as-consumer-brands-contribute-60-pc-of-ebitda/articleshow/137021133.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Encompass Design India'
+- **Consumer brands accounted for 33 per cent of revenue in FY26.**
+  - source: https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/encompass-design-india-pat-jumps-83-pc-in-h1-fy27-as-consumer-brands-contribute-60-pc-of-ebitda/articleshow/137021133.cms
+  - FAIL `g_on_topic` — fact does not name the topic 'Encompass Design India'
+- **India's population grew to approximately 1.464 billion in 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=India&oldid=1393048864
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=India&oldid=1393048864
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (12198 words): https://en.wikipedia.org/w/index.php?title=India&oldid=1393048864
+- The Economic Times (669 words): https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/encompass-design-india-pat-jumps-83-pc-in-h1-fy27-as-consumer-brands-contribute-60-pc-of-ebitda/articleshow/137021133.cms
+- india.gov.in (archived) (720 words): https://web.archive.org/web/20170204121208/https://india.gov.in/india-glance/national-symbols
+- india.gov.in (archived) (720 words): https://web.archive.org/web/20210418054958/https://www.india.gov.in/india-glance/national-symbols
+
+## Topic decisions
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Clint Eastwood filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Avengers: Doomsday — angle score 0 < 6
+- drop — Scott Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sondra Locke — safety: UNSAFE (Topic is a person on their own.)
+- drop — Personal life of Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Francesca Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Frances Fisher — safety: UNSAFE (Topic is a person on their own.)
+- drop — Kyle Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dune: Part Three — angle score 0 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Alison Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dina Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Carmel-by-the-Sea, California — angle score 0 < 6
+- drop — XXXX (beer) — angle score 0 < 6
+- drop — HTTP — angle score 0 < 6
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 0 < 6
+- drop — The Legend of Zelda (film) — angle score 0 < 6
+- drop — Juror No. 2 — angle score 0 < 6
+- drop — Dina Ruiz — safety: UNSAFE (Topic is a person on their own.)
+- drop — Unforgiven — safety: UNSURE (Ambiguous title, could be film or other media.)
+- drop — meghan markle princess lilibet video — safety: UNSAFE (Involves minors and private individuals.)
+- drop — birthday wishes — safety: UNSAFE (Headlines involve a specific actor (Anil Kapoor).)
+- drop — nba games today — angle score 0 < 6
+- drop — happy christmas day — safety: UNSAFE (Headlines involve King Charles, a private individual.)
+- drop — bitcoin zcash price rally anthropic — tried: only 0 usable news source(s)
+- drop — pete hegseth — safety: UNSAFE (Involves a politician and military figures.)
+- drop — xo kitty season 4 — angle score 0 < 6
+- drop — ceramica cleopatra vs al ahly — angle score 0 < 6
+- drop — skye nicolson — safety: UNSAFE (Topic is a person (boxer) on their own.)
+- drop — alex singleton — safety: UNSAFE (Topic is a person (athlete) on their own.)
+- drop — dev — safety: UNSAFE (Headlines involve religious pilgrimage and temples.)
+- drop — today — safety: UNSAFE (Headlines mention political questions and government deals.)
+- drop — merry christmas song — angle score 0 < 6
+- drop — horror movies — angle score 0 < 6
+- drop — sandeep reddy vanga — safety: UNSAFE (Topic is a person (influencer) on their own.)
+- drop — ozempic — safety: UNSAFE (Involves health/medical claims and celebrity rumors.)
+- drop — norad response to peta — angle score 0 < 6
+- drop — christmas card — safety: UNSAFE (Headlines involve Kate Middleton and a minor.)
+- drop — once upon a time in hollywood — angle score 0 < 6
+- drop — Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover — tried: no clean topic name for a news headline
+- drop — Sale of Meta smart glasses banned in Netherlands — angle score 5 < 6
+- drop — US and China agree to extend trade truce by six months — safety: UNSAFE (Involves politicians and international political relations.)
+- drop — Pet owners given more information on vet costs as reforms kick in — angle score 4 < 6
+- drop — Centre proposes risk-based approach to AI regulation — safety: UNSAFE (Involves government policy and political administration.)
+- drop — Govt seeks to make internet safer, hold platforms accountable — safety: UNSAFE (Involves government policy and political administration.)
+- drop — Panel seeks grade-wise MSP, national strategy to boost wool production — safety: UNSAFE (Involves government policy and political administration.)
+- drop — SC orders no coercive steps against Kolathur residents — safety: UNSAFE (Involves ongoing court case and legal dispute.)
+- drop — J&K records a 13-fold rise in annual industrial investment under NCSS — safety: UNSAFE (Involves government policy and political administration.)
+- drop — Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds — safety: UNSAFE (Involves crime and criminal proceedings.)
+- drop — Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know — safety: UNSAFE (Involves ongoing court case and legal dispute.)
+- drop — Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral — angle score 3 < 6
+- drop — Murugan Idli opens its first Delhi outlet: What is restaurant bringing to national capital from Madurai? Check location — angle score 2 < 6
+- drop — Imperial likely to back 'final' $38 bn offer from Altria &amp; Japan Tobacco — no business angle returned
+- drop — Shukra Medtech recommends 1:1 bonus issue — angle score 5 < 6
+- drop — Apple eyes mega 2027 launch for iPhone's 20th birthday — angle score 4 < 6
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — angle score 5 < 6
+- KEEP — Encompass Design India PAT jumps 83 pc in H1 FY27 as consumer brands contribute 60 pc of EBITDA — PICKED: score 7, EBITDA surge driven by consumer brands
+- KEEP — Giant airship company goes into administration — runner-up: score 6, administration financial fallout
+- KEEP — Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals — runner-up: score 6, considering fifth takeover proposal
