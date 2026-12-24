@@ -1,0 +1,75 @@
+# Mortgage Rates — 20261224-2034
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-24T15:04:05.558202+00:00
+- **Trend:** "mortgage rates" via google_trends (US)
+- **Angle:** National average rates and borrower impact
+
+## Sources fetched
+- Wikipedia (6432 words): https://en.wikipedia.org/w/index.php?title=Mortgage&oldid=1391447486
+- CNN (archived) (699 words): https://web.archive.org/web/20061205214127/http://money.cnn.com/2006/11/13/real_estate/the_buy_down/index.htm?postversion=2006111316
+- fdic.gov (archived) (6043 words): https://web.archive.org/web/20080917020652/http://www.fdic.gov/news/news/press/2008/pr08060a.html
+- treasury.gov (445 words): https://home.treasury.gov/news/press-releases/hp1102
+
+## Topic decisions
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Clint Eastwood filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Scott Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sondra Locke — safety: UNSAFE (Topic is a person on their own.)
+- drop — Personal life of Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Francesca Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Frances Fisher — safety: UNSAFE (Topic is a person on their own.)
+- drop — Kyle Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Alison Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dina Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Carmel-by-the-Sea, California — angle score 2 < 6
+- drop — XXXX (beer) — angle score 1 < 6
+- drop — HTTP — angle score 0 < 6
+- drop — Dina Ruiz — safety: UNSAFE (Topic is a person on their own.)
+- drop — Unforgiven — safety: UNSURE (Ambiguous title, could be film or other media.)
+- drop — sylvester stallone — safety: UNSAFE (Topic is a specific individual person.)
+- drop — sarkari wardi cm kamal payment status — safety: UNSAFE (Involves politicians and political parties.)
+- drop — ex-hr warns microsoft buyout rejection — angle score 5 < 6
+- drop — rodri barcelona — safety: UNSAFE (Topic is a specific athlete individual.)
+- drop — ageing — safety: UNSAFE (Involves health and medical claims.)
+- drop — james o'halloran price is right — safety: UNSAFE (Topic is a specific individual person.)
+- drop — paapa essiedu — safety: UNSAFE (Topic is a specific actor individual.)
+- drop — tinubu — safety: UNSAFE (Involves politicians and elections.)
+- drop — 500000 scratch off sold before christmas — angle score 4 < 6
+- drop — kelly ripa — safety: UNSAFE (Topic is a specific individual person.)
+- drop — horacio beamonte — safety: UNSAFE (Involves death of a person.)
+- drop — bills vs broncos — angle score 3 < 6
+- drop — Sale of Meta smart glasses banned in Netherlands — angle score 2 < 6
+- drop — US and China agree to extend trade truce by six months — safety: UNSAFE (Involves politicians and international politics.)
+- drop — Giant airship company goes into administration — angle score 5 < 6
+- drop — Pet owners given more information on vet costs as reforms kick in — safety: UNSAFE (Involves health and medical services.)
+- drop — Centre eyes over ₹35,000 cr forex savings, more than 1 lakh jobs through aircraft manufacturing push — safety: UNSAFE (Involves government policy and political entity.)
+- drop — Four new six-lane elevated corridors proposed around Chennai at ₹8,385 crore: Gadkari — safety: UNSAFE (Involves a politician and government infrastructure.)
+- drop — CSB Bank flags cyberattack after suspicious transactions in customer accounts: Are your deposits safe? What to know — safety: UNSAFE (Involves cybercrime and security breach.)
+- drop — Who is Tom Lee? Fundstrat co-founder defends whopping $188 Million Bitmine pay package — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Shukra Medtech recommends 1:1 bonus issue — angle score 5 < 6
+- drop — Trust, not code, will be the real infrastructure in the age of AI — angle score 2 < 6
+- drop — PAC asks road ministry, NHAI to set up automated toll refund mechanism for incomplete highways — safety: UNSAFE (Involves government bodies and political oversight.)
+- drop — No more sneaky discounts? New e-commerce rules set to kick in from January 1 — safety: UNSAFE (Involves government regulation and policy.)
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — safety: UNSAFE (Topic centers on specific individuals.)
+- drop — Santa rally lifts Wall Street, after London stock market hits two-week closing high – business live — angle score 5 < 6
+- drop — UK faces biggest drop in real wages since Liz Truss premiership, economists warn — safety: UNSAFE (References a specific politician (Liz Truss).)
+- drop — What is a Santa rally and why does it happen? — angle score 4 < 6
+- drop — Why India’s plan for your social media feed could worry Big Tech — safety: UNSAFE (Involves government regulation of tech industry.)
+- KEEP — mortgage rates — PICKED: score 9, National average rates and borrower impact
+- KEEP — Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover — runner-up: score 9, £30bn takeover valuation
+- KEEP — ER&D firm Quest Global files papers for ₹10,766-crore IPO — runner-up: score 9, ₹10,766‑crore IPO valuation
+- KEEP — toyota ebella discount — runner-up: score 8, Discount amount and EV market share
+- KEEP — Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal — runner-up: score 8, ₹186‑crore bulk‑deal valuation
+- KEEP — Royal Enfield maker Eicher Motors invests  ₹43 crore in Bounce as EV startup raises  ₹225 crore: What the deal means — runner-up: score 8, ₹43‑crore strategic investment
+- KEEP — Godrej Foods likely to outpace 5-year growth plan as consumer business takes off — runner-up: score 7, Projected revenue growth vs plan
+- KEEP — Small net FDI inflow of $42 million in Oct after worst month in over 15 years — runner-up: score 7, FDI inflow amount analysis
+- KEEP — Apple eyes mega 2027 launch for iPhone's 20th birthday — runner-up: score 6, projected iPhone sales revenue
+- KEEP — ‘Collective independence’: how one UK department store has bucked the trend to thrive — runner-up: score 6, store's revenue growth story
+- KEEP — Dune: Part Three — runner-up: score 9, Sequel budget and franchise earnings
+- KEEP — Avengers: Doomsday — runner-up: score 8, Box office vs production budget
+- KEEP — The Legend of Zelda (film) — runner-up: score 8, Franchise box office and licensing
+- KEEP — The Further Mis-Adventures of Cliff Booth — runner-up: score 7, Production cost vs streaming deal
+- KEEP — Juror No. 2 — runner-up: score 6, Indie film budget and festival sales
