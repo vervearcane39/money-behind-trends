@@ -1,0 +1,73 @@
+# Sensex Moneycontrol — 20261224-1622
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-24T10:52:53.360157+00:00
+- **Trend:** "sensex moneycontrol" via google_trends (IN)
+- **Angle:** Daily index movement and market cap impact
+
+## Sources fetched
+- The Economic Times (360 words): https://bfsi.economictimes.indiatimes.com/articles/sensex-gains-134-points-nifty-settles-above-25500-amid-cautious-trading/136982062
+- BusinessLine (458 words): https://www.thehindubusinessline.com/markets/equities-rebound-on-easing-crude-prices-snapping-two-session-losing-streak/article71849309.ece
+
+## Topic decisions
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Clint Eastwood filmography — safety: UNSAFE (Topic is a person on their own.)
+- drop — Scott Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Sondra Locke — safety: UNSAFE (Topic is a person on their own.)
+- drop — Personal life of Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Francesca Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Frances Fisher — safety: UNSAFE (Topic is a person on their own.)
+- drop — Kyle Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Alison Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dina Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Carmel-by-the-Sea, California — angle score 2 < 6
+- drop — XXXX (beer) — angle score 1 < 6
+- drop — HTTP — angle score 0 < 6
+- drop — Juror No. 2 — angle score 5 < 6
+- drop — Dina Ruiz — safety: UNSAFE (Topic is a person on their own.)
+- drop — Unforgiven — safety: UNSURE (Ambiguous title, could be film or other media.)
+- drop — sarfaraz khan — safety: UNSAFE (Topic is a specific individual person.)
+- drop — yashasvi jaiswal — safety: UNSAFE (Topic is a specific individual person.)
+- drop — josh brown — safety: UNSAFE (Topic is a specific individual person.)
+- drop — india vs sri lanka (dec 24, 2026) international cricket council pre match breakdown and analysis — tried: only 0 usable news source(s)
+- drop — consumers energy — angle score 4 < 6
+- drop — tax — angle score 3 < 6
+- drop — melbourne weather — angle score 1 < 6
+- drop — pittsburgh weather — angle score 1 < 6
+- drop — history — safety: UNSAFE (Headline mentions war and peace truce.)
+- drop — power outage near me — angle score 2 < 6
+- drop — friday — angle score 5 < 6
+- drop — jennifer aniston — safety: UNSAFE (Topic is a specific individual person.)
+- drop — am — safety: UNSURE (Ambiguous title, likely weather but unclear.)
+- drop — blade — safety: UNSAFE (Headline mentions specific actor Mahershala Ali.)
+- drop — US and China agree to extend trade truce by six months — safety: UNSAFE (Involves politicians and international political relations.)
+- drop — Pet owners given more information on vet costs as reforms kick in — angle score 4 < 6
+- drop — Why new US chip controls will be all but impossible to enforce — angle score 5 < 6
+- drop — Anthropic's internal AI agents could cheat safety controls, report says — angle score 2 < 6
+- drop — Sensex today | Stock Market Live: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers — angle score 5 < 6
+- drop — Sundaram-Clayton’s non-executive director quits, flags business impact of differences between Venu Srinivasan and Lakshmi Venu — safety: UNSAFE (Involves private individuals and internal corporate disputes.)
+- drop — Western Carriers sees US, EU, Canada trade deals as key growth catalyst for EXIM business — angle score 4 < 6
+- drop — Certus Capital looks beyond real estate to tap India’s corporate credit gap — angle score 5 < 6
+- drop — Lessons from Barbarians at the Gate: How media framing and public backlash influence companies — angle score 3 < 6
+- drop — Don't have space for solar? Mumbaikars can now install batteries to cut their power bills — angle score 4 < 6
+- drop — Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes — safety: UNSAFE (Involves a politician (Fadnavis) in business decision.)
+- drop — What term and payout age should a newborn's education plan have? — safety: UNSAFE (Involves minors (newborns) in financial planning.)
+- drop — The Simple-Living Socialist Behind Shriram Group’s ₹2 Lakh Crore Empire | R. Thyagarajan | The Quest — safety: UNSAFE (Topic is a specific private individual.)
+- drop — Banks seek to expand cyber insurance as AI risks mount — angle score 5 < 6
+- drop — Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik — safety: UNSAFE (Involves specific private individuals in transaction.)
+- drop — UK faces biggest drop in real wages since Liz Truss premiership, economists warn — safety: UNSAFE (References a specific politician (Liz Truss).)
+- drop — ‘Collective independence’: how one UK department store has bucked the trend to thrive — angle score 5 < 6
+- drop — `India’s first Telecom Manufacturing Zone set for groundbreaking in Gwalior — no business angle returned
+- KEEP — sensex moneycontrol — PICKED: score 7, Daily index movement and market cap impact
+- KEEP — After a record year, India's carmakers have a new road to navigate in 2027 — runner-up: score 7, Automaker sales forecasts 2027
+- KEEP — perth wildcats — runner-up: score 6, NBL ticket sales and betting turnover
+- KEEP — twilight — runner-up: score 6, Streaming licensing fees and DVD sales
+- KEEP — Foreign tourist arrivals in India slip below 2024 peak; tourism forex earnings also decline — runner-up: score 6, Tourism revenue decline
+- KEEP — VB Group obtains ₹125 crore construction finance from AU Small Finance Bank — runner-up: score 6, Construction loan issuance
+- KEEP — Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live — runner-up: score 6, London market rally and takeover bid
+- KEEP — Dune: Part Three — runner-up: score 9, Production budget vs expected global gross
+- KEEP — Avengers: Doomsday — runner-up: score 8, Marvel franchise box office projections
+- KEEP — The Legend of Zelda (film) — runner-up: score 7, Franchise merchandise and ticket sales forecast
+- KEEP — The Further Mis-Adventures of Cliff Booth — runner-up: score 6, Box office expectations for spin‑off
