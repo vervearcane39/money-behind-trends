@@ -1,0 +1,67 @@
+# Skipped slot — 20261226-0027
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-25T18:57:22.804447+00:00
+
+## Topic decisions
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — King (2026 film) — safety: UNSAFE (Film based on Shakespeare's King Lear, potentially religious/mythological.)
+- drop — Avengers: Doomsday — angle score 3 < 6
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 2 < 6
+- drop — Clint Eastwood filmography — safety: UNSAFE (Topic centers on a specific person.)
+- drop — Werwulf — safety: UNSURE (Unclear if product or person, insufficient context.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Sondra Locke — safety: UNSAFE (Topic is a person on their own.)
+- drop — Scott Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — Cédric Doumbé — safety: UNSAFE (Topic is a person on their own.)
+- drop — Personal life of Clint Eastwood — safety: UNSAFE (Involves a private individual.)
+- drop — Elizabeth Debicki — safety: UNSAFE (Topic is a person on their own.)
+- drop — Macaulay Culkin — safety: UNSAFE (Topic is a person on their own.)
+- drop — Nick Cannon — safety: UNSAFE (Topic is a person on their own.)
+- drop — XNXX — safety: UNSAFE (Adult content.)
+- drop — XXXX (beer) — angle score 1 < 6
+- drop — Frances Fisher — safety: UNSAFE (Topic is a person on their own.)
+- drop — Signal for Help — safety: UNSURE (Unclear if product or person, insufficient context.)
+- drop — Francesca Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — heat vs celtics — angle score 4 < 6
+- drop — plymouth nh flooding today — safety: UNSAFE (Involves natural disaster and flooding.)
+- drop — rome odunze — safety: UNSAFE (Topic is a person on their own.)
+- drop — xavier mckinney — safety: UNSAFE (Topic is a person on their own.)
+- drop — ben johnson — safety: UNSAFE (Topic is a person on their own.)
+- drop — playstation security warning ps5 — safety: UNSAFE (Involves hacking and security breach.)
+- drop — bears roster — angle score 2 < 6
+- drop — bhumi pednekar — safety: UNSAFE (Topic is a person on their own.)
+- drop — montez sweat — safety: UNSAFE (Topic is a person on their own.)
+- drop — once upon a time in hollywood — angle score 5 < 6
+- drop — when is the super bowl 2027 — tried: only 0 usable news source(s)
+- drop — nfl plus — angle score 5 < 6
+- drop — shahid kapoor — safety: UNSAFE (Topic is a person on their own.)
+- drop — salman khan birthday — safety: UNSAFE (Topic is a person on their own.)
+- drop — naga chaitanya — safety: UNSAFE (Topic is a person on their own.)
+- drop — george michael — safety: UNSAFE (Topic is a person on their own.)
+- drop — harry potter cast — safety: UNSAFE (Topic focuses on individuals, not the film.)
+- drop — hotel — safety: UNSAFE (Headlines involve harassment and court case.)
+- drop — Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover — tried: no clean topic name for a news headline
+- drop — Sale of Meta smart glasses banned in Netherlands — angle score 2 < 6
+- drop — US and China agree to extend trade truce by six months — safety: UNSAFE (Involves politicians and international political relations.)
+- drop — Giant airship company goes into administration — angle score 3 < 6
+- drop — Gujarat launches maiden CGD policy, targets LPG-free housing societies — safety: UNSAFE (Government policy and political administration.)
+- drop — Editorial. Threat intelligence — safety: UNSAFE (Implies security threats, crime, or terrorism.)
+- drop — AAI asks crisis-hit SpiceJet to vacate office space at various airports — angle score 4 < 6
+- drop — Over half of ransomware-hit Indian entities forced to pay $50,000 to $100,000 in recent years — safety: UNSAFE (Involves cybercrime and criminal activity.)
+- drop — Naidu inaugurates Red Balloon Aerospace’s Near-Space projects — safety: UNSAFE (Involves a politician (Naidu) in the title.)
+- drop — Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse? — safety: UNSAFE (Involves government tax policy and politics.)
+- drop — New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts — safety: UNSAFE (Government regulatory policy and compliance.)
+- drop — Sarvam AI FY26 results: Net loss widens to  ₹366 crore as GPU and infrastructure spending surges six-fold — tried: no clean topic name for a news headline
+- drop — Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital;  ₹700 cr fund to back AI and deeptech startups — safety: UNSAFE (Topic centers on specific private individuals.)
+- drop — Samsonite to ramp up exports from India as FTAs open up new opportunities — angle score 5 < 6
+- drop — Energy storage may be part of PM rooftop solar scheme if rolled out in second phase — safety: UNSAFE (Government scheme and political initiative.)
+- drop — Higher borrowing costs, rising prices to make housing demand more selective in 2027 — angle score 3 < 6
+- drop — Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027 — angle score 3 < 6
+- drop — HMRC was owed £27bn in overdue tax this autumn amid economic squeeze — safety: UNSAFE (Government tax collection and public finance.)
+- drop — Could an exit tax end Italy’s position as a haven for the super-rich? — safety: UNSAFE (Government tax policy and political regulation.)
+- KEEP — Signature Dwellings strengthens its South Bengaluru presence with Rs 1,200 crore Signature Regal project — PICKED: score 8, Rs 1,200 crore project value
+- KEEP — International Space Station — runner-up: score 8, annual operating cost billions
+- KEEP — Dune: Part Three — runner-up: score 7, massive sequel budget and box office
+- KEEP — Avengers: Secret Wars — runner-up: score 7, high‑budget Marvel sequel
