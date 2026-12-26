@@ -1,0 +1,78 @@
+# Boxing Day Sales — 20261226-2319
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-26T17:49:47.469361+00:00
+- **Trend:** "Boxing Day sales off to steady start, early data suggests" via feed
+- **Angle:** Retail sales volume and consumer spend
+
+## Sources fetched
+- Wikipedia (2834 words): https://en.wikipedia.org/w/index.php?title=Boxing%20Day&oldid=1393400282
+- BBC (374 words): https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss
+- BBC (558 words): https://www.bbc.com/news/business-46260739
+- The Guardian (424 words): https://www.theguardian.com/business/2015/nov/26/what-is-black-friday-biggest-uk-shopping-day
+- The Guardian (880 words): https://www.theguardian.com/business/2019/dec/26/boxing-day-footfall-dip-blamed-on-poor-weather-and-black-friday
+- The Guardian (1820 words): https://www.theguardian.com/food/2019/dec/23/how-make-perfect-turkey-curry-christmas--recipe-felicity-cloake
+- BBC (771 words): https://www.bbc.co.uk/pressoffice/pressreleases/stories/2004/11_november/17/radio4_sun26.shtml
+
+## Topic decisions
+- drop — King (2026 film) — angle score 4 < 6
+- drop — Harry Potter (TV series) — angle score 5 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Saturday night special — safety: UNSAFE (Refers to firearms, involving violence/crime.)
+- drop — Werwulf — safety: UNSURE (Unclear if product or person.)
+- drop — Cédric Doumbé — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 3 < 6
+- drop — George Michael — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jake Paul — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — It's a Wonderful Life — angle score 2 < 6
+- drop — Macaulay Culkin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — That's Not Me (The Beach Boys song) — angle score 1 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a company or product.)
+- drop — A Christmas Story — no business angle returned
+- drop — Christmas — safety: UNSAFE (Religious festival, religious side involved.)
+- drop — Ah Meng — safety: UNSURE (Unclear if product or person.)
+- drop — James Stewart — safety: UNSAFE (Topic is a person on their own.)
+- drop — Home Alone — angle score 5 < 6
+- drop — prema rawat — safety: UNSAFE (Topic is a person on their own.)
+- drop — sophie cunningham — safety: UNSAFE (Topic is a person on their own.)
+- drop — salman khan — safety: UNSAFE (Topic is a person on their own.)
+- drop — cyber attacks banks — safety: UNSAFE (Involves crime and security breaches.)
+- drop — chip kelly — safety: UNSAFE (Topic is a person on their own.)
+- drop — taylor sheridan tulsa king season 5 — angle score 5 < 6
+- drop — the debut movie — angle score 3 < 6
+- drop — amanda seyfried — safety: UNSAFE (Topic is a person on their own.)
+- drop — gate — angle score 1 < 6
+- drop — ahmedabad weather — safety: UNSAFE (Headline mentions deaths from cold wave.)
+- drop — is anthony davis playing tonight — safety: UNSAFE (Topic is a person on their own.)
+- drop — virginia tech football — angle score 4 < 6
+- drop — grupo bronco — safety: UNSAFE (Headline mentions death of a member.)
+- drop — charalampos kostoulas — safety: UNSAFE (Topic is a person on their own.)
+- drop — naga chaitanya — safety: UNSAFE (Topic is a person on their own.)
+- drop — women cricket live — angle score 4 < 6
+- drop — frank seravalli — safety: UNSAFE (Topic is a person on their own.)
+- drop — gulmarg weather — angle score 3 < 6
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 5 < 6
+- drop — China warns of global economic chaos over US chip law — angle score 3 < 6
+- drop — Are influencers changing the way we see car boot sales? — angle score 2 < 6
+- drop — HDFC Conservative Hybrid Fund: Blending blue chips with active duration — angle score 4 < 6
+- drop — The changing face of long-term returns — angle score 3 < 6
+- drop — What should investors do after CSB Bank’s 50-per cent slide? — angle score 5 < 6
+- drop — Active equity funds make a comeback in 2026 — angle score 4 < 6
+- drop — Santa and stock markets: What’s the nexus? — angle score 1 < 6
+- drop — ₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why — angle score 5 < 6
+- drop — India's first space unicorn Skyroot to build  ₹400 crore rocket campus in Andhra Pradesh: What's inside? — no verifiable fact in the last 24 h; resting
+- drop — SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights? — safety: UNSAFE (Involves private individual and legal controversy.)
+- drop — Who is R Anandakrishnan? Why the TVS veteran resigned from Sundaram Clayton board—and what’s next — safety: UNSAFE (Topic is a person on their own.)
+- drop — Mumbai New Year celebrations: Aqua and Line 1 metro rail services to run till early hours of Jan 1 — angle score 2 < 6
+- drop — Beyond Hormuz: Energy beneath our seas and above our fields — angle score 3 < 6
+- drop — AAI asks crisis-hit SpiceJet to vacate office space at various airports — angle score 4 < 6
+- drop — Samsonite to ramp up exports from India as FTAs open up new opportunities — angle score 5 < 6
+- KEEP — Boxing Day sales off to steady start, early data suggests — PICKED: score 7, Retail sales volume and consumer spend
+- KEEP — hull vs liverpool — runner-up: score 6, Matchday ticket revenue and broadcast rights
+- KEEP — trail blazers vs wizards — runner-up: score 6, NBA ticket sales and TV contract share
+- KEEP — The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034? — runner-up: score 6, Berkshire cash management and succession plan
+- KEEP — National Payments Corporation of India — runner-up: score 8, Transaction volume and fee revenue
+- KEEP — Dune: Part Three — runner-up: score 7, Production budget and box‑office expectations
+- KEEP — Avengers: Doomsday — runner-up: score 6, Box office projections and merchandising
