@@ -1,0 +1,84 @@
+# New Harry Potter Series Where To Watch — 20261227-0109
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-26T19:39:48.458134+00:00
+- **Trend:** "new harry potter series where to watch" via google_trends (IN)
+- **Angle:** Streaming platform licensing fee
+
+## Every candidate fact and its checks
+- **NBCUniversal inked a seven-year rights deal in 2016 that ends in April 2025.**
+  - source: https://web.archive.org/web/20210921180532/https://www.hollywoodreporter.com/tv/tv-news/harry-potter-live-action-tv-series-in-early-development-at-hbo-max-exclusive-4121063/
+  - FAIL `g_on_topic` — fact does not name the topic 'New Harry Potter Series Where To Watch'
+
+## Sources fetched
+- Wikipedia (4271 words): https://en.wikipedia.org/w/index.php?title=Harry%20Potter%20%28TV%20series%29&oldid=1393421022
+- BBC (1288 words): https://www.bbc.com/news/articles/c6dj1vp210eeo
+- Variety (318 words): https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/
+- The Hollywood Reporter (archived) (559 words): https://web.archive.org/web/20210921180532/https://www.hollywoodreporter.com/tv/tv-news/harry-potter-live-action-tv-series-in-early-development-at-hbo-max-exclusive-4121063/
+- Variety (archived) (460 words): https://web.archive.org/web/20210827195103/https://variety.com/2021/tv/news/harry-potter-series-hbo-max-1234865601/
+- Deadline (archived) (407 words): https://web.archive.org/web/20230412185421/https://deadline.com/2023/04/harry-potter-max-series-jk-rowling-1235322187/
+- Deadline (archived) (357 words): https://web.archive.org/web/20240202004152/https://deadline.com/2024/02/harry-potter-tv-series-pitching-succession-writer-francesca-gardiner-1235811523/
+- Variety (460 words): https://variety.com/2021/tv/news/harry-potter-series-hbo-max-1234865601/
+
+## Topic decisions
+- drop — King (2026 film) — angle score 0 < 6
+- drop — Harry Potter (TV series) — angle score 0 < 6
+- drop — Avengers: Doomsday — angle score 0 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Saturday night special — safety: UNSAFE (Refers to firearms, involving violence/crime.)
+- drop — Werwulf — safety: UNSURE (Unclear if product or person.)
+- drop — Cédric Doumbé — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 0 < 6
+- drop — George Michael — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jake Paul — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — It's a Wonderful Life — angle score 0 < 6
+- drop — Macaulay Culkin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dune: Part Three — angle score 0 < 6
+- drop — That's Not Me (The Beach Boys song) — angle score 0 < 6
+- drop — National Payments Corporation of India — angle score 0 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a company or product.)
+- drop — A Christmas Story — angle score 0 < 6
+- drop — Christmas — safety: UNSAFE (Religious festival, religious side involved.)
+- drop — Ah Meng — safety: UNSURE (Unclear if product or person.)
+- drop — James Stewart — safety: UNSAFE (Topic is a person on their own.)
+- drop — Home Alone — angle score 0 < 6
+- drop — newcastle vs man city — angle score 2 < 6
+- drop — jessica biel — safety: UNSAFE (Topic is a person on their own.)
+- drop — harmanpreet kaur — safety: UNSAFE (Topic is a person on their own.)
+- drop — anthropic claude biological hypotheses flaws — safety: UNSAFE (Involves health or medical claims.)
+- drop — retirement benefits social security — angle score 5 < 6
+- drop — ahmedabad temperature — safety: UNSAFE (Headline mentions deaths from cold wave.)
+- drop — wasabi fenway bowl — angle score 4 < 6
+- drop — submarine — safety: UNSAFE (Involves military and geopolitical issues.)
+- drop — trae young — safety: UNSAFE (Topic is a person on their own.)
+- drop — jevon kearse — safety: UNSAFE (Topic is a person on their own.)
+- drop — chiquita canyon landfill state emergency — safety: UNSAFE (Involves disaster and state emergency.)
+- drop — walter payton man of the year — safety: UNSAFE (Topic is a person on their own.)
+- drop — nobel mendy — safety: UNSAFE (Topic is a person on their own.)
+- drop — wizards vs trail blazers — angle score 3 < 6
+- drop — gulmarg temperature — angle score 0 < 6
+- drop — vicky kaushal — safety: UNSAFE (Topic is a person on their own.)
+- drop — dominik szoboszlai — safety: UNSAFE (Topic is a person on their own.)
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 0 < 6
+- drop — China warns of global economic chaos over US chip law — safety: UNSAFE (Involves politicians and political parties.)
+- drop — Are influencers changing the way we see car boot sales? — angle score 2 < 6
+- drop — No turkey and a dip in the hot tub - living off-grid over the festive season — angle score 1 < 6
+- drop — HDFC Conservative Hybrid Fund: Blending blue chips with active duration — angle score 3 < 6
+- drop — The changing face of long-term returns — angle score 2 < 6
+- drop — What should investors do after CSB Bank’s 50-per cent slide? — angle score 4 < 6
+- drop — Active equity funds make a comeback in 2026 — angle score 3 < 6
+- drop — Santa and stock markets: What’s the nexus? — angle score 1 < 6
+- drop — DRDO asks Bharat Forge-led consortium to form SPV for  ₹15,000 crore AMCA fighter prototype project — safety: UNSAFE (Involves government defense and military projects.)
+- drop — The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034? — safety: UNSAFE (Topic centers on a specific individual.)
+- drop — ₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why — angle score 5 < 6
+- drop — India's first space unicorn Skyroot to build  ₹400 crore rocket campus in Andhra Pradesh: What's inside? — no verifiable fact in the last 24 h; resting
+- drop — SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights? — safety: UNSAFE (Involves ongoing legal disputes and allegations.)
+- drop — J-K CM lauds swift response of Railways in maintaining connectivity between Jammu, Kashmir — safety: UNSAFE (Involves a politician and regional politics.)
+- drop — Mumbai New Year celebrations: Aqua and Line 1 metro rail services to run till early hours of Jan 1 — angle score 2 < 6
+- drop — Beyond Hormuz: Energy beneath our seas and above our fields — angle score 3 < 6
+- drop — AAI asks crisis-hit SpiceJet to vacate office space at various airports — safety: UNSAFE (Involves corporate crisis and legal action.)
+- KEEP — new harry potter series where to watch — PICKED: score 7, Streaming platform licensing fee
+- KEEP — afc champions league — runner-up: score 6, Prize money and TV rights
+- KEEP — Boxing Day sales footfall down 11% year on year — runner-up: score 6, Retail sales value decline
