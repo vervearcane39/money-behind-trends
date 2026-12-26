@@ -1,0 +1,92 @@
+# Skyroot — 20261226-1955
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-26T14:25:27.617901+00:00
+- **Trend:** "India's first space unicorn Skyroot to build  ₹400 crore rocket campus in Andhra Pradesh: What's inside?" via feed
+- **Angle:** ₹400 crore campus investment
+
+## Every candidate fact and its checks
+- **On 21 January 2025, the Government of Telangana signed an MoU with Skyroot Aerospace to establish a facility with an estimated investment of ₹500 crore (US$53 million).**
+  - source: https://en.wikipedia.org/w/index.php?title=Skyroot%20Aerospace&oldid=1393385555
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Skyroot%20Aerospace&oldid=1393385555
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - FAIL `style` — claim longer than 25 words
+- **On 7 May 2026, following its latest funding round, Skyroot Aerospace crossed US$1.1 billion in valuation, becoming India’s first space‑tech unicorn.**
+  - source: https://en.wikipedia.org/w/index.php?title=Skyroot%20Aerospace&oldid=1393385555
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Skyroot%20Aerospace&oldid=1393385555
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - FAIL `e_dated` — time word(s) not allowed: ['latest']
+
+## Sources fetched
+- Wikipedia (1671 words): https://en.wikipedia.org/w/index.php?title=Skyroot%20Aerospace&oldid=1393385555
+- Mint (783 words): https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html
+- BusinessLine (232 words): https://www.thehindubusinessline.com/info-tech/axiom-space-ties-up-with-hyderabad-based-skyroot/article69736435.ece
+- Ars Technica (380 words): https://arstechnica.com/space/2026/05/with-skyroot-at-the-head-of-the-class-indias-private-space-industry-seeks-to-take-off/
+- The Economic Times (544 words): https://economictimes.indiatimes.com/small-biz/startups/newsbuzz/with-a-simpler-rocket-skyroot-is-eyeing-the-space/articleshow/68915442.cms
+- The Economic Times (493 words): https://telecom.economictimes.indiatimes.com/news/portal-in-portal/satcom/indias-space-economy-set-to-surge-to-45-billion-in-10-years/131440095
+- Al Jazeera (445 words): https://www.aljazeera.com/news/2022/11/18/india-successfully-launches-vikram-s-first-privately-made-rocket
+
+## Topic decisions
+- drop — King (2026 film) — angle score 3 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Saturday night special — safety: UNSAFE (Refers to firearms, involving violence/crime.)
+- drop — Werwulf — safety: UNSURE (Unclear if product or person.)
+- drop — Cédric Doumbé — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 2 < 6
+- drop — George Michael — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jake Paul — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — It's a Wonderful Life — angle score 4 < 6
+- drop — Macaulay Culkin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — That's Not Me (The Beach Boys song) — angle score 1 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a company or product.)
+- drop — A Christmas Story — angle score 3 < 6
+- drop — Christmas — safety: UNSAFE (Religious festival, religious side involved.)
+- drop — Ah Meng — safety: UNSURE (Unclear if product or person.)
+- drop — James Stewart — safety: UNSAFE (Person on their own.)
+- drop — marco jansen — safety: UNSAFE (Person on their own.)
+- drop — spurs vs bournemouth — angle score 5 < 6
+- drop — greg abel — safety: UNSAFE (Person on their own.)
+- drop — deportación — safety: UNSAFE (Political policy and government action.)
+- drop — arch manning — safety: UNSAFE (Person on their own.)
+- drop — everton vs sunderland — angle score 5 < 6
+- drop — mitchell marsh ipl — safety: UNSAFE (Person on their own.)
+- drop — world juniors 2027 — angle score 5 < 6
+- drop — fulham vs brighton — angle score 5 < 6
+- drop — mumbai — safety: UNSAFE (Political controversy and politicians.)
+- drop — ipswich town vs brentford — angle score 5 < 6
+- drop — king movie sequence removed — safety: UNSAFE (Religious controversy and backlash.)
+- drop — retirement — angle score 5 < 6
+- drop — club brugge — angle score 4 < 6
+- drop — Boxing Day sales off to steady start, early data suggests — tried: no clean topic name for a news headline
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 4 < 6
+- drop — China warns of global economic chaos over US chip law — safety: UNSAFE (Political and geopolitical issue.)
+- drop — Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover — used in the last 7 days
+- drop — Sale of Meta smart glasses banned in Netherlands — angle score 4 < 6
+- drop — Think. Over the week — safety: UNSURE (Vague title, context unclear.)
+- drop — EU trade pact opens doors for Indian exporters, but tough standards pose challenge — angle score 5 < 6
+- drop — Centre summons Meta on Monday to discuss on takedown notices — angle score 3 < 6
+- drop — SpiceJet denies fund diversion allegations, says efforts underway to revive airline — safety: UNSAFE (Involves financial fraud allegations and corporate crisis.)
+- drop — SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights? — safety: UNSAFE (Involves financial fraud allegations and corporate crisis.)
+- drop — Who is R Anandakrishnan? Why the TVS veteran resigned from Sundaram Clayton board—and what’s next — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — Beyond Hormuz: Energy beneath our seas and above our fields — angle score 2 < 6
+- drop — AAI asks crisis-hit SpiceJet to vacate office space at various airports — safety: UNSAFE (Involves corporate crisis and operational failure.)
+- drop — Energy storage may be part of PM rooftop solar scheme if rolled out in second phase — angle score 5 < 6
+- drop — Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds — angle score 4 < 6
+- drop — Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed — angle score 3 < 6
+- drop — Pass the brine! Pickle juice drinks prove popular this Christmas — angle score 2 < 6
+- drop — 'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat — safety: UNSAFE (Involves cybercrime and security breach.)
+- KEEP — India's first space unicorn Skyroot to build  ₹400 crore rocket campus in Andhra Pradesh: What's inside? — PICKED: score 8, ₹400 crore campus investment
+- KEEP — SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle — runner-up: score 8, $500bn AI fund stalled
+- KEEP — How the new US Farm Act will impact India’s over $6 billion worth global basmati market share — runner-up: score 7, $6bn basmati export value
+- KEEP — ‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany — runner-up: score 7, Factory closure ends century legacy
+- KEEP — xbox game pass game removals — runner-up: score 6, Subscriber churn and licensing costs
+- KEEP — Samsonite to ramp up exports from India as FTAs open up new opportunities — runner-up: score 6, Export boost via FTAs
+- KEEP — Dune: Part Three — runner-up: score 8, Massive budget and franchise revenue
+- KEEP — Avengers: Doomsday — runner-up: score 7, Marvel budget and global box office
+- KEEP — Home Alone — runner-up: score 7, Box office hits and home video sales
+- KEEP — Harry Potter (TV series) — runner-up: score 6, Production cost and streaming rights
+- KEEP — National Payments Corporation of India — runner-up: score 6, Transaction volume and fee income
