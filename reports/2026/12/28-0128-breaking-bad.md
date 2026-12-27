@@ -1,0 +1,79 @@
+# Breaking Bad — 20261228-0128
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-27T19:58:44.297003+00:00
+- **Trend:** "breaking bad" via google_trends (IN)
+- **Angle:** streaming rights valuation
+
+## Sources fetched
+- Wikipedia (12185 words): https://en.wikipedia.org/w/index.php?title=Breaking%20Bad&oldid=1391454795
+- The Hollywood Reporter (archived) (1213 words): https://web.archive.org/web/20190328164800/https://www.hollywoodreporter.com/review/breaking-bad-dark-side-dream-210786
+- The Hollywood Reporter (archived) (1293 words): https://web.archive.org/web/20110720085936/http://www.hollywoodreporter.com/live-feed/breaking-bad-star-bryan-cranston-212262
+- The Hollywood Reporter (archived) (3866 words): https://web.archive.org/web/20190808202417/https://www.hollywoodreporter.com/news/breaking-bad-vince-gilligan-bryan-cranston-347082
+- Variety (archived) (239 words): https://web.archive.org/web/20170504104408/http://variety.com/2010/tv/news/amc-sony-make-bad-budget-work-1118020572/amp/
+- The Hollywood Reporter (archived) (3543 words): https://web.archive.org/web/20190920084157/https://www.hollywoodreporter.com/features/breaking-bad-movie-aaron-paul-series-creator-revisiting-amc-show-1240406
+- Deadline (archived) (976 words): https://web.archive.org/web/20120618091340/http://www.deadline.com/2011/08/done-amc-sony-tv-reach-deal-for-16-episode-final-season-of-breaking-bad/
+- NPR (602 words): https://www.npr.org/2011/09/19/140111200/breaking-bad-vince-gilligan-on-meth-and-morals
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 3 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Aakasamlo Oka Tara — angle score 2 < 6
+- drop — Arabella Stanton — safety: UNSAFE (Individual person on their own.)
+- drop — John Lithgow — safety: UNSAFE (Individual person on their own.)
+- drop — Zakk Wylde — safety: UNSAFE (Individual person on their own.)
+- drop — Ah Meng — safety: UNSAFE (Individual person on their own.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person on their own.)
+- drop — Irandu Vaanam — angle score 5 < 6
+- drop — Janet McTeer — safety: UNSAFE (Individual person on their own.)
+- drop — Nick Frost — safety: UNSAFE (Individual person on their own.)
+- drop — Paapa Essiedu — safety: UNSAFE (Topic is a person on their own.)
+- drop — USS Hershel "Woody" Williams — safety: UNSAFE (Military vessel implies war or defense context.)
+- drop — patriots — tried: only 0 usable news source(s)
+- drop — will howard — safety: UNSAFE (Topic is a person on their own.)
+- drop — japan smfg yes bank — tried: only 0 usable news source(s)
+- drop — jake moody — safety: UNSAFE (Topic is a person on their own.)
+- drop — darío osorio — safety: UNSAFE (Topic is a person on their own.)
+- drop — germie bernard — safety: UNSAFE (Topic is a person on their own.)
+- drop — premier league stats — angle score 3 < 6
+- drop — patrick dorgu — safety: UNSAFE (Topic is a person on their own.)
+- drop — if the patriots lose today are they out of the playoffs — angle score 5 < 6
+- drop — kyle pitts — safety: UNSAFE (Topic is a person on their own.)
+- drop — david howard thornton — safety: UNSAFE (Topic is a person on their own.)
+- drop — aditya dhar — safety: UNSAFE (Topic is a person on their own.)
+- drop — fox — safety: UNSAFE (Headlines involve political controversy and immigration.)
+- drop — irandu vaanam box office collection — angle score 5 < 6
+- drop — daniel radcliffe — safety: UNSAFE (Topic is a person on their own.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — safety: UNSAFE (Involves service disruption and potential safety issues.)
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 2 < 6
+- drop — Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor — safety: UNSAFE (Involves a private individual.)
+- drop — Letters to the Editor dated December 27, 2026 — safety: UNSURE (Content unknown, likely personal opinions.)
+- drop — SMBC eyes majority stake in Yes Bank — no verifiable fact in the last 24 h; resting
+- drop — Editorial. Ease of insurance — angle score 1 < 6
+- drop — Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe — safety: UNSAFE (Involves a cyber incident/crime.)
+- drop — Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns? — safety: UNSAFE (Involves politicians and political concerns.)
+- drop — Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’ — safety: UNSAFE (Involves a specific CEO (person).)
+- drop — Yes Bank to consider fundraising amid reports of SMFG plans to up stake — no verifiable fact in the last 24 h; resting
+- drop — Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know — safety: UNSAFE (Involves immigration policy and government regulations.)
+- drop — Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts — angle score 4 < 6
+- drop — India's oil &amp; gas sector in 2027: The big risks that haven't gone away — no business angle returned
+- drop — Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds — no business angle returned
+- drop — India’s consumer economy in 2027: Five shifts set to redefine the sector — angle score 4 < 6
+- drop — Boxing Day shopper numbers down almost 10% in UK compared with 2025 — angle score 5 < 6
+- KEEP — breaking bad — PICKED: score 7, streaming rights valuation
+- KEEP — Boxing Day sales footfall down 11% year on year — runner-up: score 7, 11% footfall decline
+- KEEP — palace vs arsenal — runner-up: score 6, matchday revenue split
+- KEEP — thunder vs rockets — runner-up: score 6, attendance and TV earnings
+- KEEP — Historic Paris BHV department store closes after 170 years — runner-up: score 6, store closure valuation and lease
+- KEEP — Radisson sharpens India focus on weddings, MICE; sees India among top global feeder markets: Executive — runner-up: score 6, wedding venue revenue growth
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget and global box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, streaming rights valuation
+- KEEP — Dune: Part Three — runner-up: score 8, budget vs sequel earnings
+- KEEP — King (2026 film) — runner-up: score 7, production budget vs expected box office
+- KEEP — National Payments Corporation of India — runner-up: score 7, annual transaction value
+- KEEP — Boxing Day — runner-up: score 6, retail sales decline percentage
+- KEEP — Jumanji: Open World — runner-up: score 6, in‑game purchases forecast
