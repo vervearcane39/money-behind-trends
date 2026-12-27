@@ -1,0 +1,85 @@
+# Mercedes-Benz — 20261227-2015
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-27T14:45:52.396964+00:00
+- **Trend:** "Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?" via feed
+- **Angle:** China sales slump drives model rethink
+
+## Every candidate fact and its checks
+- **Mercedes-Benz aims for its electric cars to account for 15-25 percent of its sales by 2025.**
+  - source: https://web.archive.org/web/20180905175604/https://economictimes.indiatimes.com/magazines/panache/gunning-for-the-top-spot-mercedes-benz-unveils-its-first-fully-electric-car-in-direct-challenge-to-tesla/articleshow/65683615.cms
+  - PASS `a_quote_verbatim` — https://web.archive.org/web/20180905175604/https://economictimes.indiatimes.com/magazines/panache/gunning-for-the-top-spot-mercedes-benz-unveils-its-first-fully-electric-car-in-direct-challenge-to-tesla/articleshow/65683615.cms
+  - FAIL `b_claim_in_quote` — names not in quote: ['mercedes-benz']
+
+## Sources fetched
+- Wikipedia (5652 words): https://en.wikipedia.org/w/index.php?title=Mercedes-Benz&oldid=1392779808
+- Mint (694 words): https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html
+- BBC (1145 words): https://www.bbc.com/sport/formula1/30913845
+- BBC (252 words): https://www.bbc.com/news/business-50598673
+- The Economic Times (archived) (397 words): https://web.archive.org/web/20180905175604/https://economictimes.indiatimes.com/magazines/panache/gunning-for-the-top-spot-mercedes-benz-unveils-its-first-fully-electric-car-in-direct-challenge-to-tesla/articleshow/65683615.cms
+- BBC (archived) (273 words): https://web.archive.org/web/20191130161759/https://www.bbc.com/news/business-50598673
+- BBC (archived) (1036 words): https://web.archive.org/web/20161111145441/http://www.bbc.com/sport/formula1/30913845
+- The Guardian (archived) (1786 words): https://web.archive.org/web/20190407133056/https://www.theguardian.com/world/2015/sep/13/hitler-car-exerts-grim-fascination
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person on their own.)
+- drop — Bel Powley — safety: UNSAFE (Individual person on their own.)
+- drop — Boxing Day — angle score 4 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Aakasamlo Oka Tara — angle score 3 < 6
+- drop — Arabella Stanton — safety: UNSAFE (Individual person on their own.)
+- drop — John Lithgow — safety: UNSAFE (Individual person on their own.)
+- drop — Zakk Wylde — safety: UNSAFE (Individual person on their own.)
+- drop — Ah Meng — safety: UNSAFE (Individual person on their own.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person on their own.)
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Janet McTeer — safety: UNSAFE (Individual person on their own.)
+- drop — Nick Frost — safety: UNSAFE (Individual person on their own.)
+- drop — Paapa Essiedu — safety: UNSAFE (Topic is a person on their own.)
+- drop — USS Hershel "Woody" Williams — safety: UNSAFE (Military vessel involves war and defense.)
+- drop — vijayakanth viyaskanth — safety: UNSAFE (Topic is a person on their own.)
+- drop — tilak varma — safety: UNSAFE (Topic is a person on their own.)
+- drop — high wind gusts snow storm — safety: UNSAFE (Involves natural disaster and weather hazards.)
+- drop — steeler game today — angle score 5 < 6
+- drop — bhel — tried: only 0 usable news source(s)
+- drop — live score cricket — angle score 5 < 6
+- drop — live — safety: UNSAFE (Headlines involve crime seizure and lottery.)
+- drop — gretchen whitmer — safety: UNSAFE (Topic is a politician.)
+- drop — jack nicklaus — safety: UNSAFE (Topic is a person on their own.)
+- drop — joni ernst — safety: UNSAFE (Topic is a politician.)
+- drop — bimbo ademoye — safety: UNSAFE (Topic is a person on their own.)
+- drop — joão pedro — safety: UNSAFE (Topic is a person on their own.)
+- drop — jeff bezos — safety: UNSAFE (Topic is a person on their own.)
+- drop — chris long — safety: UNSAFE (Topic is a person on their own.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — safety: UNSAFE (Involves service disruption and potential disaster.)
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 4 < 6
+- drop — The woman who went from bankruptcy to helping others with money woes — safety: UNSAFE (Topic is a specific private individual.)
+- drop — A chronicle of power and plunder — safety: UNSURE (Vague title, likely book or historical topic.)
+- drop — Systems revamp needed to manage bank cyber risk — angle score 5 < 6
+- drop — New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office –  Details — angle score 2 < 6
+- drop — WeWork India secures  ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure &amp; details — no business angle returned
+- drop — India's oil &amp; gas sector in 2027: The big risks that haven't gone away — no business angle returned
+- drop — Radisson sharpens India focus on weddings, MICE; sees India among top global feeder markets: Executive — angle score 4 < 6
+- drop — Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds — no business angle returned
+- drop — India’s consumer economy in 2027: Five shifts set to redefine the sector — angle score 3 < 6
+- drop — Cement makers ramp up capacity as slower growth, fuel costs squeeze margins — angle score 4 < 6
+- drop — Boxing Day shopper numbers down almost 10% in UK compared with 2025 — angle score 5 < 6
+- drop — Rail passengers urged to avoid Sunday travel across northern England and to Scotland — angle score 3 < 6
+- drop — Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart — angle score 2 < 6
+- drop — Fast track: Eurostar gears up for new future with rival Virgin — angle score 5 < 6
+- KEEP — Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change? — PICKED: score 8, China sales slump drives model rethink
+- KEEP — beacon mahindra — runner-up: score 7, EV pricing and subsidy impact
+- KEEP — Textile Ministry eyes wider exporter base to achieve $100-billion target, leverage FTAs — runner-up: score 7, export revenue target and trade deals
+- KEEP — CRED to take 100% control of Newtap Finance after RBI nod — What does it mean for its  ₹23,000 crore lending AUM — runner-up: score 7, ₹23,000 cr lending portfolio acquisition
+- KEEP — serie b — runner-up: score 6, broadcast fees and sponsorship deals
+- KEEP — Boxing Day sales footfall down 11% year on year — runner-up: score 6, year‑on‑year footfall decline analysis
+- KEEP — The role of AI and data analytics in building a smarter and more connected agricultural ecosystem — runner-up: score 6, investment in agri‑tech platforms
+- KEEP — Avengers: Doomsday — runner-up: score 9, franchise budget and global revenue
+- KEEP — Dune: Part Three — runner-up: score 9, production spend and box‑office expectations
+- KEEP — Harry Potter (TV series) — runner-up: score 8, production cost and streaming rights
+- KEEP — National Payments Corporation of India — runner-up: score 8, transaction volume and fee revenue
+- KEEP — King (2026 film) — runner-up: score 7, budget vs projected box office
+- KEEP — Jumanji: Open World — runner-up: score 7, video‑game development budget and sales
+- KEEP — The Further Mis-Adventures of Cliff Booth — runner-up: score 6, indie film financing and sales
