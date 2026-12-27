@@ -1,0 +1,94 @@
+# Yes Bank — 20261227-2343
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-27T18:13:07.832448+00:00
+- **Trend:** "Yes Bank to consider fundraising amid reports of SMFG plans to up stake" via feed
+- **Angle:** potential capital raise and foreign stake
+
+## Every candidate fact and its checks
+- **In August 2025, the Reserve Bank of India approved a proposal by Sumitomo Mitsui Banking Corporation to acquire up to 24.99% in Yes Bank.**
+  - source: https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html
+  - PASS `a_quote_verbatim` — https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html
+  - FAIL `b_claim_in_quote` — names not in quote: ['yes']
+- **State Bank of India sold a 13.18% stake in Yes Bank to Japan's Sumitomo Mitsui Banking Corporation for ₹8,889 crore in September 2025.**
+  - source: https://en.wikipedia.org/w/index.php?title=Yes%20Bank&oldid=1393439679
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Yes%20Bank&oldid=1393439679
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (1734 words): https://en.wikipedia.org/w/index.php?title=Yes%20Bank&oldid=1393439679
+- Mint (538 words): https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html
+- Moneycontrol (229 words): https://www.moneycontrol.com/news/business/cabinet-approves-reconstruction-scheme-for-yes-bank-fm-sitharaman-5030711.html
+- The Economic Times (249 words): https://economictimes.indiatimes.com/industry/banking/finance/banking/yes-bank-signs-mou-with-govt-for-rs-1000-cr-financing/articleshow/61485872.cms
+- The Economic Times (563 words): https://economictimes.indiatimes.com/industry/banking/finance/banking/seven-investors-join-sbi-to-put-over-rs-12000-cr-into-yes-bank-prashant-kumar-proposed-as-new-ceo/articleshow/74603685.cms
+- Mint (375 words): https://www.livemint.com/industry/banking/sat-imposes-interim-stay-on-sebi-penalty-order-in-yes-bank-at-1-case-11621847396057.html
+- The Economic Times (579 words): https://economictimes.indiatimes.com/industry/banking/finance/banking/union-cabinet-approves-yes-bank-reconstruction-plan/articleshow/74611656.cms?from=mdr
+- Mint (441 words): https://www.livemint.com/companies/news/yes-bank-working-on-risk-governance-after-bailout-new-ceo-11597733674754.html
+- The Economic Times (345 words): https://economictimes.indiatimes.com/markets/stocks/news/sbi-jumps-over-6-on-yes-bank-block-deal-buzz-is-psu-booking-profit-after-recent-surge/articleshow/107517008.cms
+
+## Topic decisions
+- drop — King (2026 film) — angle score 3 < 6
+- drop — Harry Potter (TV series) — angle score 4 < 6
+- drop — Avengers: Doomsday — angle score 5 < 6
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 2 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person on their own.)
+- drop — Boxing Day — angle score 1 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Aakasamlo Oka Tara — angle score 1 < 6
+- drop — Arabella Stanton — safety: UNSAFE (Individual person on their own.)
+- drop — John Lithgow — safety: UNSAFE (Individual person on their own.)
+- drop — Zakk Wylde — safety: UNSAFE (Individual person on their own.)
+- drop — Ah Meng — safety: UNSAFE (Individual person on their own.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person on their own.)
+- drop — Irandu Vaanam — angle score 1 < 6
+- drop — Janet McTeer — safety: UNSAFE (Individual person on their own.)
+- drop — Nick Frost — safety: UNSAFE (Individual person on their own.)
+- drop — Paapa Essiedu — safety: UNSAFE (Topic is a person on their own.)
+- drop — Jumanji: Open World — angle score 5 < 6
+- drop — USS Hershel "Woody" Williams — safety: UNSAFE (Military vessel implies war or defense context.)
+- drop — patriots game today — angle score 2 < 6
+- drop — david bailey — safety: UNSAFE (Topic is a person on their own.)
+- drop — steelers game today — angle score 2 < 6
+- drop — premier league table — tried: only 0 usable news source(s)
+- drop — drew allar — safety: UNSAFE (Topic is a person on their own.)
+- drop — zay flowers — safety: UNSAFE (Topic is a person on their own.)
+- drop — wwe smackdown — angle score 3 < 6
+- drop — sunil gavaskar — safety: UNSAFE (Topic is a person on their own.)
+- drop — bruno fernandes — safety: UNSAFE (Topic is a person on their own.)
+- drop — dhanush manjunath — safety: UNSAFE (Topic is a person on their own.)
+- drop — asiya firdose — safety: UNSAFE (Topic is a person on their own.)
+- drop — gulmarg weather — angle score 2 < 6
+- drop — kashmir temperature — safety: UNSAFE (Headline mentions deaths from weather disaster.)
+- drop — kim jong un — safety: UNSAFE (Topic is a politician on their own.)
+- drop — calais campbell — safety: UNSAFE (Topic is a person on their own.)
+- drop — jaycee horn — safety: UNSAFE (Topic is a person on their own.)
+- drop — aaron glenn — safety: UNSAFE (Topic is a person on their own.)
+- drop — ollie gordon — safety: UNSAFE (Topic is a specific individual athlete.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — safety: UNSAFE (Involves service disruption and potential safety issues.)
+- drop — Boxing Day sales footfall down 11% year on year — angle score 4 < 6
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 1 < 6
+- drop — Historic Paris BHV department store closes after 170 years — angle score 5 < 6
+- drop — Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor — safety: UNSAFE (Topic centers on a private individual.)
+- drop — Letters to the Editor dated December 27, 2026 — safety: UNSURE (Content unknown, likely contains mixed topics.)
+- drop — SMBC eyes majority stake in Yes Bank — tried: no clean topic name for a news headline
+- drop — Editorial. Ease of insurance — angle score 1 < 6
+- drop — Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe — safety: UNSAFE (Involves a cyber security incident/crime.)
+- drop — Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns? — safety: UNSAFE (Involves politicians and political concerns.)
+- drop — Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’ — safety: UNSAFE (Topic centers on a specific CEO.)
+- drop — Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know — angle score 5 < 6
+- drop — India's oil &amp; gas sector in 2027: The big risks that haven't gone away — no business angle returned
+- drop — Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds — no business angle returned
+- drop — Boxing Day shopper numbers down almost 10% in UK compared with 2025 — angle score 5 < 6
+- KEEP — Yes Bank to consider fundraising amid reports of SMFG plans to up stake — PICKED: score 7, potential capital raise and foreign stake
+- KEEP — India’s consumer economy in 2027: Five shifts set to redefine the sector — runner-up: score 7, consumer spending forecasts and market size
+- KEEP — Radisson sharpens India focus on weddings, MICE; sees India among top global feeder markets: Executive — runner-up: score 6, event venue revenue growth potential
+- KEEP — Cement makers ramp up capacity as slower growth, fuel costs squeeze margins — runner-up: score 6, capacity expansion vs margin pressure
+- KEEP — Dune: Part Three — runner-up: score 7, Box office projections vs production budget
+- KEEP — National Payments Corporation of India — runner-up: score 6, Transaction volume and fee revenue
