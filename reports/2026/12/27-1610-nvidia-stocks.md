@@ -1,0 +1,97 @@
+# Nvidia Stocks — 20261227-1610
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-27T10:40:53.681889+00:00
+- **Trend:** "nvidia stocks" via google_trends (US)
+- **Angle:** Market cap growth and GPU revenue forecasts
+
+## Every candidate fact and its checks
+- **In 2025, Nvidia became the first company to surpass US$4 trillion and US$5 trillion in market capitalization.**
+  - source: https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1393275565
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1393275565
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **By 2025, Nvidia controlled more than 80% of the market for GPUs used in training and deploying AI models.**
+  - source: https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1393275565
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1393275565
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (11300 words): https://en.wikipedia.org/w/index.php?title=Nvidia&oldid=1393275565
+- TechCrunch (415 words): https://techcrunch.com/2016/04/05/nvidia-announces-a-supercomputer-aimed-at-deep-learning-and-ai/
+- Ars Technica (174 words): https://arstechnica.com/information-technology/2012/06/linus-torvalds-says-f-k-you-to-nvidia/
+- Ars Technica (archived) (321 words): https://web.archive.org/web/20180215023959/https://arstechnica.com/information-technology/2012/06/linus-torvalds-says-f-k-you-to-nvidia/
+- The Verge (archived) (226 words): https://web.archive.org/web/20201204164428/https://www.theverge.com/2012/6/17/3092829/linus-torvalds-fuck-you-nvidia
+- TechCrunch (archived) (415 words): https://web.archive.org/web/20201129054127/https://techcrunch.com/2016/04/05/nvidia-announces-a-supercomputer-aimed-at-deep-learning-and-ai/
+- CNBC (330 words): https://www.cnbc.com/2024/03/20/nvidia-ceo-jensen-huang-explains-why-hes-all-in-on-humanoid-robotics.html
+- Ars Technica (archived) (1550 words): https://web.archive.org/web/20210112015332/https://arstechnica.com/gaming/2010/07/did-nvidia-cripple-its-cpu-gaming-physics-library-to-spite-intel/
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Bel Powley — safety: UNSAFE (Individual person on their own.)
+- drop — Boxing Day — angle score 4 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Aakasamlo Oka Tara — angle score 3 < 6
+- drop — Arabella Stanton — safety: UNSAFE (Individual person on their own.)
+- drop — John Lithgow — safety: UNSAFE (Individual person on their own.)
+- drop — Zakk Wylde — safety: UNSAFE (Individual person on their own.)
+- drop — Ah Meng — safety: UNSAFE (Individual person on their own.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person on their own.)
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Janet McTeer — safety: UNSAFE (Individual person on their own.)
+- drop — Nick Frost — safety: UNSAFE (Individual person on their own.)
+- drop — Paapa Essiedu — safety: UNSAFE (Topic is a person on their own.)
+- drop — USS Hershel "Woody" Williams — safety: UNSAFE (Military vessel implies war or defense context.)
+- drop — jonny bairstow — safety: UNSAFE (Topic is a person on their own.)
+- drop — nikin jose — safety: UNSAFE (Topic is a person on their own.)
+- drop — josh brown — safety: UNSAFE (Topic is a person on their own.)
+- drop — suv — safety: UNSAFE (Headlines involve death and accident.)
+- drop — khloe kardashian new kittens — safety: UNSAFE (Topic is a person on their own.)
+- drop — pluto tv — angle score 5 < 6
+- drop — the rookie — angle score 4 < 6
+- drop — weather anantnag — safety: UNSAFE (Headlines involve health and medical care.)
+- drop — callum turner — safety: UNSAFE (Topic is a person on their own.)
+- drop — browns vs ravens — angle score 5 < 6
+- drop — nicki minaj — safety: UNSAFE (Topic is a person on their own.)
+- drop — Boxing Day sales footfall down 11% year on year — angle score 5 < 6
+- drop — Keep the labels and sell it straight away - how to make money from unwanted Christmas presents — angle score 3 < 6
+- drop — China warns of global economic chaos over US chip law — safety: UNSAFE (Involves politicians and political parties.)
+- drop — The woman who went from bankruptcy to helping others with money woes — safety: UNSAFE (Topic is a private individual.)
+- drop — Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027 — angle score 3 < 6
+- drop — Guests who never check-in fuel luxury hotel’s revenue boom — angle score 5 < 6
+- drop — Today’s Gold Rate in India December 27: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur (Other Cities) — angle score 2 < 6
+- drop — SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs — safety: UNSAFE (Mentions a specific private individual.)
+- drop — India's oil &amp; gas sector in 2027: The big risks that haven't gone away — no business angle returned
+- drop — Radisson sharpens India focus on weddings, MICE; sees India among top global feeder markets: Executive — angle score 5 < 6
+- drop — Generics &amp; innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds — no business angle returned
+- drop — India’s consumer economy in 2027: Five shifts set to redefine the sector — angle score 3 < 6
+- drop — UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’ — safety: UNSAFE (Involves accidents and safety risks.)
+- drop — Vinyl revival: UK record sales on track to have risen by up to 10% this year — angle score 5 < 6
+- drop — Fast track: Eurostar gears up for new future with rival Virgin — angle score 5 < 6
+- drop — Pig farrowing crates to be phased out in EU after outcry over animals in cages — safety: UNSAFE (Involves political regulation and controversy.)
+- drop — LTCG cuts, R&amp;D tax breaks and easy compliance: What's on wishlist for next Budget — safety: UNSAFE (Involves government budget and politics.)
+- KEEP — nvidia stocks — PICKED: score 9, Market cap growth and GPU revenue forecasts
+- KEEP — Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms — runner-up: score 8, ₹500 crore order value
+- KEEP — space exploration technologies corp — runner-up: score 7, Contract awards and launch service revenue
+- KEEP — Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow? — runner-up: score 7, AI revenue vs mounting debt
+- KEEP — tamil nadu vs baroda — runner-up: score 6, Ticket sales and TV rights for Vijay Hazare Trophy
+- KEEP — invincible — runner-up: score 6, Prime Video subscriber boost and licensing
+- KEEP — prison break — runner-up: score 6, Hulu licensing cost and subscriber impact
+- KEEP — Cement makers ramp up capacity as slower growth, fuel costs squeeze margins — runner-up: score 6, Capacity expansion amid margin pressure
+- KEEP — Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds — runner-up: score 6, Housing delayed by water upgrades
+- KEEP — Avengers: Doomsday — runner-up: score 9, Marvel franchise box office and licensing deals
+- KEEP — Dune: Part Three — runner-up: score 9, Sequel budget, box office expectations, merch
+- KEEP — Harry Potter (TV series) — runner-up: score 8, Streaming rights valuation and merchandise sales
+- KEEP — National Payments Corporation of India — runner-up: score 8, Transaction volume and settlement fees
+- KEEP — King (2026 film) — runner-up: score 7, Production budget vs projected box office
+- KEEP — Jumanji: Open World — runner-up: score 7, Video game revenue and in‑game purchases
