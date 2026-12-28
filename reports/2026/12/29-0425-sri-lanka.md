@@ -1,0 +1,79 @@
+# Sri Lanka — 20261229-0425
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-28T22:55:13.638317+00:00
+- **Trend:** "Indian visitors help Sri Lanka beat 2025 tourism record" via feed
+- **Angle:** tourism revenue surge
+
+## Sources fetched
+- Wikipedia (12232 words): https://en.wikipedia.org/w/index.php?title=Sri%20Lanka&oldid=1393672872
+- The Guardian (1077 words): https://www.theguardian.com/world/2009/may/18/tamil-tigers-killed-sri-lanka
+- CNBC (781 words): https://www.cnbc.com/2016/05/02/why-sri-lankas-economic-outlook-is-looking-less-rosy.html
+- BBC (299 words): https://www.bbc.co.uk/news/world-south-asia-12099596
+- BBC (1272 words): https://www.bbc.co.uk/news/world-south-asia-12004081
+- BBC (1315 words): https://www.bbc.co.uk/news/world-asia-20308610
+- BBC (616 words): https://www.bbc.co.uk/news/world-asia-23899082
+- BBC (922 words): https://www.bbc.co.uk/news/world-south-asia-11999611
+
+## Topic decisions
+- drop — King (2026 film) — angle score 3 < 6
+- drop — Avengers: Doomsday — angle score 4 < 6
+- drop — Harry Potter (TV series) — angle score 5 < 6
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 2 < 6
+- drop — Aakasamlo Oka Tara — angle score 1 < 6
+- drop — Irandu Vaanam — angle score 1 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Beau Greaves — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Arabella Stanton — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Jumanji: Open World — angle score 4 < 6
+- drop — Ah Meng — safety: UNSURE (Unclear if film, book, or person.)
+- drop — 2027 PDC World Darts Championship — angle score 3 < 6
+- drop — Elizabeth Debicki — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Paapa Essiedu — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Lithgow — safety: UNSAFE (Topic is a person on their own.)
+- drop — XNXX — safety: UNSAFE (Involves adult content.)
+- drop — julián quiñones' wife — safety: UNSAFE (Headlines confirm death of the individual.)
+- drop — the onion — safety: UNSURE (Ambiguous title; headlines discuss fossil fuels, not the brand.)
+- drop — world juniors — angle score 5 < 6
+- drop — porto vs nacional — angle score 2 < 6
+- drop — nocturne sydney sweeney hbo max — angle score 2 < 6
+- drop — old dominion basketball — angle score 2 < 6
+- drop — clemson football — angle score 3 < 6
+- drop — weather bareilly — angle score 0 < 6
+- drop — mammootty — safety: UNSAFE (Topic is a person on their own.)
+- drop — once upon a time in hollywood — angle score 4 < 6
+- drop — what is the onion — safety: UNSURE (Ambiguous title; headlines are unrelated to the query.)
+- drop — manny diaz — safety: UNSAFE (Topic is a person on their own.)
+- drop — mason west — safety: UNSAFE (Topic is a person on their own.)
+- drop — michael c hall dexter update — safety: UNSAFE (Topic is a person on their own.)
+- drop — liga portugal — angle score 3 < 6
+- drop — dubai — angle score 2 < 6
+- drop — 'I'm not a size 10!' - Your rights to return Christmas presents — angle score 0 < 6
+- drop — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal — safety: UNSAFE (Involves ongoing court cases and legal charges.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — angle score 0 < 6
+- drop — Kirloskar Industries opposes another term for Sanjay Kirloskar at KBL — safety: UNSAFE (Involves private individual and corporate governance dispute.)
+- drop — TGCSB Bureau asks banks to step up security amid spate of cyber attacks — safety: UNSAFE (Involves crime and cyber attacks.)
+- drop — India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10% — angle score 5 < 6
+- drop — Gates Expands Philanthropic Reach With New $10 Billion Nonprofit — safety: UNSAFE (Topic is a private individual (Bill Gates).)
+- drop — Venu Srinivasan, Vijay Singh exit two Tata trusts, vice-chairman roles under scrutiny — safety: UNSAFE (Involves private individuals in corporate roles.)
+- drop — ‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice — safety: UNSAFE (Involves private individual and legal/tax dispute.)
+- drop — Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands — safety: UNSAFE (Involves private individual (Nikhil Kamath).)
+- drop — Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance — safety: UNSAFE (Involves private individual (N. Chandrasekaran).)
+- drop — Explore the art of thoughtful wedding gifting — angle score 1 < 6
+- drop — High Airfares: Naidu says govt 'sensitive', intervenes in extraordinary circumstances — safety: UNSAFE (Involves politician (Naidu) and government intervention.)
+- drop — London has had biggest exodus of residents among global capitals, says OECD — angle score 5 < 6
+- drop — Oil prices slip as stronger dollar offsets Cuba strikes, Middle East tensions — safety: UNSAFE (Involves war, military strikes, and geopolitical tensions.)
+- drop — Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal — safety: UNSAFE (Involves criminal charges and private individuals.)
+- KEEP — Indian visitors help Sri Lanka beat 2025 tourism record — PICKED: score 7, tourism revenue surge
+- KEEP — Poundstretcher nears administration, putting thousands of jobs at risk — runner-up: score 7, administration debt and job losses
+- KEEP — Historic Paris BHV department store closes after 170 years — runner-up: score 6, real estate sale and loss figures
+- KEEP — Rupee fell the most in six months on slower FII inflow — runner-up: score 6, foreign inflow valuation loss
+- KEEP — Swan Defence to build four more tugs for Denmark's Svitzer — runner-up: score 6, tug construction contract value
+- KEEP — Sensex drops over 100 points, Nifty down 70 points as markets open in red — runner-up: score 6, stock market decline magnitude
+- KEEP — Dune: Part Three — runner-up: score 6, Budget, box office forecasts, merchandising
