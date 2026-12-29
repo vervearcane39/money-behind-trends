@@ -1,0 +1,95 @@
+# Historic Paris BHV — 20261229-0547
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-29T00:17:24.712679+00:00
+- **Trend:** "Historic Paris BHV department store closes after 170 years" via feed
+- **Angle:** Store valuation and liquidation proceeds
+
+## Every candidate fact and its checks
+- **In January 2026 the Rivoli building was sold to Brookfield Asset Management for around €300 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - FAIL `g_on_topic` — fact does not name the topic 'Historic Paris BHV'
+- **In August 2026 €106.5 million had flowed from the BHV to companies of Frédéric Merlin's group over two years.**
+  - source: https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In 2025 SEGM BHV revenue fell to €170 million, down from €274 million in 2024.**
+  - source: https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - FAIL `a_quote_verbatim` — quote not found verbatim in https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+- **In 2026 SEGM BHV owed €60 million to Galeries Lafayette and €8 million to URSSAF.**
+  - source: https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - FAIL `a_quote_verbatim` — quote not found verbatim in https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+- **In 2026 Groupe SGM announced a €100 million fundraising for its provincial stores.**
+  - source: https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+  - FAIL `g_on_topic` — fact does not name the topic 'Historic Paris BHV'
+
+## Sources fetched
+- Wikipedia (1845 words): https://en.wikipedia.org/w/index.php?title=BHV%20%28department%20store%29&oldid=1393661251
+- BBC (397 words): https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company or product.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Aakasamlo Oka Tara — angle score 3 < 6
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Beau Greaves — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Arabella Stanton — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ah Meng — safety: UNSURE (Unclear if film, book, or person.)
+- drop — 2027 PDC World Darts Championship — angle score 5 < 6
+- drop — Elizabeth Debicki — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Paapa Essiedu — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company or product.)
+- drop — John Lithgow — safety: UNSAFE (Topic is a person on their own.)
+- drop — XNXX — safety: UNSAFE (Involves adult content.)
+- drop — chow chow — safety: UNSAFE (Headlines involve Pope, a religious figure.)
+- drop — elizabeth holmes — safety: UNSAFE (Involves ongoing court cases and private individual.)
+- drop — grand theft auto — safety: UNSAFE (Headlines involve ongoing court cases.)
+- drop — gardner-webb vs kentucky — angle score 2 < 6
+- drop — 2027 haircut trends — angle score 1 < 6
+- drop — elizabeth holmes documentary — safety: UNSAFE (Involves private individual and legal issues.)
+- drop — amd chip export law january — safety: UNSAFE (Involves politicians and political parties.)
+- drop — cavaliers vs celtics — angle score 4 < 6
+- drop — syracuse vs duke — angle score 4 < 6
+- drop — bobby valli — safety: UNSAFE (Headlines involve death of a person.)
+- drop — weather patna — angle score 0 < 6
+- drop — videos — safety: UNSAFE (Headlines involve crime and minors.)
+- drop — windy — safety: UNSAFE (Headlines involve accidents and disasters.)
+- drop — 'I'm not a size 10!' - Your rights to return Christmas presents — angle score 0 < 6
+- drop — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal — safety: UNSAFE (Involves ongoing court cases.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — angle score 2 < 6
+- drop — Kirloskar Industries opposes another term for Sanjay Kirloskar at KBL — safety: UNSAFE (Involves a private individual.)
+- drop — Indian visitors help Sri Lanka beat 2025 tourism record — no verifiable fact in the last 24 h; resting
+- drop — TGCSB Bureau asks banks to step up security amid spate of cyber attacks — safety: UNSAFE (Involves cyber attacks and crime.)
+- drop — India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10% — angle score 5 < 6
+- drop — Rupee fell the most in six months on slower FII inflow — tried: only 0 usable news source(s)
+- drop — Gates Expands Philanthropic Reach With New $10 Billion Nonprofit — safety: UNSAFE (Topic is a private individual.)
+- drop — Venu Srinivasan, Vijay Singh exit two Tata trusts, vice-chairman roles under scrutiny — safety: UNSAFE (Topic is private individuals.)
+- drop — ‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice — safety: UNSAFE (Topic is a private individual.)
+- drop — Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands — safety: UNSAFE (Topic is a private individual.)
+- drop — Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance — safety: UNSAFE (Mentions private individual Chandrasekaran.)
+- drop — Explore the art of thoughtful wedding gifting — angle score 0 < 6
+- drop — High Airfares: Naidu says govt 'sensitive', intervenes in extraordinary circumstances — safety: UNSAFE (Involves politician and government intervention.)
+- drop — Swan Defence to build four more tugs for Denmark's Svitzer — angle score 5 < 6
+- drop — Poundstretcher nears administration, putting thousands of jobs at risk — angle score 4 < 6
+- drop — London has had biggest exodus of residents among global capitals, says OECD — angle score 1 < 6
+- drop — Oil prices slip as stronger dollar offsets Cuba strikes, Middle East tensions — safety: UNSAFE (Involves military strikes and geopolitical tensions.)
+- drop — Sensex drops over 100 points, Nifty down 70 points as markets open in red — angle score 3 < 6
+- drop — Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal — safety: UNSAFE (Involves criminal charges and scandal.)
+- drop — Regulator to Tata Trusts: Settle disputes by Jan 15 — angle score 2 < 6
+- drop — RBI pushes for robust cyber defences amid rising threats — safety: UNSAFE (Involves cyber threats and security.)
+- drop — RAMping up prices: Chip-flation hits mobiles, laptops — no business angle returned
+- KEEP — Historic Paris BHV department store closes after 170 years — PICKED: score 7, Store valuation and liquidation proceeds
+- KEEP — Dune: Part Three — runner-up: score 9, Record‑breaking production cost and box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, Streaming rights and merchandise sales
+- KEEP — Avengers: Doomsday — runner-up: score 7, Marvel franchise revenue and licensing deals
+- KEEP — King (2026 film) — runner-up: score 6, Production budget and box office forecasts
+- KEEP — Jumanji: Open World — runner-up: score 6, Video‑game tie‑in revenue projections
