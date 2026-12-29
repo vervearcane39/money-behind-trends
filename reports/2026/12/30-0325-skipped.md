@@ -1,0 +1,67 @@
+# Skipped slot — 20261230-0325
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-29T21:55:26.872374+00:00
+
+## Topic decisions
+- drop — Cuba — safety: UNSAFE (Country involves politics and state affairs.)
+- drop — Werwulf — safety: UNSURE (Unclear if film, game, or person.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 4 < 6
+- drop — Irandu Vaanam — angle score 5 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Jarman Impey — safety: UNSAFE (Individual person, not a company.)
+- drop — Aakasamlo Oka Tara — angle score 3 < 6
+- drop — Miguel Díaz-Canel — safety: UNSAFE (Politician, individual person.)
+- drop — Fidel Castro — safety: UNSAFE (Politician, individual person.)
+- drop — Marco Rubio — safety: UNSAFE (Politician, individual person.)
+- drop — Paul Anka — safety: UNSAFE (Individual person, not a company.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person, not a company.)
+- drop — Raúl Castro — safety: UNSAFE (Politician, individual person.)
+- drop — Bay of Pigs Invasion — safety: UNSAFE (Historical military conflict and war.)
+- drop — Bel Powley — safety: UNSAFE (Topic is a person on their own.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Ansel Adams — safety: UNSAFE (Topic is a person on their own.)
+- drop — oklahoma st vs clemson — angle score 2 < 6
+- drop — south africa cricket — angle score 2 < 6
+- drop — tottenham vs brighton & hove albion f.c. standings — angle score 5 < 6
+- drop — pl — safety: UNSAFE (Headlines involve politics and international relations.)
+- drop — dhurandhar 2 — safety: UNSAFE (Headlines discuss a different film, not this title.)
+- drop — viral video — safety: UNSAFE (Headlines involve exorcism, health, and a minor.)
+- drop — quadrantids meteor shower — angle score 0 < 6
+- drop — cj carr — safety: UNSAFE (Topic is a person on their own.)
+- drop — tata safari ev — tried: only 0 usable news source(s)
+- drop — benfica vs sporting — angle score 3 < 6
+- drop — dominic calvert-lewin — safety: UNSAFE (Topic is a person on their own.)
+- drop — google gemini ai — angle score 5 < 6
+- drop — laguardia airport — safety: UNSAFE (Headlines involve bomb threats and security incidents.)
+- drop — new taylor sheridan thriller streaming — tried: only 0 usable news source(s)
+- drop — lakers rumors — angle score 3 < 6
+- drop — dallas cowboys news — angle score 4 < 6
+- drop — riley green meets elderly fan — safety: UNSAFE (Topic is a person on their own.)
+- drop — chicago budget — safety: UNSAFE (Involves politicians and political infighting.)
+- drop — fetterman — safety: UNSAFE (Politician on their own.)
+- drop — southampton vs west ham — angle score 5 < 6
+- drop — Discount retailer Poundstretcher on brink of administration — tried: no clean topic name for a news headline
+- drop — 'I'm not a size 10!' - Your rights to return Christmas presents — angle score 1 < 6
+- drop — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal — safety: UNSAFE (Involves crime and legal charges.)
+- drop — Non-PF assets drive PMS industry’s strongest monthly growth of FY27 — angle score 4 < 6
+- drop — Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026 — angle score 5 < 6
+- drop — Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low — no business angle returned
+- drop — Charity Commissioner asks Sir Ratan Tata Trust to appoint new trustees, comply with norms — safety: UNSAFE (Involves private individual and legal compliance.)
+- drop — Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps — angle score 2 < 6
+- drop — Google says hacker stole code of two Gemini AI models in data breach — safety: UNSAFE (Involves crime and hacking.)
+- drop — Three extensions, no take-off: SpiceJet flights grounded till 21 January — angle score 2 < 6
+- drop — Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure — safety: UNSAFE (Involves private individual and legal action.)
+- drop — SpiceJet extends flight suspension until at least January 20 — angle score 2 < 6
+- drop — India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment — no verifiable fact in the last 24 h; resting
+- drop — Gadkari's two bills on highway land acquisition and traffic violations sent to parliamentary panel — safety: UNSAFE (Involves politician and legislation.)
+- drop — Starbucks to test new food items in 2027 as turnaround gains steam — angle score 5 < 6
+- drop — Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI — safety: UNSAFE (Involves politicians and private individuals.)
+- KEEP — Letterboxd goes mainstream as cinema force in 2026 — PICKED: score 6, Letterboxd drives subscription revenue growth
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget vs box office
+- KEEP — Dune: Part Three — runner-up: score 9, production cost vs franchise earnings
+- KEEP — Harry Potter (TV series) — runner-up: score 8, streaming rights valuation
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 8, prize fund distribution
+- KEEP — King (2026 film) — runner-up: score 7, production cost and expected revenue
