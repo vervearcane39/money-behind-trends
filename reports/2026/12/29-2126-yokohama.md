@@ -1,0 +1,73 @@
+# Yokohama — 20261229-2126
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-29T15:56:11.503799+00:00
+- **Trend:** "Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyre factory" via feed
+- **Angle:** ₹1,000 crore tyre plant expansion
+
+## Sources fetched
+- Wikipedia (3979 words): https://en.wikipedia.org/w/index.php?title=Yokohama&oldid=1388917650
+- BusinessLine (272 words): https://www.thehindubusinessline.com/companies/yokohama-to-invest-1000-crore-in-vizag-to-expand-passenger-car-tyres-factory/article71868373.ece
+
+## Topic decisions
+- drop — Cuba — safety: UNSAFE (Country involves politics and state affairs.)
+- drop — Werwulf — safety: UNSURE (Unclear if film, game, or person.)
+- drop — weather tomorrow — angle score 0 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 3 < 6
+- drop — Irandu Vaanam — angle score 4 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Topic explicitly involves deaths.)
+- drop — Jarman Impey — safety: UNSAFE (Topic is a person on their own.)
+- drop — Aakasamlo Oka Tara — angle score 2 < 6
+- drop — Miguel Díaz-Canel — safety: UNSAFE (Topic is a politician.)
+- drop — Fidel Castro — safety: UNSAFE (Topic is a politician.)
+- drop — Marco Rubio — safety: UNSAFE (Topic is a politician.)
+- drop — Paul Anka — safety: UNSAFE (Topic is a person on their own.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Topic is a person on their own.)
+- drop — Raúl Castro — safety: UNSAFE (Topic is a politician.)
+- drop — Bay of Pigs Invasion — safety: UNSAFE (Historical military conflict and war.)
+- drop — Bel Powley — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a business entity.)
+- drop — south africa women's national cricket team vs india women's national cricket team match scorecard — angle score 5 < 6
+- drop — sa-w vs indw — angle score 5 < 6
+- drop — indore temperature — angle score 0 < 6
+- drop — canelo unfinished business rematch — safety: UNSAFE (Individual athlete and boxing match.)
+- drop — fidel castro daughter — safety: UNSAFE (Politician's family and political controversy.)
+- drop — matt dinniman new book release — safety: UNSAFE (Individual author, not a business entity.)
+- drop — emilie kiser — safety: UNSAFE (Individual person involved in death.)
+- drop — kelly ripa — safety: UNSAFE (Individual person, not a business entity.)
+- drop — usar stock — angle score 5 < 6
+- drop — Discount retailer Poundstretcher on brink of administration — tried: no clean topic name for a news headline
+- drop — 'I'm not a size 10!' - Your rights to return Christmas presents — angle score 2 < 6
+- drop — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal — safety: UNSAFE (Involves ongoing court case and crime.)
+- drop — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services — angle score 4 < 6
+- drop — India’s growth engine shifts gears — angle score 2 < 6
+- drop — Three extensions, no take-off: SpiceJet flights grounded till 21 January — angle score 3 < 6
+- drop — Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure — safety: UNSAFE (Involves private individual and trust governance controversy.)
+- drop — Jio Financial gets Irdai nod to start general insurance business with Allianz — angle score 4 < 6
+- drop — Jio Allianz General Insurance gets IRDAI approval, prepares to enter India’s non-life insurance market — angle score 4 < 6
+- drop — Letterboxd goes mainstream as cinema force in 2026 — angle score 3 < 6
+- drop — SpiceJet extends flight suspension until at least January 20 — angle score 3 < 6
+- drop — India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment — no verifiable fact in the last 24 h; resting
+- drop — Gadkari's two bills on highway land acquisition and traffic violations sent to parliamentary panel — safety: UNSAFE (Involves politician and political legislation.)
+- drop — Starbucks to test new food items in 2027 as turnaround gains steam — angle score 4 < 6
+- drop — Google says hackers stole code linked to Gemini AI models over Christmas — safety: UNSAFE (Involves cybercrime and hacking incident.)
+- drop — Poundstretcher puts administrators on notice, with 3,000 jobs at risk — angle score 3 < 6
+- drop — Three petrochemical companies produce ‘staggering concentration of toxic pollution’ — safety: UNSAFE (Involves health and environmental safety claims.)
+- drop — Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing — safety: UNSAFE (Topic is a private individual.)
+- drop — UK electric car charger rollout slows for second year in a row — angle score 3 < 6
+- drop — Your Money: Cementing your financial goals for 2027 — angle score 1 < 6
+- KEEP — Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyre factory — PICKED: score 8, ₹1,000 crore tyre plant expansion
+- KEEP — MHI sanctions proposals worth ₹1,177 crore for EV chargers under PM E-DRIVE Scheme — runner-up: score 8, ₹1,177 crore EV charger funding
+- KEEP — oregon football — runner-up: score 7, Alamo Bowl payout details
+- KEEP — Coal supply to power plants hits record 2.778 MT in a day; stocks cross 27 MT — runner-up: score 7, record coal supply volume
+- KEEP — ticketmaster — runner-up: score 6, refund processing cost impact
+- KEEP — ncis — runner-up: score 6, syndication earnings and royalties
+- KEEP — Banks may be reluctant to sell G-Sec as as RBI weighs liquidity infusion — runner-up: score 6, government bond sale impact on markets
+- KEEP — Avengers: Doomsday — runner-up: score 9, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 9, budget vs franchise box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, streaming deal valuation
+- KEEP — King (2026 film) — runner-up: score 7, production cost and franchise earnings
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, total prize fund disclosed
