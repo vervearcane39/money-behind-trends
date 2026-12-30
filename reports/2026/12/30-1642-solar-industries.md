@@ -1,0 +1,72 @@
+# Solar Industries — 20261230-1642
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-30T11:12:18.123846+00:00
+- **Trend:** "Solar Industries wins  ₹3,400 crore defence export orders: What investors need to know" via feed
+- **Angle:** record defence export contract value
+
+## Sources fetched
+- Mint (268 words): https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html
+
+## Topic decisions
+- drop — Avengers: Doomsday — angle score 3 < 6
+- drop — King (2026 film) — angle score 4 < 6
+- drop — Werwulf — safety: UNSURE (Ambiguous title, likely a person or obscure entity.)
+- drop — Harry Potter (TV series) — angle score 5 < 6
+- drop — Cuba — safety: UNSAFE (Country involves politics and government.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Irandu Vaanam — safety: UNSURE (Ambiguous title, likely a film or person.)
+- drop — Jarman Impey — safety: UNSAFE (Individual person, not a company.)
+- drop — Fidel Castro — safety: UNSAFE (Politician and historical figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths and mortality.)
+- drop — Aakasamlo Oka Tara — safety: UNSURE (Ambiguous title, likely a film or person.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 3 < 6
+- drop — Raúl Castro — safety: UNSAFE (Politician and head of state.)
+- drop — Eve Brenner — safety: UNSAFE (Individual person, not a company.)
+- drop — Miguel Díaz-Canel — safety: UNSAFE (Politician and head of state.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Marco Rubio — safety: UNSAFE (Politician and government official.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Topic is a person on their own.)
+- drop — Mazzy Star — safety: UNSAFE (Topic is a person on their own.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — aadhaar download — angle score 2 < 6
+- drop — gta vi game — angle score 4 < 6
+- drop — infosys salary hikes — angle score 3 < 6
+- drop — top defence stocks experts view — angle score 2 < 6
+- drop — satish rajwade — safety: UNSAFE (Involves a serious accident and injury.)
+- drop — china — safety: UNSAFE (Involves geopolitics, military, and political tensions.)
+- drop — princess kate — safety: UNSAFE (Topic is a person on their own.)
+- drop — furious — safety: UNSAFE (Headlines reference a killer and violent content.)
+- drop — jena sims — safety: UNSAFE (Topic is a person on their own.)
+- drop — brisbane bullets — angle score 2 < 6
+- drop — defense rankings week 17 — angle score 1 < 6
+- drop — dina ruiz — safety: UNSAFE (Topic is a person on their own.)
+- drop — snowfall — safety: UNSAFE (Involves natural disaster and safety threats.)
+- drop — mortgage rates today — angle score 5 < 6
+- drop — Google says cutting-edge AI code stolen in Christmas hack — safety: UNSAFE (Involves cybercrime and data theft.)
+- drop — The end of the world? Why some experts are worried - and others aren't — safety: UNSAFE (Involves apocalyptic disaster and existential threats.)
+- drop — Discount retailer Poundstretcher on brink of administration — angle score 5 < 6
+- drop — India's biggest corporate feuds that went public in 2026 — angle score 4 < 6
+- drop — Young people have 'important part' in politics — safety: UNSAFE (Topic explicitly involves politics and political participation.)
+- drop — Dixon terminates display unit JV pact with Chinese firm HKC Overseas — angle score 3 < 6
+- drop — CES 2027: AI gets personal, and physical! — angle score 2 < 6
+- drop — OnePlus Pad Go 2r: Raring to go! — angle score 4 < 6
+- drop — Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most — angle score 5 < 6
+- drop — Tamil Nadu gets ₹106 crore Centre support for green hydrogen projects — safety: UNSAFE (Involves government funding and political administration.)
+- drop — Robert Ravi gets another six months at BSNL, MTNL amid leadership transition: What we know — safety: UNSAFE (Focuses on a specific private individual's appointment.)
+- drop — Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures — angle score 5 < 6
+- drop — Meta AI chief Alexandr Wang apologizes after facing backlash over ‘We’re such retards. Humans are so stupid’ remark — safety: UNSAFE (Focuses on a specific individual and controversy.)
+- drop — Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council — angle score 4 < 6
+- drop — Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits — safety: UNSAFE (Involves religious circuits and sensitive religious geography.)
+- drop — Insurance in 2026: Setting the foundations for India’s next phase of growth — angle score 3 < 6
+- drop — RBI asks banks to simulate cyberattacks as AI-powered threats mount: Report — angle score 2 < 6
+- drop — How the great Indian power shift happened in 2026 — safety: UNSAFE (Likely refers to political power shifts or elections.)
+- drop — Starbucks to test new food items in 2027 as turnaround gains steam — angle score 5 < 6
+- drop — Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live — angle score 4 < 6
+- drop — Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn — safety: UNSAFE (Focuses on a specific individual's personal earnings.)
+- KEEP — Solar Industries wins  ₹3,400 crore defence export orders: What investors need to know — PICKED: score 8, record defence export contract value
+- KEEP — Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake — runner-up: score 6, foreign stake valuation disclosed
+- KEEP — National Payments Corporation of India — runner-up: score 7, daily transaction volume billions
+- KEEP — Dune: Part Three — runner-up: score 6, estimated $200M production cost
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, £500k prize pool
