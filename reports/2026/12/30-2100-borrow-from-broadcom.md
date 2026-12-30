@@ -1,0 +1,72 @@
+# Borrow from Broadcom — 20261230-2100
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-30T15:30:08.068983+00:00
+- **Trend:** "Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips" via feed
+- **Angle:** Oracle's $15.7B chip lease deal
+
+## Sources fetched
+- Mint (780 words): https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Ambiguous title, likely a person or obscure entity.)
+- drop — Cuba — safety: UNSAFE (Country involves politics and government.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Irandu Vaanam — safety: UNSURE (Ambiguous title, likely a film or person.)
+- drop — Jarman Impey — safety: UNSAFE (Individual person, not a company.)
+- drop — Fidel Castro — safety: UNSAFE (Politician and historical political figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Aakasamlo Oka Tara — safety: UNSURE (Ambiguous title, likely a film or person.)
+- drop — Raúl Castro — safety: UNSAFE (Politician and political figure.)
+- drop — Eve Brenner — safety: UNSAFE (Individual person, not a company.)
+- drop — Miguel Díaz-Canel — safety: UNSAFE (Politician and political figure.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Marco Rubio — safety: UNSAFE (Politician and political figure.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Topic is a private individual.)
+- drop — Mazzy Star — safety: UNSAFE (Topic is a person (musician).)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — fast ds extension — angle score 3 < 6
+- drop — crwd stock — angle score 2 < 6
+- drop — pltr stock — angle score 3 < 6
+- drop — meghan markle — safety: UNSAFE (Topic is a private individual.)
+- drop — andy kim — safety: UNSAFE (Involves a politician.)
+- drop — bodhana sivanandan — safety: UNSAFE (Involves a minor (11-year-old).)
+- drop — pet — angle score 2 < 6
+- drop — iscl — angle score 2 < 6
+- drop — dhurandhar 2 — angle score 5 < 6
+- drop — ina garten — safety: UNSAFE (Topic is a person (influencer).)
+- drop — pltr — angle score 3 < 6
+- drop — fed minutes — angle score 4 < 6
+- drop — apple tv sci-fi series axed — angle score 5 < 6
+- drop — panw stock — angle score 4 < 6
+- drop — minnesota — safety: UNSAFE (Involves politicians and political controversy.)
+- drop — Boss of Gucci owner apologises after saying they 'milk' big spenders like cows — safety: UNSAFE (Topic is a specific individual (executive).)
+- drop — Google says cutting-edge AI code stolen in Christmas hack — safety: UNSAFE (Involves crime (hacking/theft).)
+- drop — The end of the world? Why some experts are worried - and others aren't — safety: UNSAFE (Involves disaster and existential crisis themes.)
+- drop — India's biggest corporate feuds that went public in 2026 — safety: UNSAFE (Corporate feuds often involve court cases or private individuals.)
+- drop — Pocket — safety: UNSURE (Ambiguous title, could be app, brand, or slang.)
+- drop — Nearly 45% of gold loans used for consumption, RBI warns of risks — angle score 5 < 6
+- drop — We want to create a structure where citizens have a voice: Ashwini Vaishnaw — safety: UNSAFE (Involves a politician and political structure.)
+- drop — Banks, NBFCs deploy AI the least on cyber security: RBI — angle score 4 < 6
+- drop — Cupid sinks 23% on F&O debut, drags linked stocks — angle score 2 < 6
+- drop — Women billionaires' wealth grew 11% annually in 5 years, beating men: Why inheritance isn't the only factor — angle score 5 < 6
+- drop — Regulator seeks full records of meeting that made Noel Tata's son a trustee — safety: UNSAFE (Involves a private individual and regulatory scrutiny.)
+- drop — Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council — angle score 4 < 6
+- drop — Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits — safety: UNSAFE (Involves religious circuits and potentially sensitive locations.)
+- drop — Insurance in 2026: Setting the foundations for India’s next phase of growth — angle score 3 < 6
+- drop — RBI asks banks to simulate cyberattacks as AI-powered threats mount: Report — angle score 3 < 6
+- drop — How the great Indian power shift happened in 2026 — safety: UNSAFE (Likely refers to political power shifts or elections.)
+- drop — Restaurant bankruptcies hit record high in 2026 — angle score 4 < 6
+- drop — Starbucks to test new food items in 2027 as turnaround gains steam — angle score 5 < 6
+- KEEP — Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips — PICKED: score 8, Oracle's $15.7B chip lease deal
+- KEEP — A billion-dollar cybersecurity business takes shape at Infosys — runner-up: score 7, Infosys builds $1B security unit
+- KEEP — Discount retailer Poundstretcher on brink of administration — runner-up: score 6, debt load and cash flow
+- KEEP — Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip — runner-up: score 6, Nvidia revenue pressure from rivals
+- KEEP — Dune: Part Three — runner-up: score 9, budget vs franchise total gross
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, streaming rights cost
+- KEEP — National Payments Corporation of India — runner-up: score 7, daily transaction volume value
+- KEEP — King (2026 film) — runner-up: score 7, production cost vs opening weekend
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and ticket revenue
+- KEEP — The Further Mis-Adventures of Cliff Booth — runner-up: score 6, budget vs streaming deal
