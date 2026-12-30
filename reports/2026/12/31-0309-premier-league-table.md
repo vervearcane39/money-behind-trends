@@ -1,0 +1,72 @@
+# Premier League Table — 20261231-0309
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-30T21:39:00.377751+00:00
+- **Trend:** "premier league table" via google_trends (IN)
+- **Angle:** broadcast rights and club revenues
+
+## Sources fetched
+- BBC (792 words): https://www.bbc.com/sport/football/articles/cw2334r01velo
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film, game, or person.)
+- drop — Cuba — safety: UNSAFE (Country involves politics and government.)
+- drop — Clint Eastwood — safety: UNSAFE (Individual person, not a company.)
+- drop — Irandu Vaanam — safety: UNSURE (Unclear if film, book, or person.)
+- drop — Jarman Impey — safety: UNSAFE (Individual person, not a company.)
+- drop — Fidel Castro — safety: UNSAFE (Politician and historical political figure.)
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Aakasamlo Oka Tara — safety: UNSURE (Unclear if film, book, or person.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Raúl Castro — safety: UNSAFE (Politician and political figure.)
+- drop — Eve Brenner — safety: UNSAFE (Individual person, not a company.)
+- drop — Miguel Díaz-Canel — safety: UNSAFE (Politician and political figure.)
+- drop — Ansel Adams — safety: UNSAFE (Individual person, not a company.)
+- drop — Marco Rubio — safety: UNSAFE (Politician and political figure.)
+- drop — Dominic McLaughlin — safety: UNSAFE (Individual person, not a business entity.)
+- drop — Mazzy Star — safety: UNSAFE (Music band, not a business entity.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Involves death, crime, and a minor.)
+- drop — pl — safety: UNSAFE (Headlines discuss political finance and state issues.)
+- drop — trey nyoni — safety: UNSAFE (Individual athlete, not a business entity.)
+- drop — is anthony davis playing tonight — safety: UNSAFE (Individual athlete, not a business entity.)
+- drop — alex manske — safety: UNSAFE (Individual person, not a business entity.)
+- drop — fireworks near me — angle score 2 < 6
+- drop — bruno fernandes — safety: UNSAFE (Individual athlete, not a business entity.)
+- drop — malam tahun baru — safety: UNSAFE (Headline mentions President, political figure.)
+- drop — viento — angle score 1 < 6
+- drop — depaul basketball — angle score 4 < 6
+- drop — new year's eve — safety: UNSAFE (Headlines mention security threats and police deployment.)
+- drop — willie rodriguez — safety: UNSAFE (Individual person, not a business entity.)
+- drop — fnp — safety: UNSAFE (Headlines describe infrastructure disruptions and night closures.)
+- drop — mammootty — safety: UNSAFE (Topic is a specific individual actor.)
+- drop — Boss of Gucci owner apologises after saying they 'milk' big spenders like cows — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Google says cutting-edge AI code stolen in Christmas hack — safety: UNSAFE (Involves cybercrime and data theft.)
+- drop — The end of the world? Why some experts are worried - and others aren't — safety: UNSAFE (Involves disaster and existential threat scenarios.)
+- drop — Japan’s SMBC to up stake in YES BANK from 24.90% to 62% — safety: UNSURE (classifier gave no answer)
+- drop — Centre takes lead in finding investor for cash-strapped SpiceJet — safety: UNSAFE (Involves government political entity intervention.)
+- drop — Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile — safety: UNSAFE (Involves environmental disaster and toxic spills.)
+- drop — Anthropic Pulls Hidden Tracking Code After User Backlash — angle score 2 < 6
+- drop — Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says — safety: UNSAFE (Involves cybercrime and hacking attempts.)
+- drop — From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia — safety: UNSAFE (Topic centers on a specific private individual.)
+- drop — Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know — used in the last 7 days
+- drop — Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council — angle score 4 < 6
+- drop — Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits — safety: UNSAFE (Targets religious circuits and places of worship.)
+- drop — Insurance in 2026: Setting the foundations for India’s next phase of growth — angle score 3 < 6
+- KEEP — premier league table — PICKED: score 9, broadcast rights and club revenues
+- KEEP — epl — runner-up: score 9, TV contracts and sponsorship income
+- KEEP — premier league standings — runner-up: score 9, club valuations and prize money
+- KEEP — epl table — runner-up: score 9, media rights distribution and prize pool
+- KEEP — M&A deals hots up with top-10 deals adding up to ₹12.23 lakh crore — runner-up: score 9, deal values and sector impact
+- KEEP — Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains — runner-up: score 8, market index movement and fund flows
+- KEEP — A rough 2026 for investors as major asset classes deliver indifferent returns — runner-up: score 8, asset class performance and yield data
+- KEEP — Discount retailer Poundstretcher on brink of administration — runner-up: score 7, debt load and store closures cost
+- KEEP — oregon vs ohio state — runner-up: score 6, ticket sales and conference TV money
+- KEEP — california vs unc — runner-up: score 6, attendance revenue and broadcast fees
+- KEEP — Dune: Part Three — runner-up: score 9, budget, box office, and merchandising
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs box office projections
+- KEEP — Harry Potter (TV series) — runner-up: score 8, licensing fees and global distribution
+- KEEP — National Payments Corporation of India — runner-up: score 7, transaction volume and fee revenue
+- KEEP — King (2026 film) — runner-up: score 7, production cost and streaming rights
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize fund and ticket sales
