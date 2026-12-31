@@ -1,0 +1,111 @@
+# Tata Group — 20261231-1700
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-31T11:30:30.842239+00:00
+- **Trend:** "Inside Tata Group's  ₹687 crore CEO salary bill" via feed
+- **Angle:** breakdown of executive compensation
+
+## Every candidate fact and its checks
+- **In FY25 the Tata Motors commercial vehicle division ended with a volume decline of 6% at 342,910 units, versus 366,100 units in FY24.**
+  - source: https://www.financialexpress.com/business/industry/tata-motors-to-buy-iveco-for-3-8-billion/3931865/
+  - PASS `a_quote_verbatim` — https://www.financialexpress.com/business/industry/tata-motors-to-buy-iveco-for-3-8-billion/3931865/
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - FAIL `e_dated` — claim has a number but no year
+- **As of October 2025, the Tata Group had a combined market capitalisation of ₹31.17 trillion (US$330 billion).**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In July 2025, Tata Motors acquired Iveco for €3.8 billion.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2025
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+- **In August 2026, Tata Consultancy Services acquired MHP Management- und IT-Beratung for €320 million.**
+  - source: https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `a_quote_verbatim` — https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - PASS `style` — ok
+  - FAIL `c_corroborated` — no second non-Wikipedia domain contains the same figures, names and year
+
+## Sources fetched
+- Wikipedia (2744 words): https://en.wikipedia.org/w/index.php?title=Tata%20Group&oldid=1394078301
+- The Economic Times (570 words): https://economictimes.indiatimes.com/news/company/corporate-trends/tata-vs-mistry-supreme-court-stays-nclat-order-favouring-cyrus-mistry/articleshow/73184138.cms
+- The Economic Times (214 words): https://economictimes.indiatimes.com/articleshow/64920213.cms
+- Hindustan Times (516 words): https://www.hindustantimes.com/business/tata-group-refutes-charge-of-encroachment-in-munnar/story-MtBwdg9n5vQQAIAy8uQI5N.html
+- Hindustan Times (967 words): https://www.hindustantimes.com/football/why-indian-super-league-got-the-tata-group-to-review-its-football-investment/story-HDd9RfPZ1rsbrneNUp7ZjI.html
+- Mint (553 words): https://www.livemint.com/companies/news/tata-group-commits-1500-crore-to-fight-covid-19-11585403361686.html
+- Hindustan Times (544 words): https://www.hindustantimes.com/india-news/chopped-palms-of-five-tribals-killed-found-scattered-in-odisha-club/story-BIm7V4GXABCZpOAWaPzvgO.html
+- Financial Express (589 words): https://www.financialexpress.com/business/industry/tata-motors-to-buy-iveco-for-3-8-billion/3931865/
+- Moneycontrol (513 words): https://www.moneycontrol.com/news/business/earnings/tata-group-shares-face-rs-7-lakh-crore-market-value-hit-in-year-marked-by-ratan-tata-s-passing-13606563.html
+
+## Topic decisions
+- drop — Avengers: Doomsday — angle score 3 < 6
+- drop — King (2026 film) — angle score 3 < 6
+- drop — Werwulf — safety: UNSURE (Ambiguous title, likely a person or game.)
+- drop — Diógenes (footballer, born 2001) — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Harry Potter (TV series) — angle score 5 < 6
+- drop — Irandu Vaanam — angle score 2 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Alexandr Wang — safety: UNSAFE (Topic is a specific individual person.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 3 < 6
+- drop — Fidel Castro — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Aakasamlo Oka Tara — angle score 2 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Cuba — safety: UNSAFE (Country often involves political controversies.)
+- drop — Spider-Man: Brand New Day — angle score 5 < 6
+- drop — Jumanji: Open World — angle score 4 < 6
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Topic involves crime and death.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual involved in fraud and legal issues.)
+- drop — Michael A. Hess — safety: UNSAFE (Private individual, former executive, not a company.)
+- drop — abdul el-sayed — safety: UNSAFE (Politician and political party involvement.)
+- drop — california storm flooding — safety: UNSAFE (Natural disaster and flooding.)
+- drop — frontier airlines — safety: UNSAFE (Involves bomb threat and security incident.)
+- drop — mcc — safety: UNSAFE (Health and medical admission system changes.)
+- drop — steelers release michael badgley — angle score 1 < 6
+- drop — happy new year eve — angle score 0 < 6
+- drop — jonesboro mayor donya sartor — safety: UNSAFE (Politician involved in arrest and legal charges.)
+- drop — beyonce — safety: UNSAFE (Person on their own, not a company.)
+- drop — saudi pro league — angle score 5 < 6
+- drop — letitia wright — safety: UNSAFE (Person on their own, not a company.)
+- drop — sf weather — safety: UNSAFE (Storm, damage, and evacuation orders.)
+- drop — Household energy bills forecast to fall in spring - but by just 1% — angle score 4 < 6
+- drop — Boss of Gucci owner apologises after saying they 'milk' big spenders like cows — angle score 5 < 6
+- drop — Our capacity limited, private entities needed in space sector to meet growing demands: ISRO chief — angle score 2 < 6
+- drop — RBI to set up dedicated forex help desks across offices from January 1 — angle score 1 < 6
+- drop — Oil, gas company experts roped in to solve surface drilling issues in Bengal mine: ECL chief — angle score 2 < 6
+- drop — Indian IT growth to remain muted in Q3; brokerages see no broad-based demand recovery in sight — angle score 1 < 6
+- drop — Sensex today | Stock Market Highlights: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day — angle score 3 < 6
+- drop — Flipkart retains Sriram Venkataraman as group CFO, reversing March exit plan — angle score 2 < 6
+- drop — Who is Sriram Venkataraman? Flipkart to retain him as CFO months after quitting Walmart-owned giant — safety: UNSAFE (Topic is a specific individual person.)
+- drop — New Infosys Gratuity Policy from 1 January 2027: How will employees' benefits change? All details here — used in the last 7 days
+- drop — New Year 2027: These flights will land in 2026 after take-off — angle score 1 < 6
+- drop — PHDCCI pitches for customs duty rationalisation for steel, ferro-alloys ahead of Budget — no business angle returned
+- drop — Air Ayodhya targets March 2027 take-off, but can it survive India's tough skies? — no business angle returned
+- drop — ONGC explores sale/lease of 51-MW Hazira gas power plant — no business angle returned
+- drop — Restaurant bankruptcies hit record high in 2026 — angle score 4 < 6
+- drop — Starbucks to test new food items in 2027 as turnaround gains steam — angle score 3 < 6
+- drop — ‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market — angle score 4 < 6
+- drop — Households warned energy bills will not drop much in April due to cost of grid upgrades — angle score 3 < 6
+- drop — Your Financial Goals May Evolve. The Need To Plan Ahead Never Does. — angle score 0 < 6
+- drop — Tata Trusts dispute: Charity Commissioner seeks documents from Noel Tata on Neville’s appointment — safety: UNSAFE (Involves private individuals and legal dispute.)
+- drop — Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI — no business angle returned
+- drop — The New Financial Mindset: Balancing Growth, Protection, and Certainty — angle score 0 < 6
+- KEEP — Inside Tata Group's  ₹687 crore CEO salary bill — PICKED: score 9, breakdown of executive compensation
+- KEEP — Bet365 boss gets £276m payout but profits fall — runner-up: score 8, CEO payout versus profit decline
+- KEEP — icc tournaments in 2027 — runner-up: score 7, 2027 ICC calendar prize money
+- KEEP — vodka — runner-up: score 6, UK‑India spirit tariff cuts impact
+- KEEP — Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on — runner-up: score 6, UK power grid investment needs
+- KEEP — Dune: Part Three — runner-up: score 8, Huge budget and franchise earnings forecast
+- KEEP — National Payments Corporation of India — runner-up: score 7, India's payment network transaction volume
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, Record prize fund announced for 2027
