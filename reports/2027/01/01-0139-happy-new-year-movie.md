@@ -1,0 +1,77 @@
+# Happy New Year Movie — 20270101-0139
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2026-12-31T20:09:35.995249+00:00
+- **Trend:** "happy new year movie" via google_trends (IN)
+- **Angle:** Rs 400‑crore worldwide box office
+
+## Sources fetched
+- Wikipedia (3048 words): https://en.wikipedia.org/w/index.php?title=Happy%20New%20Year%20%282014%20film%29&oldid=1389867864
+- Hindustan Times (652 words): https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-8-shah-rukh-khan-film-barely-sees-any-growth-as-it-completes-first-week-reaches-220-crore-101798732447810.html
+- Hindustan Times (414 words): https://www.hindustantimes.com/bollywood/shah-rukh-khan-to-finalise-actress-for-happy-new-year/story-YJm5ZrPKelDEr3bohT75UL.html
+- Hindustan Times (archived) (199 words): https://web.archive.org/web/20131028043019/http://www.hindustantimes.com/entertainment/bollywood/malaika-arora-khan-to-do-cameo-in-srk-s-happy-new-year/article1-1141027.aspx
+- Hindustan Times (archived) (212 words): https://web.archive.org/web/20140124015914/http://www.hindustantimes.com/entertainment/bollywood/shah-rukh-injured-during-film-shoot/article1-1175877.aspx
+- Hindustan Times (archived) (1145 words): https://web.archive.org/web/20141024140945/http://www.hindustantimes.com/entertainment/reviews/movie-review-manmohan-desai-goes-the-hollywood-way-in-happy-new-year/article1-1278534.aspx
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Ambiguous title, likely a person or game.)
+- drop — Diógenes (footballer, born 2001) — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Irandu Vaanam — angle score 4 < 6
+- drop — Deaths in 2026 — safety: UNSAFE (Topic involves deaths.)
+- drop — Clint Eastwood — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Alexandr Wang — safety: UNSAFE (Topic is a specific individual person.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Fidel Castro — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Aakasamlo Oka Tara — angle score 3 < 6
+- drop — Ansel Adams — safety: UNSAFE (Topic is a specific individual person.)
+- drop — Cuba — safety: UNSAFE (Country often involves political controversies.)
+- drop — Killing of JonBenét Ramsey — safety: UNSAFE (Topic involves crime and death.)
+- drop — Elizabeth Holmes — safety: UNSAFE (Private individual involved in fraud and legal issues.)
+- drop — Michael A. Hess — safety: UNSAFE (Private individual, former executive, not a company.)
+- drop — prince george christmas walkabout shuffle — safety: UNSAFE (Involves a minor (Prince George).)
+- drop — spirit movie sandeep reddy vanga — angle score 5 < 6
+- drop — gta 6 new patch — angle score 4 < 6
+- drop — terry smith — safety: UNSAFE (Private individual, sports coach, not a team.)
+- drop — new year google — angle score 3 < 6
+- drop — stony brook basketball — angle score 5 < 6
+- drop — texas vs georgia — angle score 5 < 6
+- drop — uae time — angle score 2 < 6
+- drop — uber — safety: UNSAFE (Headlines involve crime, fraud, and police arrest.)
+- drop — sza — safety: UNSAFE (Private individual, musician, not a company.)
+- drop — john connolly fbi — safety: UNSAFE (Headlines report death of a private individual.)
+- drop — sandra bullock — safety: UNSAFE (Private individual, actress, not a company.)
+- drop — cigarette — safety: UNSAFE (Headlines report death of a private individual.)
+- drop — mayan ott release — angle score 4 < 6
+- drop — Why has the US banned Chinese cars? — safety: UNSAFE (Involves government policy and international trade politics.)
+- drop — From Gucci to Lululemon: How a boss's blunder can hurt a business — angle score 2 < 6
+- drop — Bet365 boss gets £276m payout but profits fall — no verifiable fact in the last 24 h; resting
+- drop — Editorial. Hope amidst chaos — safety: UNSURE (Vague title, likely political or social commentary.)
+- drop — Stress in rural India — safety: UNSAFE (Likely involves health, social issues, or poverty.)
+- drop — Institutional, foreign investors acquire 8% stake in TAC InfoSec — angle score 5 < 6
+- drop — Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles — angle score 5 < 6
+- drop — Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — Exclusive: Nikhil Kamath never approached Goa govt for startup city land — sources | Why acquiring 2,000 acres is tough — safety: UNSAFE (Involves a specific private individual and government.)
+- drop — ‘If every decision waits for me, I’m the delay’: At  ₹400 crore, YesMadam CEO lists 5 habits he’s dropping in 2027 — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal — safety: UNSAFE (Focuses on a specific private individual.)
+- drop — New Year 2027: These flights will land in 2026 after take-off — angle score 2 < 6
+- drop — PHDCCI pitches for customs duty rationalisation for steel, ferro-alloys ahead of Budget — safety: UNSAFE (Involves government budget and political policy.)
+- drop — Air Ayodhya targets March 2027 take-off, but can it survive India's tough skies? — safety: UNSAFE (Involves a place with religious/communal controversy.)
+- drop — Restaurant bankruptcies hit record high in 2026 — angle score 5 < 6
+- KEEP — happy new year movie — PICKED: score 8, Rs 400‑crore worldwide box office
+- KEEP — Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO — runner-up: score 8, ₹828 cr raised in NFO
+- KEEP — stock market futures — runner-up: score 7, futures contracts value and market volatility
+- KEEP — hindi movies — runner-up: score 7, Box office revenues and budgets
+- KEEP — bucks vs hawks — runner-up: score 6, betting odds and TV rights revenue
+- KEEP — magic vs pacers — runner-up: score 6, betting market and ticket attendance
+- KEEP — Household energy bills forecast to fall in spring - but by just 1% — runner-up: score 6, Projected 1% reduction in bills
+- KEEP — ONGC explores sale/lease of 51-MW Hazira gas power plant — runner-up: score 6, Potential sale of 51‑MW plant
+- KEEP — Millions of households in Great Britain face ‘intolerable’ rise in energy bills — runner-up: score 6, Sharp increase in UK energy costs
+- KEEP — National Payments Corporation of India — runner-up: score 9, transaction volume and fee revenue
+- KEEP — Dune: Part Three — runner-up: score 9, budget, marketing spend, box office forecast
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs box office expectations
+- KEEP — Harry Potter (TV series) — runner-up: score 8, licensing fees and subscriber boost
+- KEEP — Spider-Man: Brand New Day — runner-up: score 8, budget, merchandising, global box office
+- KEEP — King (2026 film) — runner-up: score 7, production cost and streaming rights
+- KEEP — Jumanji: Open World — runner-up: score 7, game tie‑in sales and film earnings
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 6, prize pool and ticket sales
