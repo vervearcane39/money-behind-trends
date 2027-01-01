@@ -1,0 +1,67 @@
+# Skipped slot — 20270101-1715
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-01T11:45:46.445101+00:00
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Ambiguous title, could be person or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Mary Bell — safety: UNSAFE (Person on their own.)
+- drop — New Year's Eve — angle score 2 < 6
+- drop — Peter Walker (actor) — safety: UNSAFE (Person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Person on their own.)
+- drop — Linford Christie — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Auld Lang Syne — angle score 1 < 6
+- drop — Aakasamlo Oka Tara — angle score 2 < 6
+- drop — Devon Dampier — safety: UNSAFE (Person on their own.)
+- drop — Steps (pop group) — angle score 1 < 6
+- drop — Twelve Grapes — safety: UNSURE (Ambiguous title, could be book or event.)
+- drop — Diógenes (footballer, born 2001) — safety: UNSAFE (Individual person, not a team or league.)
+- drop — tornado watch — safety: UNSAFE (Involves natural disaster and safety warnings.)
+- drop — rcb — angle score 4 < 6
+- drop — movie times — tried: only 0 usable news source(s)
+- drop — csk — angle score 4 < 6
+- drop — torrie wilson — safety: UNSAFE (Individual person, adult content association.)
+- drop — belinda bencic — safety: UNSAFE (Individual person, athlete.)
+- drop — the twin netflix — angle score 5 < 6
+- drop — chiefs standings after week 16 — angle score 5 < 6
+- drop — sana khan — safety: UNSAFE (Individual person, private relationship controversy.)
+- drop — jonesboro mayor donya sartor — safety: UNSAFE (Politician, arrest, and ongoing legal issues.)
+- drop — Why has the US banned Chinese cars? — safety: UNSAFE (Involves government policy and political trade decisions.)
+- drop — From Gucci to Lululemon: How a boss's blunder can hurt a business — angle score 5 < 6
+- drop — Quick commerce, food delivery platforms clock record orders as India rings in 2027 — tried: no clean topic name for a news headline
+- drop — After 30 years at ABB, TK Sridhar takes charge as India MD — safety: UNSAFE (Focuses on a specific individual executive.)
+- drop — NTPC appoints Virendra Malik as CFO — angle score 3 < 6
+- drop — 'Setbacks charge very high fees': Anand Mahindra praises Minus Zero founder's candid account of shutting down startup — safety: UNSAFE (Focuses on a specific private individual's personal story.)
+- drop — Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees — safety: UNSAFE (Involves ongoing legal/administrative dispute and court-like proceedings.)
+- drop — Sunil Kumar Singh takes charge as CBDT chairman, succeeds Agrawal — safety: UNSAFE (Involves a government official and political/administrative appointment.)
+- drop — Aim higher, accelerate growth in 2027: Mahindra Group CEO Anish Shah to employees — angle score 4 < 6
+- drop — UPI breaks October’s festive record as December transactions hit Rs 32.4 lakh crore — tried: no clean topic name for a news headline
+- drop — FAA strikes deal for potential stake in AI firm Air Space Intelligence — safety: UNSAFE (Involves a government regulatory body (FAA) and political entity.)
+- drop — Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 — angle score 5 < 6
+- drop — Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out — safety: UNSAFE (Involves ongoing legal filings and alleged unlawful conduct.)
+- drop — RBI announces new security features for  ₹10,  ₹20 notes, adds varnish to  ₹100 notes — angle score 3 < 6
+- drop — ICICI Bank restores digital banking services after technical glitch disrupts access on New Year's Eve — angle score 4 < 6
+- KEEP — Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back? — PICKED: score 8, large contract drives valuation rebound
+- KEEP — Zepto raises  ₹444 crore from existing backers in pre-IPO round, listing remains elusive — runner-up: score 8, sub‑billion rupee funding round
+- KEEP — home prices — runner-up: score 7, city‑level price declines
+- KEEP — housing market — runner-up: score 7, mortgage rates and price forecasts
+- KEEP — Energy bills rise for millions as price cap jumps by 26% — runner-up: score 7, government price‑cap impact on household spend
+- KEEP — Hero MotoCorp posts 19% growth in December sales — runner-up: score 7, double‑digit sales rise boosting earnings
+- KEEP — Tata Motors' December CV sales rise 18% to 50,154 units — runner-up: score 7, commercial‑vehicle sales surge lifts revenue
+- KEEP — Big inroads into smaller towns help EVs charge up auto sales — runner-up: score 7, rural EV adoption spikes vehicle sales
+- KEEP — EVs cause electricity use in Great Britain to climb for third year in a row — runner-up: score 7, electric vehicle charging lifts national power demand
+- KEEP — ‘Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push — runner-up: score 6, mass layoffs cut payroll costs
+- KEEP — Restaurant bankruptcies hit record high in 2026 — runner-up: score 6, bankruptcy wave erodes industry revenue
+- KEEP — ‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills — runner-up: score 6, consumer cutbacks reflect rising utility costs
+- KEEP — Dune: Part Three — runner-up: score 9, production budget and franchise earnings
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs global box office
+- KEEP — Jumanji: Open World — runner-up: score 8, video‑game revenue and licensing
+- KEEP — Spider-Man: Brand New Day — runner-up: score 8, comic sales and movie tie‑ins
+- KEEP — King (2026 film) — runner-up: score 7, production cost and worldwide gross
+- KEEP — Harry Potter (TV series) — runner-up: score 7, streaming rights valuation
+- KEEP — National Payments Corporation of India — runner-up: score 6, transaction volume and fees
