@@ -1,0 +1,79 @@
+# TotalEnergies — 20270102-0153
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-01T20:23:26.030887+00:00
+- **Trend:** "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV" via feed
+- **Angle:** large capital infusion into renewable JV
+
+## Sources fetched
+- Wikipedia (6529 words): https://en.wikipedia.org/w/index.php?title=TotalEnergies&oldid=1393536743
+- The Economic Times (290 words): https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms
+- state.gov (archived) (958 words): https://web.archive.org/web/20120729164126/http://history.state.gov/milestones/1921-1936/RedLine
+- doe.gov (archived) (419 words): https://web.archive.org/web/20100615181829/http://www.eia.doe.gov/emeu/pgem/ch2b.html
+- The Guardian (391 words): https://www.theguardian.com/business/2015/feb/12/total-cut-180-uk-jobs
+- NPR (591 words): https://www.npr.org/2022/01/21/1074792462/chevron-total-myanmar-human-rights
+- state.gov (968 words): https://history.state.gov/milestones/1921-1936/red-line
+- CNBC (355 words): https://www.cnbc.com/2017/08/21/danish-shipping-giant-moller-maersk-to-sell-oil-unit-to-total-for-7-point-45-billion.html
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film or other entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Irandu Vaanam — safety: UNSURE (Unclear if film or other entity.)
+- drop — Mary Bell — safety: UNSAFE (Person on their own.)
+- drop — New Year's Eve — angle score 2 < 6
+- drop — Peter Walker (actor) — safety: UNSAFE (Person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 4 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Person on their own.)
+- drop — Linford Christie — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Auld Lang Syne — angle score 1 < 6
+- drop — Aakasamlo Oka Tara — safety: UNSURE (Unclear if film or other entity.)
+- drop — Devon Dampier — safety: UNSAFE (Person on their own.)
+- drop — Steps (pop group) — angle score 2 < 6
+- drop — Twelve Grapes — safety: UNSURE (Ambiguous title, could be book or event.)
+- drop — Diógenes (footballer, born 2001) — safety: UNSAFE (Individual person, not a company or product.)
+- drop — sports — angle score 1 < 6
+- drop — leeds vs everton — angle score 5 < 6
+- drop — flyers vs sharks — angle score 5 < 6
+- drop — tripti dimri — safety: UNSAFE (Individual person, not a company or product.)
+- drop — devils vs ducks — angle score 5 < 6
+- drop — the debut movie — angle score 4 < 6
+- drop — amanda serrano — safety: UNSAFE (Individual person, not a company or product.)
+- drop — two seasons 100% rotten tomatoes — angle score 3 < 6
+- drop — robert downey jr. — safety: UNSAFE (Individual person, not a company or product.)
+- drop — dina ruiz tribute clint eastwood — safety: UNSAFE (Involves death of a private individual.)
+- drop — vishnu vishal — safety: UNSAFE (Individual person, not a company or product.)
+- drop — the invite — safety: UNSAFE (Headlines involve personal controversy and body shaming.)
+- drop — kyngstonn viliamu-asa — safety: UNSAFE (Individual person, not a company or product.)
+- drop — ryan gosling russell crowe movie — angle score 5 < 6
+- drop — taylor swift — safety: UNSAFE (Individual person, not a company or product.)
+- drop — mohanlal — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Energy bills rise for millions as price cap jumps by 26% — angle score 4 < 6
+- drop — Why has the US banned Chinese cars? — angle score 2 < 6
+- drop — From Gucci to Lululemon: How a boss's blunder can hurt a business — angle score 3 < 6
+- drop — IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City — angle score 4 < 6
+- drop — Passenger vehicles sales grow 18% in 2026 — angle score 5 < 6
+- drop — GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals — angle score 5 < 6
+- drop — Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows’ — angle score 4 < 6
+- drop — Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand — safety: UNSAFE (Involves private individuals and celebrity endorsements.)
+- drop — Gucci-owner Kering recycles 1.57 lakh unsold luxury goods, including 53,600 handbags and 67,500 shoes — angle score 5 < 6
+- drop — Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres — angle score 2 < 6
+- drop — Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus — safety: UNSAFE (Topic is a specific private individual.)
+- drop — BYD's global sales growth hits six-year low as competition squeezes EV giant — angle score 5 < 6
+- drop — Commerce dept, textile ministry understood to be working on new RoDTEP framework for exporters: Sources — angle score 3 < 6
+- drop — Sunil Kumar Singh takes charge as CBDT chairman, succeeds Agrawal — safety: UNSAFE (Topic is a specific government official.)
+- drop — Aim higher, accelerate growth in 2027: Mahindra Group CEO Anish Shah to employees — safety: UNSAFE (Topic is a specific corporate executive.)
+- drop — Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 — angle score 4 < 6
+- KEEP — TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV — PICKED: score 7, large capital infusion into renewable JV
+- KEEP — game of thrones — runner-up: score 6, game revenue and microtransactions
+- KEEP — Gross GST collections rise 24% to over ₹2.16 lakh crore in December — runner-up: score 6, tax revenue jump and fiscal impact
+- KEEP — UPI transactions hit record 25.85 billion in December — runner-up: score 6, record digital transaction volume
+- KEEP — FAA strikes deal for potential stake in AI firm Air Space Intelligence — runner-up: score 6, government investment in AI aerospace
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, budget and franchise earnings
+- KEEP — Harry Potter (TV series) — runner-up: score 7, streaming rights valuation
+- KEEP — National Payments Corporation of India — runner-up: score 7, transaction volume value
+- KEEP — King (2026 film) — runner-up: score 6, production cost and release window
+- KEEP — Jumanji: Open World — runner-up: score 6, in‑game purchase revenue
+- KEEP — Spider-Man: Brand New Day — runner-up: score 6, first issue sales
