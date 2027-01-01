@@ -1,0 +1,84 @@
+# Indian Cricket Team — 20270102-0318
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-01T21:48:43.735713+00:00
+- **Trend:** "indian cricket team" via google_trends (IN)
+- **Angle:** cricket revenue and sponsorship
+
+## Every candidate fact and its checks
+- **India have won the T20 World Cup a record three times, including in 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=India%20national%20cricket%20team&oldid=1394364509
+  - FAIL `g_on_topic` — fact does not name the topic 'Indian Cricket Team'
+
+## Sources fetched
+- Wikipedia (8162 words): https://en.wikipedia.org/w/index.php?title=India%20national%20cricket%20team&oldid=1394364509
+- The Indian Express (2524 words): https://indianexpress.com/article/sports/virat-kohli-rohit-sharma-world-cup-neeraj-chopra-gukesh-11029059/
+- The Times of India (archived) (422 words): https://web.archive.org/web/20181129143602/https://timesofindia.indiatimes.com/business/india-business/Nike-to-remain-sponsor-of-Team-India-kit/articleshow/8085543.cms
+- The Indian Express (archived) (226 words): https://web.archive.org/web/20181129142441/https://indianexpress.com/article/sports/cricket/players-bcci-unhappy-with-nike-4807576/
+- BBC (archived) (411 words): https://web.archive.org/web/20090113015842/http://news.bbc.co.uk/sport3/cwc2003/hi/newsid_2870000/newsid_2871400/2871497.stm
+- Financial Express (440 words): https://www.financialexpress.com/sports/bcci-to-float-fresh-tender-for-apparel-sponsorship-after-nike-decides-against-renewing-its-contract/2028397/
+- Financial Express (266 words): https://www.financialexpress.com/sports/mpl-sports-apparel-and-accessories-becomes-new-kit-sponsor-of-indian-cricket-team/2119340/
+- BusinessLine (archived) (769 words): https://web.archive.org/web/20070110084913/http://www.thehindubusinessline.com/2006/02/18/stories/2006021803840100.htm
+
+## Topic decisions
+- drop — Werwulf — safety: UNSURE (Unclear if film or other entity.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — Irandu Vaanam — safety: UNSURE (Unclear if film or other entity.)
+- drop — Mary Bell — safety: UNSAFE (Person on their own.)
+- drop — New Year's Eve — angle score 2 < 6
+- drop — Peter Walker (actor) — safety: UNSAFE (Person on their own.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 4 < 6
+- drop — Clint Eastwood — safety: UNSAFE (Person on their own.)
+- drop — Linford Christie — safety: UNSAFE (Person on their own.)
+- drop — Ansel Adams — safety: UNSAFE (Person on their own.)
+- drop — Auld Lang Syne — angle score 1 < 6
+- drop — Aakasamlo Oka Tara — safety: UNSURE (Unclear if film or other entity.)
+- drop — Spider-Man: Brand New Day — angle score 5 < 6
+- drop — Devon Dampier — safety: UNSAFE (Person on their own.)
+- drop — Steps (pop group) — angle score 2 < 6
+- drop — Twelve Grapes — safety: UNSURE (Ambiguous title, could be book or event.)
+- drop — Diógenes (footballer, born 2001) — safety: UNSAFE (Individual person, not a company or team.)
+- drop — dare nijaat drama episode 43 — angle score 2 < 6
+- drop — mike bobo — safety: UNSAFE (Individual person, not a company or team.)
+- drop — byu football roster — tried: only 0 usable news source(s)
+- drop — byu coach — safety: UNSAFE (Refers to a specific individual person.)
+- drop — vishnu vishal — safety: UNSAFE (Individual actor, not a company or product.)
+- drop — jemele hill — safety: UNSAFE (Individual person, not a company or team.)
+- drop — chris cole — safety: UNSAFE (Individual athlete, not a company or team.)
+- drop — robinio vaz hull city — safety: UNSAFE (Individual player, not a company or team.)
+- drop — jack smith — safety: UNSAFE (Involves ongoing court cases and politics.)
+- drop — drew bobo — safety: UNSAFE (Individual athlete, not a company or team.)
+- drop — taylor swift — safety: UNSAFE (Individual person, not a company or team.)
+- drop — ryan gosling — safety: UNSAFE (Individual actor, not a company or team.)
+- drop — mohanlal — safety: UNSAFE (Topic is a person on their own.)
+- drop — Why has the US banned Chinese cars? — safety: UNSAFE (Involves government policy and international trade politics.)
+- drop — From Gucci to Lululemon: How a boss's blunder can hurt a business — angle score 5 < 6
+- drop — IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City — angle score 1 < 6
+- drop — Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows’ — angle score 2 < 6
+- drop — Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand — safety: UNSAFE (Involves private individuals and celebrity endorsements.)
+- drop — Gucci-owner Kering recycles 1.57 lakh unsold luxury goods, including 53,600 handbags and 67,500 shoes — angle score 3 < 6
+- drop — Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres — safety: UNSAFE (Involves a specific private individual (Deepinder Goyal).)
+- drop — Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus — safety: UNSAFE (Topic is a person on their own.)
+- drop — TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV — no verifiable fact in the last 24 h; resting
+- drop — Commerce dept, textile ministry understood to be working on new RoDTEP framework for exporters: Sources — safety: UNSAFE (Involves government ministries and policy formulation.)
+- drop — Sunil Kumar Singh takes charge as CBDT chairman, succeeds Agrawal — safety: UNSAFE (Involves a specific government official.)
+- drop — Aim higher, accelerate growth in 2027: Mahindra Group CEO Anish Shah to employees — safety: UNSAFE (Involves a specific corporate executive.)
+- drop — FAA strikes deal for potential stake in AI firm Air Space Intelligence — safety: UNSAFE (Involves a government regulatory agency.)
+- KEEP — indian cricket team — PICKED: score 9, cricket revenue and sponsorship
+- KEEP — leeds vs everton — runner-up: score 8, matchday revenue and TV rights
+- KEEP — aew — runner-up: score 8, media rights and PPV revenue
+- KEEP — commanders vs jaguars — runner-up: score 8, broadcast rights and ticket sales
+- KEEP — Gross GST collections rise 24% to over ₹2.16 lakh crore in December — runner-up: score 8, GST revenue jumps to ₹2.16 lakh crore
+- KEEP — UPI transactions hit record 25.85 billion in December — runner-up: score 8, record 25.85 billion UPI transactions
+- KEEP — Energy bills rise for millions as price cap jumps by 26% — runner-up: score 7, price cap impact on household bills
+- KEEP — Passenger vehicles sales grow 18% in 2026 — runner-up: score 7, projected 18% rise in vehicle sales
+- KEEP — GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals — runner-up: score 7, GST recovery and UPI transaction surge
+- KEEP — game of thrones — runner-up: score 6, game sales and microtransactions
+- KEEP — BYD's global sales growth hits six-year low as competition squeezes EV giant — runner-up: score 6, BYD sales hit six‑year low
+- KEEP — Harry Potter (TV series) — runner-up: score 9, streaming rights valuation
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs expected box office
+- KEEP — Dune: Part Three — runner-up: score 8, sequel budget and franchise earnings
+- KEEP — King (2026 film) — runner-up: score 7, production cost and release window
+- KEEP — National Payments Corporation of India — runner-up: score 7, transaction volume valuation
+- KEEP — Jumanji: Open World — runner-up: score 6, in‑game purchase revenue
