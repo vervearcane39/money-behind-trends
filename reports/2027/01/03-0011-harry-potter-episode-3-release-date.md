@@ -1,0 +1,84 @@
+# Harry Potter Episode 3 Release Date — 20270103-0011
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-02T18:41:02.414769+00:00
+- **Trend:** "harry potter episode 3 release date" via google_trends (IN)
+- **Angle:** episode viewership breaking records
+
+## Every candidate fact and its checks
+- **Its premiere drew 46.8 million cross-platform viewers worldwide in its first three days, setting a record for an HBO and HBO Max debut in 2026.**
+  - source: https://en.wikipedia.org/w/index.php?title=Harry%20Potter%20%28TV%20series%29&oldid=1394553164
+  - FAIL `g_on_topic` — fact does not name the topic 'Harry Potter Episode 3 Release Date'
+
+## Sources fetched
+- Wikipedia (4725 words): https://en.wikipedia.org/w/index.php?title=Harry%20Potter%20%28TV%20series%29&oldid=1394553164
+- Variety (700 words): https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/
+- BBC (565 words): https://www.bbc.com/news/articles/cqvggpd4z5dvo
+- The Hollywood Reporter (archived) (559 words): https://web.archive.org/web/20210921180532/https://www.hollywoodreporter.com/tv/tv-news/harry-potter-live-action-tv-series-in-early-development-at-hbo-max-exclusive-4121063/
+- Variety (archived) (460 words): https://web.archive.org/web/20210827195103/https://variety.com/2021/tv/news/harry-potter-series-hbo-max-1234865601/
+- Deadline (archived) (407 words): https://web.archive.org/web/20230412185421/https://deadline.com/2023/04/harry-potter-max-series-jk-rowling-1235322187/
+- Deadline (archived) (357 words): https://web.archive.org/web/20240202004152/https://deadline.com/2024/02/harry-potter-tv-series-pitching-succession-writer-francesca-gardiner-1235811523/
+- Variety (460 words): https://variety.com/2021/tv/news/harry-potter-series-hbo-max-1234865601/
+
+## Topic decisions
+- drop — New Year's Day — angle score 1 < 6
+- drop — Mary Bell — safety: UNSAFE (Private individual involved in crime.)
+- drop — Werwulf — safety: UNSURE (Unclear if person, band, or product.)
+- drop — Journey (band) — safety: UNSAFE (Band consists of private individuals.)
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Steve Perry — safety: UNSAFE (Person on their own.)
+- drop — Andy Cohen — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Arnel Pineda — safety: UNSAFE (Person on their own.)
+- drop — Anderson Cooper — safety: UNSAFE (Person on their own.)
+- drop — Auld Lang Syne — angle score 1 < 6
+- drop — Chaka Khan — safety: UNSAFE (Person on their own.)
+- drop — Raye — safety: UNSAFE (Person on their own.)
+- drop — Deaths in 2027 — safety: UNSAFE (Involves deaths.)
+- drop — Sharleen Spiteri — safety: UNSAFE (Topic is a person on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — iu basketball — angle score 4 < 6
+- drop — vishwanath and sons — safety: UNSURE (Ambiguous title; likely business but unclear context.)
+- drop — clemson vs nc state — angle score 4 < 6
+- drop — jaylen brown 76ers heated exchange — safety: UNSAFE (Involves a person on their own.)
+- drop — mike mickens — safety: UNSAFE (Topic is a person on their own.)
+- drop — rocky beers — safety: UNSAFE (Topic is a person on their own.)
+- drop — rayan — safety: UNSAFE (Topic is a person on their own.)
+- drop — sana khan — safety: UNSAFE (Topic is a person on their own.)
+- drop — kim jong un — safety: UNSAFE (Politician and political figure.)
+- drop — tel aviv — safety: UNSAFE (Involves war and political controversy.)
+- drop — donovan mitchell — safety: UNSAFE (Topic is a person on their own.)
+- drop — ole miss basketball — angle score 3 < 6
+- drop — vcu basketball — angle score 3 < 6
+- drop — bryce james — safety: UNSAFE (Topic is a person on their own.)
+- drop — akshaye khanna — safety: UNSAFE (Topic is a person on their own.)
+- drop — epstein files — safety: UNSAFE (Involves crime, victims, and political controversy.)
+- drop — bipasha basu news — safety: UNSAFE (Topic is a person on their own.)
+- drop — Middle East conflict likely to renew pressure on energy prices — safety: UNSAFE (Involves war and geopolitical conflict.)
+- drop — Indian markets will have its tryst with destiny in the long run… — angle score 2 < 6
+- drop — 2027 will be the year of reckoning for Indian IT — angle score 3 < 6
+- drop — Gmail to discontinue two features in January: What users need to know — angle score 1 < 6
+- drop — Anthropic issues apology after Claude chat and location leak to outsider: ‘Shouldn’t have sent it’ — angle score 2 < 6
+- drop — Do you know Tata Group owns a stake in Zara through Trent? Check shareholding pattern — angle score 5 < 6
+- drop — Harrods to Start Removing Fayed Sculptures From London Store — angle score 1 < 6
+- drop — Tata Sons listing: RBI governor Sanjay Malhotra says ‘5 years is enough’ as Tata Trusts oppose IPO | What happens next? — used in the last 7 days
+- drop — Global developments impact company amid integrated supply chains: Tata Steel MD — angle score 4 < 6
+- drop — TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV — no verifiable fact in the last 24 h; resting
+- drop — Bank of England faces biggest credibility test among G7 central banks, former officials warn — angle score 2 < 6
+- drop — Crackdown on employers short-changing UK workers over holiday pay — no business angle returned
+- drop — Nationwide lobbies UK to let building societies sell potentially risky products to businesses — angle score 3 < 6
+- drop — ‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype? — no business angle returned
+- KEEP — harry potter episode 3 release date — PICKED: score 8, episode viewership breaking records
+- KEEP — India’s startup IPO pipeline: 18-20 new-age companies may go public in 2027 — runner-up: score 8, anticipated IPO valuations total
+- KEEP — How Pepsi lost its fizz in the soda wars — runner-up: score 7, market share loss and revenue drop
+- KEEP — Energy bills rise for millions as price cap jumps by 26% — runner-up: score 7, average household bill increase
+- KEEP — hornets vs cavaliers — runner-up: score 6, national broadcast rights value
+- KEEP — FAA strikes deal for potential stake in AI firm Air Space Intelligence — runner-up: score 6, Potential equity stake valuation discussed
+- KEEP — Dune: Part Three — runner-up: score 9, production budget vs franchise earnings
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs projected box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, record global streaming viewers
+- KEEP — King (2026 film) — runner-up: score 7, production cost and expected revenue
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, total prize fund distribution
+- KEEP — National Payments Corporation of India — runner-up: score 6, daily transaction value
+- KEEP — The Further Mis-Adventures of Cliff Booth — runner-up: score 6, production cost and streaming deal
