@@ -1,0 +1,67 @@
+# Skipped slot — 20270103-0145
+
+- **Status:** skipped — not enough usable news source for the top 3 topics
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-02T20:15:07.730122+00:00
+
+## Topic decisions
+- drop — New Year's Day — angle score 1 < 6
+- drop — Mary Bell — safety: UNSAFE (Historical child murderer, involves crime and minors.)
+- drop — Werwulf — safety: UNSURE (Ambiguous title, could be person or entity.)
+- drop — Journey (band) — angle score 3 < 6
+- drop — Irandu Vaanam — angle score 4 < 6
+- drop — Steve Perry — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Andy Cohen — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Bear Bachmeier — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Arnel Pineda — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Anderson Cooper — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Auld Lang Syne — angle score 2 < 6
+- drop — Chaka Khan — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Raye — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2027 — safety: UNSAFE (Topic involves deaths.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 5 < 6
+- drop — Sharleen Spiteri — safety: UNSAFE (Individual person (singer) on their own.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths.)
+- drop — espanyol vs barcelona — tried: only 0 usable news source(s)
+- drop — detroit — angle score 5 < 6
+- drop — pewdiepie ai ajax — safety: UNSAFE (Involves a specific private individual/influencer.)
+- drop — oilers vs red wings — angle score 5 < 6
+- drop — barcelona vs espanyol — tried: only 0 usable news source(s)
+- drop — lamine yamal — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — monaco vs nice — angle score 5 < 6
+- drop — depaul basketball — angle score 4 < 6
+- drop — grayson allen — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — ebrima tunkara — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — roberto fernández — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — mason posa — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — naz reid — safety: UNSAFE (Individual person (athlete) on their own.)
+- drop — apple iphone duo 2 news — angle score 4 < 6
+- drop — shahid kapoor — safety: UNSAFE (Individual person (actor) on their own.)
+- drop — surya — safety: UNSAFE (Involves politicians and government schemes.)
+- drop — safari — angle score 1 < 6
+- drop — saudi arabia — safety: UNSAFE (Involves war, terrorism, and attacks on infrastructure.)
+- drop — gauri khan — safety: UNSAFE (Involves a private individual and legal complaints.)
+- drop — lost — safety: UNSAFE (Headlines reference deaths and obituaries.)
+- drop — Middle East conflict likely to renew pressure on energy prices — safety: UNSAFE (Involves war and geopolitical conflict.)
+- drop — How Pepsi lost its fizz in the soda wars — tried: no clean topic name for a news headline
+- drop — Indian markets will have its tryst with destiny in the long run… — angle score 0 < 6
+- drop — India’s startup IPO pipeline: 18-20 new-age companies may go public in 2027 — angle score 5 < 6
+- drop — 2027 will be the year of reckoning for Indian IT — angle score 3 < 6
+- drop — Anthropic issues apology after Claude chat and location leak to outsider: ‘Shouldn’t have sent it’ — angle score 0 < 6
+- drop — Do you know Tata Group owns a stake in Zara through Trent? Check shareholding pattern — angle score 4 < 6
+- drop — Harrods to Start Removing Fayed Sculptures From London Store — angle score 0 < 6
+- drop — Tata Sons listing: RBI governor Sanjay Malhotra says ‘5 years is enough’ as Tata Trusts oppose IPO | What happens next? — used in the last 7 days
+- drop — Global developments impact company amid integrated supply chains: Tata Steel MD — angle score 5 < 6
+- drop — TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV — no verifiable fact in the last 24 h; resting
+- drop — Bank of England faces biggest credibility test among G7 central banks, former officials warn — angle score 2 < 6
+- drop — Crackdown on employers short-changing UK workers over holiday pay — no business angle returned
+- drop — Nationwide lobbies UK to let building societies sell potentially risky products to businesses — angle score 3 < 6
+- drop — ‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype? — no business angle returned
+- KEEP — Energy bills rise for millions as price cap jumps by 26% — PICKED: score 6, price cap hike hits households
+- KEEP — FAA strikes deal for potential stake in AI firm Air Space Intelligence — runner-up: score 6, potential FAA equity stake disclosed
+- KEEP — Dune: Part Three — runner-up: score 9, budget and franchise revenue
+- KEEP — Avengers: Doomsday — runner-up: score 8, budget vs box office
+- KEEP — Harry Potter (TV series) — runner-up: score 8, production budget and licensing fees
+- KEEP — King (2026 film) — runner-up: score 7, production cost and release earnings
+- KEEP — 2027 PDC World Darts Championship — runner-up: score 7, prize fund and sponsorship deals
+- KEEP — National Payments Corporation of India — runner-up: score 6, payment volume value
