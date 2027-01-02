@@ -1,0 +1,88 @@
+# Guwahati Tea Auction Centre — 20270102-2016
+
+- **Status:** skipped — no fact passed verification
+- **Mode:** dry_run
+- **Time (UTC):** 2027-01-02T14:46:24.511467+00:00
+- **Trend:** "Guwahati Tea Auction Centre turnover rises 19% to ₹4,201 crore in April-December" via feed
+- **Angle:** Record tea auction turnover reported
+
+## Every candidate fact and its checks
+- **The Guwahati Tea Auction Centre recorded an auction turnover of Rs 4,201 crore during April-December 2026, a 19 per cent increase over the corresponding period last year, in 2026.**
+  - source: https://www.thehindubusinessline.com/economy/agri-business/guwahati-tea-auction-centre-turnover-rises-19-to-4201-crore-in-april-december/article71883941.ece
+  - PASS `a_quote_verbatim` — https://www.thehindubusinessline.com/economy/agri-business/guwahati-tea-auction-centre-turnover-rises-19-to-4201-crore-in-april-december/article71883941.ece
+  - PASS `b_claim_in_quote` — all numbers, names and superlatives found in quote
+  - PASS `e_dated` — dated
+  - PASS `f_fresh` — from 2026
+  - FAIL `style` — claim longer than 25 words
+- **The total auction turnover during the period stood at Rs 4,201.06 crore in 2026, compared with Rs 3,529.70 crore in 2025, an increase of Rs 671.36 crore, or 19.02 per cent, in 2026.**
+  - source: https://www.thehindubusinessline.com/economy/agri-business/guwahati-tea-auction-centre-turnover-rises-19-to-4201-crore-in-april-december/article71883941.ece
+  - FAIL `g_on_topic` — fact does not name the topic 'Guwahati Tea Auction Centre'
+- **The overall average price rose to Rs 230.93 per kg in 2026 from Rs 212.65 per kg in 2025, an increase of Rs 18.28 per kg, or 8.60 per cent, in 2026.**
+  - source: https://www.thehindubusinessline.com/economy/agri-business/guwahati-tea-auction-centre-turnover-rises-19-to-4201-crore-in-april-december/article71883941.ece
+  - FAIL `g_on_topic` — fact does not name the topic 'Guwahati Tea Auction Centre'
+
+## Sources fetched
+- Wikipedia (69 words): https://en.wikipedia.org/w/index.php?title=Guwahati%20Tea%20Auction%20Centre&oldid=1364441112
+- BusinessLine (330 words): https://www.thehindubusinessline.com/economy/agri-business/guwahati-tea-auction-centre-turnover-rises-19-to-4201-crore-in-april-december/article71883941.ece
+
+## Topic decisions
+- drop — New Year's Day — angle score 1 < 6
+- drop — Mary Bell — safety: UNSAFE (Private individual involved in crime.)
+- drop — Werwulf — safety: UNSURE (Unclear if person, band, or product.)
+- drop — Journey (band) — safety: UNSAFE (Band consists of private individuals.)
+- drop — Irandu Vaanam — angle score 3 < 6
+- drop — Steve Perry — safety: UNSAFE (Person on their own.)
+- drop — Andy Cohen — safety: UNSAFE (Person on their own.)
+- drop — Bear Bachmeier — safety: UNSAFE (Person on their own.)
+- drop — Arnel Pineda — safety: UNSAFE (Person on their own.)
+- drop — Anderson Cooper — safety: UNSAFE (Person on their own.)
+- drop — Auld Lang Syne — angle score 1 < 6
+- drop — Chaka Khan — safety: UNSAFE (Person on their own.)
+- drop — 2027 PDC World Darts Championship — angle score 5 < 6
+- drop — Raye — safety: UNSAFE (Person on their own.)
+- drop — Deaths in 2027 — safety: UNSAFE (Involves deaths.)
+- drop — The Further Mis-Adventures of Cliff Booth — angle score 4 < 6
+- drop — Sharleen Spiteri — safety: UNSAFE (Individual person, not a company or product.)
+- drop — Deaths in 2026 — safety: UNSAFE (Involves deaths, explicitly prohibited.)
+- drop — marco rubio — safety: UNSAFE (Politician, explicitly prohibited.)
+- drop — pete hegseth — safety: UNSAFE (Politician, explicitly prohibited.)
+- drop — premier league table — angle score 5 < 6
+- drop — jd vance — safety: UNSAFE (Politician, explicitly prohibited.)
+- drop — star trek actress eve brenner — safety: UNSAFE (Involves death of an individual.)
+- drop — levante vs valencia — angle score 5 < 6
+- drop — where is jd vance right now — safety: UNSAFE (Politician, explicitly prohibited.)
+- drop — pewdiepie ai — safety: UNSAFE (Involves a private individual/influencer.)
+- drop — Middle East conflict could tip world closer to recession, economist warns — safety: UNSAFE (Involves war and conflict.)
+- drop — Why has the US banned Chinese cars? — angle score 2 < 6
+- drop — Apparel industry seeks extension of RoSCTL scheme beyond December 2026 — angle score 3 < 6
+- drop — Jute unions demand ₹836.80 daily wage, 5% annual increment in new settlement — angle score 4 < 6
+- drop — Harrods to Start Removing Fayed Sculptures From London Store — angle score 1 < 6
+- drop — Tata Sons listing: RBI governor Sanjay Malhotra says ‘5 years is enough’ as Tata Trusts oppose IPO | What happens next? — safety: UNSAFE (Involves RBI governor, a political appointee.)
+- drop — Air India CEO Tewolde Gebremariam admits ‘much to accomplish’ on customer experience | What you can expect in 2027 — safety: UNSAFE (Topic is a specific individual (CEO).)
+- drop — Global developments impact company amid integrated supply chains: Tata Steel MD — safety: UNSAFE (Topic is a specific individual (MD).)
+- drop — TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV — no verifiable fact in the last 24 h; resting
+- drop — FAA strikes deal for potential stake in AI firm Air Space Intelligence — angle score 5 < 6
+- drop — Bank of England faces biggest credibility test among G7 central banks, former officials warn — angle score 2 < 6
+- drop — Crackdown on employers short-changing UK workers over holiday pay — no business angle returned
+- drop — Nationwide lobbies UK to let building societies sell potentially risky products to businesses — angle score 2 < 6
+- drop — ‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype? — no business angle returned
+- drop — Dukes of Hazard: aristocratic drivers more likely to have UK penalty points — safety: UNSAFE (Involves crime (traffic violations) and social class.)
+- drop — India’s gross GST collections rise 24% in December propelled by import-linked revenues — no business angle returned
+- drop — RBI announces new security features for  ₹10,  ₹20 notes, adds varnish to  ₹100 notes — angle score 1 < 6
+- drop — ICICI Bank restores digital banking services after technical glitch disrupts access on New Year's Eve — angle score 1 < 6
+- KEEP — Guwahati Tea Auction Centre turnover rises 19% to ₹4,201 crore in April-December — PICKED: score 9, Record tea auction turnover reported
+- KEEP — How Pepsi lost its fizz in the soda wars — runner-up: score 8, market share decline and revenue loss
+- KEEP — Energy bills rise for millions as price cap jumps by 26% — runner-up: score 8, price cap impact on household spend
+- KEEP — Sathlokhar Synergys bags ₹50-crore EPC orders, to complete projects by June 2027 — runner-up: score 8, Large EPC contracts awarded to firm
+- KEEP — arsenal vs ipswich town — runner-up: score 7, broadcast rights and ticket revenue
+- KEEP — liverpool vs coventry — runner-up: score 7, broadcast rights and matchday earnings
+- KEEP — the twin netflix — runner-up: score 7, subscriber boost from new thriller
+- KEEP — Do you know Tata Group owns a stake in Zara through Trent? Check shareholding pattern — runner-up: score 7, Cross‑border stake disclosure in fashion
+- KEEP — brentford vs palace — runner-up: score 6, matchday earnings and TV payout
+- KEEP — nottm forest vs fulham — runner-up: score 6, ticket sales and broadcast fees
+- KEEP — sunderland vs hull — runner-up: score 6, gate receipts and TV revenue
+- KEEP — Dune: Part Three — runner-up: score 9, budget and projected franchise revenue
+- KEEP — Harry Potter (TV series) — runner-up: score 8, streaming rights valuation
+- KEEP — National Payments Corporation of India — runner-up: score 8, transaction volume and fee income
+- KEEP — Avengers: Doomsday — runner-up: score 7, budget vs expected box office
+- KEEP — King (2026 film) — runner-up: score 6, production budget and franchise earnings
